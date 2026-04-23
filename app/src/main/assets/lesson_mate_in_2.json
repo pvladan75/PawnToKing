@@ -1,0 +1,38 @@
+{
+  "nodes": {
+    "start": {
+      "fen": "r2qkb1r/pp2nppp/3p4/2pNN3/2B1P3/8/PPPP1PPP/R1BbK2R w KQkq - 1 8",
+      "isEndpoint": false,
+      "validMoves": {
+        "d5f6": {
+          "engineResponse": "g7f6",
+          "nextStateId": "step_2"
+        }
+      },
+      "expectedMistakes": {
+        "e5f7": "To je šah, ali crni kralj može pobeći na d7 ili f8.",
+        "d5b6": "Dobar napad na damu, ali ovde postoji direktan put do mata."
+      }
+    },
+    "step_2": {
+      "fen": "r2qkb1r/pp2np1p/3p1p2/2p1N3/2B1P3/8/PPPP1PPP/R1BbK2R w KQkq - 0 9",
+      "isEndpoint": false,
+      "validMoves": {
+        "c4f7": {
+          "engineResponse": null,
+          "nextStateId": "end"
+        }
+      },
+      "expectedMistakes": {
+        "e5f7": "Takođe šah, ali crni kralj bi mogao da pobegne. Lovac na f7 donosi mat!",
+        "d2d3": "Ne gubi vreme na razvoj, mat je na tabli!"
+      }
+    },
+    "end": {
+      "fen": "r2qkb1r/pp2nB1p/3p1p2/2p1N3/4P3/8/PPPP1PPP/R1BbK2R b KQkq - 0 9",
+      "isEndpoint": true,
+      "validMoves": {},
+      "expectedMistakes": {}
+    }
+  }
+}
