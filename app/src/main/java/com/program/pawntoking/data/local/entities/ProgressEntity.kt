@@ -5,7 +5,7 @@ import androidx.room.PrimaryKey
 
 @Entity(tableName = "progress")
 data class ProgressEntity(
-    @PrimaryKey val levelId: String,
+    @PrimaryKey val lessonId: String,
     val isCompleted: Boolean,
     val starsEarned: Int
 )

@@ -6,21 +6,28 @@ import com.program.pawntoking.data.GameRepository
 
 class GameViewModelFactory(private val repository: GameRepository) : ViewModelProvider.Factory {
     override fun <T : ViewModel> create(modelClass: Class<T>): T {
-        if (modelClass.isAssignableFrom(ModuleViewModel::class.java)) {
-            @Suppress("UNCHECKED_CAST")
-            return ModuleViewModel(repository) as T
+        return when {
+            modelClass.isAssignableFrom(ModuleViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                ModuleViewModel(repository) as T
+            }
+            modelClass.isAssignableFrom(SubsectionViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                SubsectionViewModel(repository) as T
+            }
+            modelClass.isAssignableFrom(TheoryViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                TheoryViewModel(repository) as T
+            }
+            modelClass.isAssignableFrom(ChessViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                ChessViewModel(repository) as T
+            }
+            modelClass.isAssignableFrom(LessonViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                LessonViewModel(repository.getContext()) as T
+            }
+            else -> throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }
-        if (modelClass.isAssignableFrom(ChessViewModel::class.java)) {
-            @Suppress("UNCHECKED_CAST")
-            return ChessViewModel(repository) as T
-        }
-        if (modelClass.isAssignableFrom(LessonViewModel::class.java)) {
-            @Suppress("UNCHECKED_CAST")
-            // Assuming we might need context from repository if we had it exposed
-            // but we can pass it via repository if we add a getter or just use application context
-            // For now, let's assume repository can provide context or we pass it in constructor
-            return LessonViewModel(repository.getContext()) as T
-        }
-        throw IllegalArgumentException("Unknown ViewModel class")
     }
 }

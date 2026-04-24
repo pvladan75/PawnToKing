@@ -18,6 +18,6 @@ class ModuleViewModel(private val repository: GameRepository) : ViewModel() {
         )
 
     suspend fun getFirstLevelId(moduleId: String): String? {
-        return repository.getFirstLevelIdForModule(moduleId)
+        return repository.getFirstLessonIdForModule(moduleId)
     }
 }

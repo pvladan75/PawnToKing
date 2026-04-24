@@ -1,264 +1,57 @@
 {
   "modules": [
     {
-      "id": "endgames",
-      "title": "Završnice",
+      "id": "m1_checkmate",
+      "title": "Osnovna Matiranja",
       "isUnlocked": true,
-      "levels": [
+      "subsections": [
         {
-          "levelId": "queen_mate_1",
-          "moduleId": "endgames",
-          "initialFen": "8/8/8/8/8/2K5/6Q1/k7 w - - 0 1",
-          "targetCondition": "MATE_IN_1",
-          "validMoves": {
-            "g2g1": "completed",
-            "g2b7": "completed"
-          },
-          "expectedMistakes": {
-            "c3b3": "Pazi, ovim potezom si patentirao pat! Protivnički kralj nema gde da ide."
-          }
+          "id": "s1_ladder_mate",
+          "title": "Mat sa dva topa (Lestvica)",
+          "lessons": [
+            {
+              "lessonId": "l1_theory_ladder",
+              "type": "THEORY",
+              "title": "Kako radi Lestvica?",
+              "content": "Tehnika 'Lestvica' podrazumeva korišćenje dva topa kako biste odsekli neprijateljskog kralja red po red (ili liniju po liniju). Jedan top čuva trenutni red, dok drugi napada sledeći, primoravajući kralja da se povlači prema ivici table.",
+              "initialFen": "8/8/8/8/8/k7/7R/K6R w - - 0 1",
+              "targetCondition": "mate",
+              "exampleMoves": ["h2h3", "a3a4", "h1h2", "a4a5", "h3h4", "a5a6", "h2h3", "a6a7", "h4h8"]
+            },
+            {
+              "lessonId": "l2_exercise_ladder",
+              "type": "EXERCISE",
+              "title": "Vežba: Matiraj kralja",
+              "content": "Sada je tvoj red. Koristi dva topa da sateraš crnog kralja u ćošak i matiraš ga. Pazi da ti ne pojede topove!",
+              "initialFen": "8/8/8/8/2k5/8/7R/K6R w - - 0 1",
+              "targetCondition": "mate",
+              "exampleMoves": []
+            }
+          ]
         },
         {
-          "levelId": "rook_mate_1",
-          "moduleId": "endgames",
-          "initialFen": "8/8/8/8/8/2K5/8/k6R w - - 0 1",
-          "targetCondition": "MATE_IN_1",
-          "validMoves": {
-            "h1a1": "completed"
-          },
-          "expectedMistakes": {
-            "h1h8": "Gubiš vreme, mat je na a1!"
-          }
-        },
-        {
-          "levelId": "ladder_mate",
-          "moduleId": "endgames",
-          "initialFen": "k7/7R/6R1/8/8/8/8/K7 w - - 0 1",
-          "targetCondition": "MATE_IN_1",
-          "validMoves": {
-            "g6g8": "completed"
-          },
-          "expectedMistakes": {
-            "h7h8": "Ovaj top je već postavljen dobro, koristi onaj na g6 da zadaš mat."
-          }
-        }
-      ]
-    },
-    {
-      "id": "tactics",
-      "title": "Taktike",
-      "isUnlocked": true,
-      "levels": [
-        {
-          "levelId": "back_rank_mate",
-          "moduleId": "tactics",
-          "initialFen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
-          "targetCondition": "MATE_IN_1",
-          "validMoves": {
-            "d1d8": "completed"
-          },
-          "expectedMistakes": {
-            "d1d2": "Gubiš inicijativu, traži način da odmah završiš partiju."
-          }
-        },
-        {
-          "levelId": "knight_fork_1",
-          "moduleId": "tactics",
-          "initialFen": "r3k3/5p2/8/3N4/8/8/8/4K3 w - - 0 1",
-          "targetCondition": "BEST_MOVE",
-          "validMoves": {
-            "d5c7": "completed"
-          },
-          "expectedMistakes": {
-            "d5f6": "Ovo nije najjači potez, potraži način da napadneš dve figure odjednom (viljuška)."
-          }
-        }
-      ]
-    },
-    {
-      "id": "krk_practice",
-      "title": "Vežbaonica: KRK Mat",
-      "isUnlocked": true,
-      "levels": [
-        {
-          "levelId": "krk_01",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/3k4/8/2K5/2R5/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_02",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/3k4/8/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_03",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/5k2/8/R3K3/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_04",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/5k2/2K5/4R3/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_05",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/4k3/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_06",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/4k3/3K4/5R2/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_07",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/2k5/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_08",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/2k5/3K4/1R6/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_09",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/3k4/8/4K3/2R5/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_10",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/3k4/8/R1K5/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_11",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/3k4/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_12",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/4k3/2K5/2R5/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_13",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/2k5/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_14",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/4k3/2K5/2R5/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_15",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/4k3/8/8/1R1K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_16",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/2k5/2K5/2R5/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_17",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/1k6/1K6/1R6/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_18",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/5k2/3K4/R7/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_19",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/4k3/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_20",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/4k3/8/R1K5/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_21",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/8/4k3/1R1K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_22",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/2k5/8/1R1K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_23",
-          "moduleId": "krk_practice",
-          "initialFen": "8/2k5/8/8/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_24",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/2k5/2K5/4R3/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_25",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/4k3/8/3K4/R7/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_26",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/3k4/2K5/R7/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_27",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/5k2/5K2/2R5/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_28",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/4k3/4K3/R7/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_29",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/2k5/8/R2K4/8/8 w - - 0 1",
-          "targetCondition": "MATE"
-        },
-        {
-          "levelId": "krk_30",
-          "moduleId": "krk_practice",
-          "initialFen": "8/8/8/2k5/2K5/R7/8/8 w - - 0 1",
-          "targetCondition": "MATE"
+          "id": "s2_queen_mate",
+          "title": "Mat Damom",
+          "lessons": [
+            {
+              "lessonId": "l3_theory_queen",
+              "type": "THEORY",
+              "title": "Tehnika mata damom i kraljem",
+              "content": "Cilj nam je da matiramo crnog kralja damom i kraljem. Damom ograničavamo polja crnom kralju. Na primer, odigramo damom na f6 [%draw arrow,f2,f6,green] [STEP] Sad crni kralj može da odigra samo na polja c5 [%draw arrow,d5,c5,green], c4 [%draw arrow,d5,c4,green] i e4 [%draw arrow,d5,e4,green]. Recimo, nek igra na e4. [STEP] Ne zaboravimo na našeg kralja, on dodatno može da ograniči polja na koja crni kralj može da 'pobegne'. [%draw arrow,e1,d2,green] [STEP] Crnom je ostalo samo jedno polje: [%draw arrow,e4,d5,green] d5. [STEP] Belim kraljem idemo na d3 [%draw arrow,d2,d3,green], kako bismo sprečili crnog kralja da se vrati na e4. [STEP] Jedini legalan potez crnog kralja je sad Kc5. [STEP] Damom prilazimo na e6 da bismo dalje ograničili crnog kralja. [%draw arrow,f6,e6,green] [STEP] Crni kralj ima dve opcije: c5-b5 [%draw arrow,c5,b5,green] i c5-b4 [%draw arrow,c5,b4,green]. Recimo, nek odigra na b4. [STEP] Igramo damom na c6 da bismo dalje ograničili crnog kralja. [%draw arrow,e6,c6,green] [STEP] Sad crni kralj ima tri mogućnosti: b4-a5 [%draw arrow,b4,a5,green], b4-a3 [%draw arrow,b4,a3,green] i b4-b3 [%draw arrow,b4,b3,green]. [STEP] Ka5. Ovde beli mora da bude obazriv da ne odigra kraljem na c3 ili c4, jer bi onda onemogućio crnog kralja da ima legalne poteze, a nije u šahu, što bi bio PAT. [STEP] Zato beli igra damom na b7 [%draw arrow,c6,b7,green] kako bi crni kralj imao samo 'a' liniju. [STEP] Crni kralj ide na jedino polje a4. [STEP] Sad beli kralj prilazi bliže a-liniji. [%draw arrow,d3,c4,green] [STEP] Crni kralj ide na jedino polje a3. [STEP] I na kraju... [STEP] Mat!!! [%draw arrow,b7,b3,green]",
+              "initialFen": "8/8/8/3k4/8/8/5Q2/4K3 w - - 0 1",
+              "targetCondition": "mate",
+              "exampleMoves": ["f2f6", "d5e4", "e1d2", "e4d5", "d2d3", "d5c5", "f6e6", "c5b4", "e6c6", "b4a5", "c6b7", "a5a4", "d3c4", "a4a3", "b7b3"]
+            },
+            {
+              "lessonId": "l4_exercise_queen",
+              "type": "EXERCISE",
+              "title": "Vežba: Matiraj damom",
+              "content": "Dovedi kralja u ćošak i zadaj mu mat damom uz pomoć svog kralja. Pazi na pat!",
+              "initialFen": "8/8/8/3k4/8/8/8/4Q2K w - - 0 1",
+              "targetCondition": "mate",
+              "exampleMoves": []
+            }
+          ]
         }
       ]
     }

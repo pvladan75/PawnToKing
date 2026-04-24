@@ -9,7 +9,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.program.pawntoking.domain.model.Move
+import com.program.pawntoking.domain.model.PieceColor
+import com.program.pawntoking.domain.model.PieceType
 import com.program.pawntoking.ui.components.ChessBoard
+import com.program.pawntoking.ui.components.PromotionDialog
 import com.program.pawntoking.ui.viewmodel.ChessViewModel
 
 @Composable
@@ -20,6 +24,10 @@ fun ChessBoardScreen(
     val boardState by viewModel.boardState
     val currentFen by viewModel.currentFen
 
+    // State za praćenje promocije
+    var pendingPromotionMove by remember { mutableStateOf<Move?>(null) }
+    var promotionColor by remember { mutableStateOf(PieceColor.WHITE) }
+
     Column(
         modifier = modifier
             .fillMaxSize()
@@ -28,7 +36,23 @@ fun ChessBoardScreen(
     ) {
         ChessBoard(
             boardState = boardState,
-            onMoveMade = { viewModel.onMoveMade(it) }
+            onMoveMade = { move ->
+                val piece = boardState[move.fromSquare]
+                // Provera da li je potez promocija pešaka
+                val isWhitePromotion = piece?.type == PieceType.PAWN && 
+                                      piece.color == PieceColor.WHITE && 
+                                      move.toSquare / 8 == 0
+                val isBlackPromotion = piece?.type == PieceType.PAWN && 
+                                      piece.color == PieceColor.BLACK && 
+                                      move.toSquare / 8 == 7
+
+                if (isWhitePromotion || isBlackPromotion) {
+                    pendingPromotionMove = move
+                    promotionColor = piece!!.color
+                } else {
+                    viewModel.onMoveMade(move)
+                }
+            }
         )
 
         Spacer(modifier = Modifier.height(16.dp))
@@ -47,6 +71,20 @@ fun ChessBoardScreen(
                 .padding(8.dp)
                 .fillMaxWidth(),
             lineHeight = 16.sp
+        )
+    }
+
+    // Prikaz dijaloga za promociju ako je potreban
+    pendingPromotionMove?.let { move ->
+        PromotionDialog(
+            color = promotionColor,
+            onPieceSelected = { selectedType ->
+                viewModel.onMoveMade(move.copy(promotionPiece = selectedType))
+                pendingPromotionMove = null
+            },
+            onDismiss = {
+                pendingPromotionMove = null
+            }
         )
     }
 }

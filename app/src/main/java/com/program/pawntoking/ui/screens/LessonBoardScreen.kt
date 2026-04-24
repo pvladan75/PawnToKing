@@ -2,6 +2,7 @@ package com.program.pawntoking.ui.screens
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -12,7 +13,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.program.pawntoking.domain.model.Move
+import com.program.pawntoking.domain.model.PieceColor
+import com.program.pawntoking.domain.model.PieceType
 import com.program.pawntoking.ui.components.ChessBoard
+import com.program.pawntoking.ui.components.PromotionDialog
 import com.program.pawntoking.ui.viewmodel.LessonViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -20,21 +25,29 @@ import com.program.pawntoking.ui.viewmodel.LessonViewModel
 fun LessonBoardScreen(
     viewModel: LessonViewModel,
     lessonId: String,
+    onBackClick: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val boardState by viewModel.boardState
-    val currentFen by viewModel.currentFen
+    val lessonTitle by viewModel.lessonTitle
     val feedbackMessage by viewModel.feedbackMessage
 
-    // Load the lesson when the screen is first shown
+    var pendingPromotionMove by remember { mutableStateOf<Move?>(null) }
+    var promotionColor by remember { mutableStateOf(PieceColor.WHITE) }
+
     LaunchedEffect(lessonId) {
-        viewModel.loadLesson("$lessonId.json")
+        viewModel.loadLesson(lessonId)
     }
 
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Lekcija: $lessonId") },
+                title = { Text(lessonTitle) },
+                navigationIcon = {
+                    IconButton(onClick = onBackClick) {
+                        Icon(Icons.Default.ArrowBack, contentDescription = "Nazad")
+                    }
+                },
                 actions = {
                     IconButton(onClick = { viewModel.restartLesson() }) {
                         Icon(Icons.Default.Refresh, contentDescription = "Restart")
@@ -52,21 +65,25 @@ fun LessonBoardScreen(
         ) {
             ChessBoard(
                 boardState = boardState,
-                onMoveMade = { viewModel.onMoveMade(it) }
+                onMoveMade = { move ->
+                    val piece = boardState[move.fromSquare]
+                    val isWhitePromotion = piece?.type == PieceType.PAWN && 
+                                          piece.color == PieceColor.WHITE && 
+                                          move.toSquare / 8 == 0
+                    val isBlackPromotion = piece?.type == PieceType.PAWN && 
+                                          piece.color == PieceColor.BLACK && 
+                                          move.toSquare / 8 == 7
+
+                    if (isWhitePromotion || isBlackPromotion) {
+                        pendingPromotionMove = move
+                        promotionColor = piece!!.color
+                    } else {
+                        viewModel.onMoveMade(move)
+                    }
+                }
             )
 
-            Spacer(modifier = Modifier.height(8.dp))
-
-            Text(
-                text = "FEN: $currentFen",
-                fontSize = 10.sp,
-                fontFamily = FontFamily.Monospace,
-                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
-                modifier = Modifier.fillMaxWidth(),
-                textAlign = TextAlign.Start
-            )
-
-            Spacer(modifier = Modifier.height(16.dp))
+            Spacer(modifier = Modifier.height(24.dp))
 
             feedbackMessage?.let {
                 Card(
@@ -85,25 +102,36 @@ fun LessonBoardScreen(
                 }
             } ?: run {
                 Text(
-                    text = "Napravi najbolji potez!",
+                    text = "Tvoj je potez. Pronađi najbolje rešenje!",
                     style = MaterialTheme.typography.bodyLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center
                 )
             }
 
             Spacer(modifier = Modifier.weight(1f))
 
-            Button(
+            OutlinedButton(
                 onClick = { viewModel.restartLesson() },
-                modifier = Modifier.fillMaxWidth(),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = MaterialTheme.colorScheme.secondary
-                )
+                modifier = Modifier.fillMaxWidth()
             ) {
                 Icon(Icons.Default.Refresh, contentDescription = null)
                 Spacer(Modifier.width(8.dp))
-                Text("Resetuj lekciju")
+                Text("Resetuj poziciju")
             }
         }
+    }
+
+    pendingPromotionMove?.let { move ->
+        PromotionDialog(
+            color = promotionColor,
+            onPieceSelected = { selectedType ->
+                viewModel.onMoveMade(move.copy(promotionPiece = selectedType))
+                pendingPromotionMove = null
+            },
+            onDismiss = {
+                pendingPromotionMove = null
+            }
+        )
     }
 }

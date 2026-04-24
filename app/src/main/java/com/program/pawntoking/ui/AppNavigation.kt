@@ -1,8 +1,6 @@
 package com.program.pawntoking.ui
 
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -12,16 +10,13 @@ import androidx.navigation.navArgument
 import com.program.pawntoking.ui.screens.ChessBoardScreen
 import com.program.pawntoking.ui.screens.LessonBoardScreen
 import com.program.pawntoking.ui.screens.ModuleSelectionScreen
-import com.program.pawntoking.ui.viewmodel.ChessViewModel
-import com.program.pawntoking.ui.viewmodel.GameViewModelFactory
-import com.program.pawntoking.ui.viewmodel.LessonViewModel
-import com.program.pawntoking.ui.viewmodel.ModuleViewModel
-import kotlinx.coroutines.launch
+import com.program.pawntoking.ui.screens.SubsectionSelectionScreen
+import com.program.pawntoking.ui.screens.TheoryScreen
+import com.program.pawntoking.ui.viewmodel.*
 
 @Composable
 fun AppNavigation(factory: GameViewModelFactory) {
     val navController = rememberNavController()
-    val scope = rememberCoroutineScope()
 
     NavHost(navController = navController, startDestination = "module_selection") {
         composable("module_selection") {
@@ -29,33 +24,46 @@ fun AppNavigation(factory: GameViewModelFactory) {
             ModuleSelectionScreen(
                 viewModel = viewModel,
                 onModuleClick = { moduleId ->
-                    // For now, if moduleId is "lesson_mate", navigate to lesson_play
-                    if (moduleId == "lesson_mate") {
-                        navController.navigate("lesson_play/lesson_mate_in_2")
-                    } else {
-                        scope.launch {
-                            val levelId = viewModel.getFirstLevelId(moduleId)
-                            if (levelId != null) {
-                                navController.navigate("chess_board/$levelId")
-                            }
-                        }
-                    }
+                    navController.navigate("subsection_selection/$moduleId")
                 }
             )
         }
+
         composable(
-            route = "chess_board/{levelId}",
-            arguments = listOf(navArgument("levelId") { type = NavType.StringType })
+            route = "subsection_selection/{moduleId}",
+            arguments = listOf(navArgument("moduleId") { type = NavType.StringType })
         ) { backStackEntry ->
-            val levelId = backStackEntry.arguments?.getString("levelId") ?: return@composable
-            val viewModel: ChessViewModel = viewModel(factory = factory)
-            
-            LaunchedEffect(levelId) {
-                viewModel.loadLevel(levelId)
-            }
-            
-            ChessBoardScreen(viewModel = viewModel)
+            val moduleId = backStackEntry.arguments?.getString("moduleId") ?: return@composable
+            val viewModel: SubsectionViewModel = viewModel(factory = factory)
+            SubsectionSelectionScreen(
+                viewModel = viewModel,
+                moduleId = moduleId,
+                onBackClick = { navController.popBackStack() },
+                onLessonTheoryClick = { lessonId ->
+                    navController.navigate("theory_view/$lessonId")
+                },
+                onLessonExerciseClick = { lessonId ->
+                    navController.navigate("lesson_play/$lessonId")
+                }
+            )
         }
+
+        composable(
+            route = "theory_view/{lessonId}",
+            arguments = listOf(navArgument("lessonId") { type = NavType.StringType })
+        ) { backStackEntry ->
+            val lessonId = backStackEntry.arguments?.getString("lessonId") ?: return@composable
+            val viewModel: TheoryViewModel = viewModel(factory = factory)
+            TheoryScreen(
+                viewModel = viewModel,
+                lessonId = lessonId,
+                onBackClick = { navController.popBackStack() },
+                onStartExercise = { id ->
+                    navController.navigate("lesson_play/$id")
+                }
+            )
+        }
+
         composable(
             route = "lesson_play/{lessonId}",
             arguments = listOf(navArgument("lessonId") { type = NavType.StringType })
@@ -65,8 +73,19 @@ fun AppNavigation(factory: GameViewModelFactory) {
             
             LessonBoardScreen(
                 viewModel = viewModel,
-                lessonId = lessonId
+                lessonId = lessonId,
+                onBackClick = { navController.popBackStack() }
             )
+        }
+
+        composable(
+            route = "chess_board/{levelId}",
+            arguments = listOf(navArgument("levelId") { type = NavType.StringType })
+        ) { backStackEntry ->
+            val levelId = backStackEntry.arguments?.getString("levelId") ?: return@composable
+            val viewModel: ChessViewModel = viewModel(factory = factory)
+            
+            ChessBoardScreen(viewModel = viewModel)
         }
     }
 }

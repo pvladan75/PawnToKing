@@ -1,5 +1,6 @@
 package com.program.pawntoking.ui.components
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectDragGestures
@@ -10,6 +11,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
@@ -23,7 +26,19 @@ import com.program.pawntoking.domain.model.Move
 import com.program.pawntoking.domain.model.Piece
 import com.program.pawntoking.domain.model.PieceColor
 import com.program.pawntoking.domain.model.PieceType
+import kotlin.math.atan2
+import kotlin.math.cos
 import kotlin.math.roundToInt
+import kotlin.math.sin
+
+/**
+ * Podaci o strelici na šahovskoj tabli.
+ */
+data class ChessArrow(
+    val from: Int,
+    val to: Int,
+    val color: Color
+)
 
 /**
  * Komponenta šahovske table.
@@ -32,7 +47,8 @@ import kotlin.math.roundToInt
 fun ChessBoard(
     boardState: Map<Int, Piece?>,
     onMoveMade: (Move) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    arrows: List<ChessArrow> = emptyList()
 ) {
     val labelsColor = Color.Gray
     val labelWidth = 24.dp
@@ -104,6 +120,60 @@ fun ChessBoard(
                                     onMoveMade = onMoveMade
                                 )
                             }
+                        }
+                    }
+
+                    // Iscrtavanje strelica (iznad figura sa alpha providnošću)
+                    Canvas(modifier = Modifier.fillMaxSize()) {
+                        arrows.forEach { arrow ->
+                            val fromRow = arrow.from / 8
+                            val fromCol = arrow.from % 8
+                            val toRow = arrow.to / 8
+                            val toCol = arrow.to % 8
+
+                            val startX = (fromCol + 0.5f) * squareSizePx
+                            val startY = (fromRow + 0.5f) * squareSizePx
+                            val endX = (toCol + 0.5f) * squareSizePx
+                            val endY = (toRow + 0.5f) * squareSizePx
+
+                            val start = Offset(startX, startY)
+                            val end = Offset(endX, endY)
+
+                            val arrowColor = arrow.color.copy(alpha = 0.5f)
+                            val strokeWidth = 8.dp.toPx()
+                            
+                            // Skratimo liniju malo pre kraja da se ne vidi "špic" kroz glavu strelice ako je predugačka
+                            // mada je alpha 0.5f pa se vidi svakako. Ali glava strelice je lepša ako je linija do nje.
+                            
+                            drawLine(
+                                color = arrowColor,
+                                start = start,
+                                end = end,
+                                strokeWidth = strokeWidth,
+                                cap = StrokeCap.Round
+                            )
+
+                            // Crtanje glave strelice
+                            val angle = atan2(end.y - start.y, end.x - start.x)
+                            val arrowHeadLength = 24.dp.toPx()
+                            val arrowHeadAngle = Math.PI / 6 // 30 stepeni
+
+                            val path = Path().apply {
+                                moveTo(end.x, end.y)
+                                lineTo(
+                                    end.x - arrowHeadLength * cos(angle - arrowHeadAngle).toFloat(),
+                                    end.y - arrowHeadLength * sin(angle - arrowHeadAngle).toFloat()
+                                )
+                                lineTo(
+                                    end.x - arrowHeadLength * cos(angle + arrowHeadAngle).toFloat(),
+                                    end.y - arrowHeadLength * sin(angle + arrowHeadAngle).toFloat()
+                                )
+                                close()
+                            }
+                            drawPath(
+                                path = path,
+                                color = arrowColor
+                            )
                         }
                     }
                 }

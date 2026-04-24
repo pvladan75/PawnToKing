@@ -23,13 +23,15 @@ class ChessViewModel(private val repository: GameRepository) : ViewModel() {
     private val _currentFen = mutableStateOf(gameEngine.toFen())
     val currentFen: State<String> = _currentFen
 
-    fun loadLevel(levelId: String) {
+    fun loadLevel(lessonId: String) {
         viewModelScope.launch {
-            val level = repository.getLevelById(levelId)
-            level?.let {
-                gameEngine.resetGame(it.initialFen)
-                updateUI()
-                checkBotMove()
+            val lesson = repository.getLessonById(lessonId)
+            lesson?.let {
+                it.initialFen?.let { fen ->
+                    gameEngine.resetGame(fen)
+                    updateUI()
+                    checkBotMove()
+                }
             }
         }
     }
@@ -48,7 +50,19 @@ class ChessViewModel(private val repository: GameRepository) : ViewModel() {
             viewModelScope.launch {
                 delay(500)
                 try {
-                    val bestMove = chessBot.calculateBestMove(depth = 3).await()
+                    val currentFen = gameEngine.toFen()
+                    
+                    // Pokušaj Stockfish
+                    val stockfishMoveStr = repository.getBestMove(currentFen, depth = 10)
+                    val bestMove = if (stockfishMoveStr != null) {
+                        android.util.Log.d("ChessViewModel", "Stockfish move: $stockfishMoveStr")
+                        Move.fromChessCoords(stockfishMoveStr)
+                    } else {
+                        // Fallback na stari AI
+                        android.util.Log.d("ChessViewModel", "Stockfish failed, fallback to local bot")
+                        chessBot.calculateBestMove(depth = 3).await()
+                    }
+
                     gameEngine.makeMove(bestMove)
                     updateUI()
                 } catch (e: Exception) {

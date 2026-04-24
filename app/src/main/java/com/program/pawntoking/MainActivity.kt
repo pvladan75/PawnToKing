@@ -32,14 +32,17 @@ class MainActivity : ComponentActivity() {
             applicationContext,
             AppDatabase::class.java,
             "pawn_to_king_db"
-        ).build()
+        ).fallbackToDestructiveMigration()
+         .build()
 
         // Initialize Repository
         repository = GameRepository(database, applicationContext)
         
-        // Sync Data
+        // Sync Data and Prepare Stockfish
         lifecycleScope.launch {
             repository.syncDataIfNeeded()
+            // Pokušaj pripreme Stockfish engine-a (iz jniLibs foldera)
+            repository.prepareStockfish()
         }
 
         // Initialize ViewModel Factory
