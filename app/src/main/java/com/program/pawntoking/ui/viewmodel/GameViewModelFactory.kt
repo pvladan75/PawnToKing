@@ -25,7 +25,7 @@ class GameViewModelFactory(private val repository: GameRepository) : ViewModelPr
             }
             modelClass.isAssignableFrom(LessonViewModel::class.java) -> {
                 @Suppress("UNCHECKED_CAST")
-                LessonViewModel(repository.getContext()) as T
+                LessonViewModel(repository) as T
             }
             else -> throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }

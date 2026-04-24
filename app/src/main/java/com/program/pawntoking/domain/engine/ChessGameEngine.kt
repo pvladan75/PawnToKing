@@ -402,6 +402,21 @@ class ChessGameEngine(initialFen: String = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R
 
     private fun isValid(r: Int, c: Int) = r in 0..7 && c in 0..7
 
+    fun isInCheck(color: PieceColor): Boolean {
+        val kingSquare = board.indexOfFirst { it?.type == PieceType.KING && it.color == color }
+        return if (kingSquare != -1) isSquareAttacked(kingSquare, color.opposite()) else false
+    }
+
+    fun isCheckmate(): Boolean {
+        if (!isInCheck(currentTurn)) return false
+        return getAllLegalMoves(currentTurn).isEmpty()
+    }
+
+    fun isStalemate(): Boolean {
+        if (isInCheck(currentTurn)) return false
+        return getAllLegalMoves(currentTurn).isEmpty()
+    }
+
     fun copy(): ChessGameEngine {
         val newEngine = ChessGameEngine()
         newEngine.board = this.board.copyOf()

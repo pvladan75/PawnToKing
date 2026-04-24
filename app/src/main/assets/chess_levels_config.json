@@ -50,6 +50,15 @@
               "initialFen": "8/8/8/3k4/8/8/8/4Q2K w - - 0 1",
               "targetCondition": "mate",
               "exampleMoves": []
+            },
+            {
+              "lessonId": "l5_practice_queen",
+              "type": "PRACTICE",
+              "title": "Izazov: Matiraj Stockfish-a",
+              "content": "Sada sledi pravi test! Stockfish će braniti crnog kralja najbolje što može. Tvoj zadatak je da ga matiraš damom i kraljem iz nasumične pozicije.",
+              "initialFen": "random_kqk",
+              "targetCondition": "mate",
+              "exampleMoves": []
             }
           ]
         }
