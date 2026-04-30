@@ -6,6 +6,9 @@ import com.program.pawntoking.data.local.entities.LessonEntity
 import com.program.pawntoking.data.local.entities.ModuleEntity
 import com.program.pawntoking.data.local.entities.SubsectionEntity
 import com.program.pawntoking.data.remote.ChessConfigDTO
+import com.program.pawntoking.data.remote.EndgameConfigDTO
+import com.program.pawntoking.data.remote.EndgamePositionDTO
+import com.program.pawntoking.domain.ai.Evaluation
 import com.program.pawntoking.domain.ai.StockfishEngine
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -35,22 +38,46 @@ class GameRepository(
         return stockfishEngine.getBestMove(fen, depth)
     }
 
+    suspend fun getEvaluation(fen: String, depth: Int = 10): Evaluation? {
+        return stockfishEngine.getEvaluation(fen, depth)
+    }
+
+    suspend fun getEndgameConfig(): EndgameConfigDTO? = withContext(Dispatchers.IO) {
+        try {
+            val inputStream = context.assets.open("endgames_config.json")
+            val reader = InputStreamReader(inputStream)
+            json.decodeFromString<EndgameConfigDTO>(reader.readText())
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    suspend fun getEndgamePositions(fileName: String): List<EndgamePositionDTO> = withContext(Dispatchers.IO) {
+        try {
+            val inputStream = context.assets.open(fileName)
+            val reader = InputStreamReader(inputStream)
+            json.decodeFromString<List<EndgamePositionDTO>>(reader.readText())
+        } catch (e: Exception) {
+            emptyList()
+        }
+    }
+
     suspend fun syncDataIfNeeded() = withContext(Dispatchers.IO) {
         try {
             android.util.Log.d("GameRepository", "Starting data sync check")
+            
+            // Sync standard modules
             val inputStream = context.assets.open("chess_levels_config.json")
             val reader = InputStreamReader(inputStream)
             val configString = reader.readText()
             val config = json.decodeFromString<ChessConfigDTO>(configString)
             
             for (moduleDto in config.modules) {
-                // Insert or update Module
                 database.moduleDao().insertModules(listOf(
                     ModuleEntity(moduleDto.id, moduleDto.title, moduleDto.isUnlocked)
                 ))
                 
                 for (subsectionDto in moduleDto.subsections) {
-                    // Insert or update Subsection
                     database.subsectionDao().insertSubsections(listOf(
                         SubsectionEntity(subsectionDto.id, moduleDto.id, subsectionDto.title)
                     ))
@@ -64,13 +91,25 @@ class GameRepository(
                             content = lessonDto.content,
                             initialFen = lessonDto.initialFen,
                             targetCondition = lessonDto.targetCondition,
-                            // U JSON-u je string, u DTO je List? Popravljamo da radi u oba slučaja
                             exampleMoves = lessonDto.exampleMoves?.joinToString(",") ?: ""
                         )
                     }
                     database.lessonDao().insertLessons(lessons)
                 }
             }
+
+            // Sync Endgames module as a virtual module (no lessons in Room for now, handled separately)
+            getEndgameConfig()?.let { endgameConfig ->
+                database.moduleDao().insertModules(listOf(
+                    ModuleEntity(endgameConfig.id, endgameConfig.title, endgameConfig.isUnlocked)
+                ))
+                
+                val subsections = endgameConfig.subsections.map { 
+                    SubsectionEntity(it.id, endgameConfig.id, it.title)
+                }
+                database.subsectionDao().insertSubsections(subsections)
+            }
+
         } catch (e: Exception) {
             android.util.Log.e("GameRepository", "Error during sync", e)
         }

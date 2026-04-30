@@ -48,6 +48,7 @@ fun ChessBoard(
     boardState: Map<Int, Piece?>,
     onMoveMade: (Move) -> Unit,
     modifier: Modifier = Modifier,
+    isFlipped: Boolean = false,
     arrows: List<ChessArrow> = emptyList()
 ) {
     val labelsColor = Color.Gray
@@ -64,14 +65,15 @@ fun ChessBoard(
 
         Column {
             Row(verticalAlignment = Alignment.Top) {
-                // Vertikalne oznake redova (8-1)
+                // Vertikalne oznake redova (8-1 ili 1-8)
                 Column(
                     modifier = Modifier
                         .width(labelWidth)
                         .height(boardSize),
                     verticalArrangement = Arrangement.Top
                 ) {
-                    for (rank in 8 downTo 1) {
+                    val ranks = if (isFlipped) 1..8 else 8 downTo 1
+                    for (rank in ranks) {
                         Box(
                             modifier = Modifier
                                 .height(squareSize)
@@ -112,24 +114,30 @@ fun ChessBoard(
                     // Iscrtavanje figura
                     boardState.forEach { (index, piece) ->
                         if (piece != null) {
+                            val displayIndex = if (isFlipped) 63 - index else index
                             key(index) {
                                 DraggablePiece(
                                     piece = piece,
                                     index = index,
+                                    displayIndex = displayIndex,
                                     squareSizePx = squareSizePx,
+                                    isFlipped = isFlipped,
                                     onMoveMade = onMoveMade
                                 )
                             }
                         }
                     }
 
-                    // Iscrtavanje strelica (iznad figura sa alpha providnošću)
+                    // Iscrtavanje strelica
                     Canvas(modifier = Modifier.fillMaxSize()) {
                         arrows.forEach { arrow ->
-                            val fromRow = arrow.from / 8
-                            val fromCol = arrow.from % 8
-                            val toRow = arrow.to / 8
-                            val toCol = arrow.to % 8
+                            val fromIndex = if (isFlipped) 63 - arrow.from else arrow.from
+                            val toIndex = if (isFlipped) 63 - arrow.to else arrow.to
+                            
+                            val fromRow = fromIndex / 8
+                            val fromCol = fromIndex % 8
+                            val toRow = toIndex / 8
+                            val toCol = toIndex % 8
 
                             val startX = (fromCol + 0.5f) * squareSizePx
                             val startY = (fromRow + 0.5f) * squareSizePx
@@ -142,9 +150,6 @@ fun ChessBoard(
                             val arrowColor = arrow.color.copy(alpha = 0.5f)
                             val strokeWidth = 8.dp.toPx()
                             
-                            // Skratimo liniju malo pre kraja da se ne vidi "špic" kroz glavu strelice ako je predugačka
-                            // mada je alpha 0.5f pa se vidi svakako. Ali glava strelice je lepša ako je linija do nje.
-                            
                             drawLine(
                                 color = arrowColor,
                                 start = start,
@@ -156,7 +161,7 @@ fun ChessBoard(
                             // Crtanje glave strelice
                             val angle = atan2(end.y - start.y, end.x - start.x)
                             val arrowHeadLength = 24.dp.toPx()
-                            val arrowHeadAngle = Math.PI / 6 // 30 stepeni
+                            val arrowHeadAngle = Math.PI / 6
 
                             val path = Path().apply {
                                 moveTo(end.x, end.y)
@@ -179,13 +184,14 @@ fun ChessBoard(
                 }
             }
 
-            // Horizontalne oznake kolona (a-h)
+            // Horizontalne oznake kolona (a-h ili h-a)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(start = labelWidth)
             ) {
-                for (file in 0 until 8) {
+                val files = if (isFlipped) 7 downTo 0 else 0 until 8
+                for (file in files) {
                     val letter = ('a' + file).toString()
                     Box(
                         modifier = Modifier
@@ -210,15 +216,16 @@ fun ChessBoard(
 fun DraggablePiece(
     piece: Piece,
     index: Int,
+    displayIndex: Int,
     squareSizePx: Float,
+    isFlipped: Boolean,
     onMoveMade: (Move) -> Unit
 ) {
     var offset by remember { mutableStateOf(Offset.Zero) }
     var isDragging by remember { mutableStateOf(false) }
 
-    // FEN index 0 je a8 (top-left)
-    val row = index / 8
-    val col = index % 8
+    val row = displayIndex / 8
+    val col = displayIndex % 8
 
     val initialX = col * squareSizePx
     val initialY = row * squareSizePx
@@ -246,7 +253,8 @@ fun DraggablePiece(
                         val targetRow = (finalY / squareSizePx).toInt()
 
                         if (targetCol in 0..7 && targetRow in 0..7) {
-                            val targetIndex = targetRow * 8 + targetCol
+                            val targetDisplayIndex = targetRow * 8 + targetCol
+                            val targetIndex = if (isFlipped) 63 - targetDisplayIndex else targetDisplayIndex
                             if (targetIndex != index) {
                                 onMoveMade(Move(fromSquare = index, toSquare = targetIndex))
                             }
@@ -272,7 +280,7 @@ fun DraggablePiece(
         Image(
             painter = painterResource(id = piece.getDrawableRes()),
             contentDescription = "$colorPrefix $typeName",
-            modifier = Modifier.fillMaxSize(0.9f) // Blago povećano za bolju vidljivost vektora
+            modifier = Modifier.fillMaxSize(0.9f)
         )
     }
 }

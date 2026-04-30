@@ -6,13 +6,17 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.*
 
+data class Evaluation(
+    val type: String, // "cp" for centipawns, "mate" for mate in N
+    val value: Int
+)
+
 class StockfishEngine(private val context: Context) {
     private var process: Process? = null
     private var reader: BufferedReader? = null
     private var writer: BufferedWriter? = null
 
     private val enginePath: String by lazy {
-        // Putanja do "biblioteke" koju smo podmetnuli Androidu
         "${context.applicationInfo.nativeLibraryDir}/libstockfish.so"
     }
 
@@ -38,13 +42,6 @@ class StockfishEngine(private val context: Context) {
             Log.d("Stockfish", "Engine started successfully")
         } catch (e: Exception) {
             Log.e("Stockfish", "Start failed: ${e.message}")
-        }
-    }
-
-    private fun showToast(msg: String) {
-        val handler = android.os.Handler(android.os.Looper.getMainLooper())
-        handler.post {
-            android.widget.Toast.makeText(context, msg, android.widget.Toast.LENGTH_LONG).show()
         }
     }
 
@@ -78,18 +75,12 @@ class StockfishEngine(private val context: Context) {
     }
 
     suspend fun getBestMove(fen: String, depth: Int = 10): String? = withContext(Dispatchers.IO) {
-        start() // Osiguraj da je pokrenut
+        start()
         
-        if (process == null) {
-            Log.e("Stockfish", "Process is null, cannot get move")
-            return@withContext null
-        }
+        if (process == null) return@withContext null
 
         sendCommand("isready")
-        if (!waitForResponse("readyok", 3000)) {
-            Log.e("Stockfish", "readyok timeout")
-            return@withContext null
-        }
+        if (!waitForResponse("readyok", 3000)) return@withContext null
 
         sendCommand("position fen $fen")
         sendCommand("go depth $depth")
@@ -97,9 +88,8 @@ class StockfishEngine(private val context: Context) {
         var bestMove: String? = null
         try {
             val startTime = System.currentTimeMillis()
-            while (System.currentTimeMillis() - startTime < 10000) { // Max 10 sekundi čekanja na potez
+            while (System.currentTimeMillis() - startTime < 10000) {
                 val line = reader?.readLine() ?: break
-                Log.d("Stockfish", "Output: $line")
                 if (line.startsWith("bestmove")) {
                     bestMove = line.split(" ")[1]
                     break
@@ -111,18 +101,47 @@ class StockfishEngine(private val context: Context) {
         bestMove
     }
 
+    suspend fun getEvaluation(fen: String, depth: Int = 12): Evaluation? = withContext(Dispatchers.IO) {
+        start()
+        if (process == null) return@withContext null
+
+        sendCommand("isready")
+        if (!waitForResponse("readyok", 3000)) return@withContext null
+
+        sendCommand("position fen $fen")
+        sendCommand("go depth $depth")
+
+        var lastEval: Evaluation? = null
+        try {
+            val startTime = System.currentTimeMillis()
+            while (System.currentTimeMillis() - startTime < 10000) {
+                val line = reader?.readLine() ?: break
+                if (line.contains("info depth") && line.contains("score")) {
+                    val parts = line.split(" ")
+                    val scoreIdx = parts.indexOf("score")
+                    if (scoreIdx != -1) {
+                        val type = parts[scoreIdx + 1] // "cp" or "mate"
+                        val value = parts[scoreIdx + 2].toIntOrNull() ?: 0
+                        lastEval = Evaluation(type, value)
+                    }
+                }
+                if (line.startsWith("bestmove")) break
+            }
+        } catch (e: Exception) {
+            Log.e("Stockfish", "Error reading evaluation", e)
+        }
+        lastEval
+    }
+
     private fun waitForResponse(expected: String, timeoutMs: Long): Boolean {
         val startTime = System.currentTimeMillis()
-        Log.d("Stockfish", "Waiting for response: $expected (timeout: $timeoutMs ms)")
         while (System.currentTimeMillis() - startTime < timeoutMs) {
             try {
                 if (reader?.ready() == true) {
                     val line = reader?.readLine() ?: break
-                    Log.d("Stockfish", "Output (wait): $line")
                     if (line.contains(expected)) return true
                 }
             } catch (e: Exception) {
-                Log.e("Stockfish", "Error during waitForResponse", e)
                 break
             }
             Thread.sleep(100)

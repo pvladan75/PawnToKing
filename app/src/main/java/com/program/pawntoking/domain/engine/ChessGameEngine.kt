@@ -20,6 +20,8 @@ class ChessGameEngine(initialFen: String = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R
         private set
     var canBlackCastleQueenside: Boolean = true
         private set
+    var halfMoveClock: Int = 0
+        private set
 
     init {
         resetGame(initialFen)

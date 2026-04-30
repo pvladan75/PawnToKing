@@ -1,0 +1,37 @@
+{
+    "id": "m2_endgames",
+    "title": "Završnice",
+    "isUnlocked": true,
+    "subsections": [
+        {
+            "id": "sub_pawn",
+            "title": "Pešačke završnice",
+            "file": "PawnEnding.json"
+        },
+        {
+            "id": "sub_rook_pawn",
+            "title": "Topovske završnice (Top i pešak)",
+            "file": "RookPawnVsRook.json"
+        },
+        {
+            "id": "sub_queen_rook",
+            "title": "Dama protiv topa",
+            "file": "QueenVsRook.json"
+        },
+        {
+            "id": "sub_bishop_knight",
+            "title": "Lovac protiv skakača",
+            "file": "BishopVsKnight.json"
+        },
+        {
+            "id": "sub_rook_bishop",
+            "title": "Top i lovac protiv topa",
+            "file": "RookBishopVsRook.json"
+        },
+        {
+            "id": "sub_double_bishop",
+            "title": "Dva lovca protiv lovca i skakača",
+            "file": "DoubleBishopVsBishopKnight.json"
+        }
+    ]
+}

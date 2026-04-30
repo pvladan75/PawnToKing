@@ -8,6 +8,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.program.pawntoking.ui.screens.ChessBoardScreen
+import com.program.pawntoking.ui.screens.EndgameBoardScreen
 import com.program.pawntoking.ui.screens.LessonBoardScreen
 import com.program.pawntoking.ui.screens.ModuleSelectionScreen
 import com.program.pawntoking.ui.screens.SubsectionSelectionScreen
@@ -44,7 +45,24 @@ fun AppNavigation(factory: GameViewModelFactory) {
                 },
                 onLessonExerciseClick = { lessonId ->
                     navController.navigate("lesson_play/$lessonId")
+                },
+                onEndgameClick = { subsectionId ->
+                    navController.navigate("endgame_play/$subsectionId")
                 }
+            )
+        }
+
+        composable(
+            route = "endgame_play/{subsectionId}",
+            arguments = listOf(navArgument("subsectionId") { type = NavType.StringType })
+        ) { backStackEntry ->
+            val subsectionId = backStackEntry.arguments?.getString("subsectionId") ?: return@composable
+            val viewModel: EndgameViewModel = viewModel(factory = factory)
+            
+            EndgameBoardScreen(
+                viewModel = viewModel,
+                subsectionId = subsectionId,
+                onBackClick = { navController.popBackStack() }
             )
         }
 

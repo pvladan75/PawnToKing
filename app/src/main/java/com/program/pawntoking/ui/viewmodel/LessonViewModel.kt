@@ -7,14 +7,12 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.program.pawntoking.data.GameRepository
 import com.program.pawntoking.data.local.entities.LessonEntity
-import com.program.pawntoking.domain.LessonNodeDTO
 import com.program.pawntoking.domain.LessonStateManager
 import com.program.pawntoking.domain.LessonTreeDTO
 import com.program.pawntoking.domain.MoveResult
 import com.program.pawntoking.domain.model.Move
 import com.program.pawntoking.domain.model.Piece
 import com.program.pawntoking.domain.engine.ChessGameEngine
-import com.program.pawntoking.domain.model.PieceType
 import com.program.pawntoking.domain.model.PracticePosition
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -31,17 +29,11 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
     private val _boardState = mutableStateOf<Map<Int, Piece?>>(emptyMap())
     val boardState: State<Map<Int, Piece?>> = _boardState
 
-    private val _currentFen = mutableStateOf(gameEngine.toFen())
-    val currentFen: State<String> = _currentFen
-
     private val _feedbackMessage = mutableStateOf<String?>(null)
     val feedbackMessage: State<String?> = _feedbackMessage
 
     private val _lessonTitle = mutableStateOf("Lekcija")
     val lessonTitle: State<String> = _lessonTitle
-
-    private val _lessonContent = mutableStateOf<String?>(null)
-    val lessonContent: State<String?> = _lessonContent
 
     private var currentLesson: LessonEntity? = null
 
@@ -60,7 +52,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                 
                 withContext(Dispatchers.Main) {
                     _lessonTitle.value = lesson.title
-                    _lessonContent.value = lesson.content
                     
                     if (lesson.type == "PRACTICE") {
                         loadPracticeLesson(lesson)
@@ -89,13 +80,12 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                 stateManager.loadLesson(tree)
                 updateUIState()
             }
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             Log.e("LessonVM", "Theory/Exercise JSON not found, using initialFen if available")
             withContext(Dispatchers.Main) {
                 lesson.initialFen?.let {
                     gameEngine.resetGame(it)
                     _boardState.value = getMapFromBoard(gameEngine.board)
-                    _currentFen.value = gameEngine.toFen()
                 }
             }
         }
@@ -112,7 +102,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
             withContext(Dispatchers.Main) {
                 gameEngine.resetGame(fenToUse)
                 _boardState.value = getMapFromBoard(gameEngine.board)
-                _currentFen.value = gameEngine.toFen()
                 _feedbackMessage.value = "Srećno! Na potezu si."
             }
         }
@@ -150,7 +139,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                 _feedbackMessage.value = null
                 gameEngine.makeMove(move)
                 _boardState.value = getMapFromBoard(gameEngine.board)
-                _currentFen.value = gameEngine.toFen()
 
                 if (result.engineResponse != null) {
                     viewModelScope.launch {
@@ -159,7 +147,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                         if (engineMove != null) {
                             gameEngine.makeMove(engineMove)
                             _boardState.value = getMapFromBoard(gameEngine.board)
-                            _currentFen.value = gameEngine.toFen()
                             checkGameEnd()
                         }
                     }
@@ -177,7 +164,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                     if (legalMoves.any { it.toSquare == move.toSquare }) {
                         gameEngine.makeMove(move)
                         _boardState.value = getMapFromBoard(gameEngine.board)
-                        _currentFen.value = gameEngine.toFen()
                         _feedbackMessage.value = null
                         checkGameEnd()
                     } else {
@@ -195,7 +181,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
         if (legalMoves.any { it.toSquare == move.toSquare }) {
             gameEngine.makeMove(move)
             _boardState.value = getMapFromBoard(gameEngine.board)
-            _currentFen.value = gameEngine.toFen()
             _feedbackMessage.value = null
 
             val isOver = checkGameEnd()
@@ -210,7 +195,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
                             if (engineMove != null) {
                                 gameEngine.makeMove(engineMove)
                                 _boardState.value = getMapFromBoard(gameEngine.board)
-                                _currentFen.value = gameEngine.toFen()
                                 checkGameEnd()
                             }
                         }
@@ -254,7 +238,6 @@ class LessonViewModel(private val repository: GameRepository) : ViewModel() {
             }
         }
         _boardState.value = getMapFromBoard(gameEngine.board)
-        _currentFen.value = gameEngine.toFen()
     }
 
     private fun getMapFromBoard(board: Array<Piece?>): Map<Int, Piece?> {

@@ -8,11 +8,9 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.program.pawntoking.domain.model.Move
 import com.program.pawntoking.domain.model.PieceColor
 import com.program.pawntoking.domain.model.PieceType
@@ -25,8 +23,8 @@ import com.program.pawntoking.ui.viewmodel.LessonViewModel
 fun LessonBoardScreen(
     viewModel: LessonViewModel,
     lessonId: String,
-    onBackClick: () -> Unit = {},
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onBackClick: () -> Unit = {}
 ) {
     val boardState by viewModel.boardState
     val lessonTitle by viewModel.lessonTitle
@@ -40,6 +38,7 @@ fun LessonBoardScreen(
     }
 
     Scaffold(
+        modifier = modifier,
         topBar = {
             TopAppBar(
                 title = { Text(lessonTitle) },
@@ -76,7 +75,7 @@ fun LessonBoardScreen(
 
                     if (isWhitePromotion || isBlackPromotion) {
                         pendingPromotionMove = move
-                        promotionColor = piece!!.color
+                        promotionColor = piece.color
                     } else {
                         viewModel.onMoveMade(move)
                     }

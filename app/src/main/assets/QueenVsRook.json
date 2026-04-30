@@ -1,0 +1,7865 @@
+[
+    {
+        "fen": "1R6/8/1P3k2/1Pp1p2p/2P1q1p1/2P5/1K4PP/8 b - - 0 54",
+        "eval": 437,
+        "difficulty": 1,
+        "solution": [
+            "e4c4",
+            "b2c2",
+            "c4e2",
+            "c2c1",
+            "e2b5",
+            "c1c2"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Levitsky, Stepan M",
+        "date": "1913.??.??",
+        "result": "0-1",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3P1pk1/2K2Qpp/2P5/8/3r4/7P/8 b - - 0 59",
+        "eval": 614,
+        "difficulty": 5,
+        "solution": [
+            "g7f6",
+            "c6c7",
+            "f6e7",
+            "c5c6",
+            "d3d6",
+            "c7b6"
+        ],
+        "white": "Levitsky, Stepan M",
+        "black": "Alekhine, Alexander",
+        "date": "1913.??.??",
+        "result": "0-1",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6p1/2p3r1/1p1p4/7Q/8/PP5K/8 b - - 0 45",
+        "eval": 515,
+        "difficulty": 8,
+        "solution": [
+            "g6h6",
+            "h2g3",
+            "h6h4",
+            "g3h4",
+            "g8f7",
+            "h4g4"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Gilg, Karl",
+        "date": "1925.??.??",
+        "result": "0-1",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p5p1/PP6/2P4p/6q1/3p2P1/6KP/4R3 w - - 0 43",
+        "eval": 387,
+        "difficulty": 8,
+        "solution": [
+            "b6b7",
+            "d3d2",
+            "b7b8q",
+            "g8h7",
+            "b8b1",
+            "g7g6"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Mirlas, Luis",
+        "date": "1926.??.??",
+        "result": "1-0",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p5p1/6p1/8/4KP2/8/P3R1P1/2q5 b - - 1 43",
+        "eval": 493,
+        "difficulty": 4,
+        "solution": [
+            "c1c3",
+            "e2f2",
+            "c3g3",
+            "f2c2",
+            "g3g4",
+            "e4e3"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Molina, Raul",
+        "date": "1926.??.??",
+        "result": "0-1",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/7p/4p1p1/3p3k/5K2/4r3/7P/8 b - - 3 51",
+        "eval": 772,
+        "difficulty": 8,
+        "solution": [
+            "d5d4",
+            "f8h6",
+            "h5h6",
+            "h2h4",
+            "e6e5",
+            "f4g4"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Daly, HB.",
+        "date": "1929.??.??",
+        "result": "0-1",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2q5/7P/8/1p4k1/p6R/P7/KP6/8 w - - 2 53",
+        "eval": 557,
+        "difficulty": 8,
+        "solution": [
+            "h7h8q",
+            "c8e6",
+            "a2b1",
+            "e6e1",
+            "b1c2",
+            "e1f2"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Lilienthal, Andor",
+        "date": "1933.??.??",
+        "result": "1-0",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/4k2p/7r/3p1pp1/8/2PK1P2/6PP/8 w - - 1 49",
+        "eval": 632,
+        "difficulty": 4,
+        "solution": [
+            "b8b7",
+            "e7e8",
+            "b7c8",
+            "e8e7",
+            "c8c7",
+            "e7f6"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Gledhill, HB.",
+        "date": "1933.??.??",
+        "result": "1-0",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/2p3r1/p7/5k2/2Q4P/7K/8 w - - 1 50",
+        "eval": 373,
+        "difficulty": 1,
+        "solution": [
+            "c3a5",
+            "h7h6",
+            "h3h4",
+            "f4g4",
+            "a5d8",
+            "g4f5"
+        ],
+        "white": "Alekhine, Alexander",
+        "black": "Lokvenc, Josef",
+        "date": "1943.??.??",
+        "result": "1-0",
+        "database": "Alekhine.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/ppp5/2kp4/4p3/2q1P1R1/2P1P3/P1P4P/6K1 b - - 0 37",
+        "eval": 679,
+        "difficulty": 1,
+        "solution": [
+            "c4a2",
+            "g1f2",
+            "a2c2",
+            "f2g3",
+            "c2d2",
+            "g4g8"
+        ],
+        "white": "Bernstein, Jacob",
+        "black": "Capablanca, Jose Raul",
+        "date": "1916.??.??",
+        "result": "0-1",
+        "database": "Capablanca.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3R2q1/pp4kp/6p1/5p2/8/4P2P/PP3PP1/6K1 w - - 0 28",
+        "eval": 306,
+        "difficulty": 5,
+        "solution": [
+            "d8g8",
+            "g7g8",
+            "g2g4",
+            "g8g7",
+            "g4f5",
+            "g6f5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Johansson,P",
+        "date": "2002.01.05",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/3p1k2/1P2p3/P1P3RK/5qP1/7P/8 b - - 1 42",
+        "eval": 582,
+        "difficulty": 6,
+        "solution": [
+            "f3g2",
+            "h2h3",
+            "g2b7",
+            "g4g5",
+            "b7h7",
+            "h4g4"
+        ],
+        "white": "Antal,Ge",
+        "black": "Carlsen,M",
+        "date": "2003.12.18",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4K2k/7p/Q5p1/5rP1/8/8/8 w - - 1 77",
+        "eval": 408,
+        "difficulty": 6,
+        "solution": [
+            "a5e5",
+            "h7g6",
+            "e5d5",
+            "g6h7",
+            "d5d3",
+            "h7g7"
+        ],
+        "white": "Carlsen,M",
+        "black": "Lie,K",
+        "date": "2004.07.10",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/2q2p1p/8/4pRP1/4P3/5P2/6K1 b - - 0 90",
+        "eval": 333,
+        "difficulty": 4,
+        "solution": [
+            "c6a4",
+            "g1f1",
+            "a4c2",
+            "f1g2",
+            "c2b1",
+            "f4f5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Hillarp Persson,T",
+        "date": "2006.03.10",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6rQ/1p2k3/8/P7/5K2/8/8/8 w - - 0 88",
+        "eval": 1268,
+        "difficulty": 5,
+        "solution": [
+            "h8g8",
+            "e7d7",
+            "f4e5",
+            "d7c7",
+            "e5d4",
+            "c7d7"
+        ],
+        "white": "Carlsen,M",
+        "black": "Erenburg,S",
+        "date": "2006.03.16",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3R4/p4ppk/1p6/6P1/6K1/3q4/8 w - - 0 54",
+        "eval": 500,
+        "difficulty": 5,
+        "solution": [
+            "d7d2",
+            "b5b4",
+            "g3f4",
+            "a6a5",
+            "d2a2",
+            "h6g7"
+        ],
+        "white": "Carlsen,M",
+        "black": "Morozevich,A",
+        "date": "2007.03.28",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/1r3pk1/3Qp1pp/8/5P2/6PP/4K3 w - - 0 49",
+        "eval": 350,
+        "difficulty": 2,
+        "solution": [
+            "d5g8",
+            "g6f5",
+            "g8h7",
+            "f5e6",
+            "h7h5",
+            "b6b1"
+        ],
+        "white": "Carlsen,M",
+        "black": "Radjabov,T",
+        "date": "2007.05.18",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/R4p2/1pp4p/2Pp1p1q/3P3P/1P3PP1/P4K2/8 w - - 0 38",
+        "eval": 700,
+        "difficulty": 5,
+        "solution": [
+            "c5b6",
+            "f5f4",
+            "b6b7",
+            "f4g3",
+            "f2e2",
+            "e8d7"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Carlsen,M",
+        "date": "2007.11.21",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/1p4k1/p7/3p3p/4r1p1/8/P1P5/K7 w - - 0 33",
+        "eval": 285,
+        "difficulty": 3,
+        "solution": [
+            "e8h5",
+            "g7f6",
+            "h5d5",
+            "e4e1",
+            "a1b2",
+            "e1e5"
+        ],
+        "white": "Anand,V",
+        "black": "Carlsen,M",
+        "date": "2008.08.03",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1R6/P1p4k/2Pp2p1/7p/7P/6PK/4q3 b - - 1 69",
+        "eval": 551,
+        "difficulty": 2,
+        "solution": [
+            "e1e5",
+            "h2g1",
+            "e5a1",
+            "g1f2",
+            "a1a6",
+            "b7b6"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Carlsen,M",
+        "date": "2008.08.30",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/1p2p3/p3Q3/2p1P3/3r3p/8/PP6/1K6 w - - 0 41",
+        "eval": 414,
+        "difficulty": 4,
+        "solution": [
+            "a2a3",
+            "a6a5",
+            "e6c8",
+            "d4d8",
+            "c8f5",
+            "d8d5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Morozevich,A",
+        "date": "2009.03.20",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5ppk/3r3p/8/PP6/3pQ2P/6P1/6K1 b - - 0 43",
+        "eval": 449,
+        "difficulty": 8,
+        "solution": [
+            "d3d2",
+            "e3e4",
+            "g7g6",
+            "g1h2",
+            "d2d1q",
+            "e4f4"
+        ],
+        "white": "Zhigalko,S",
+        "black": "Carlsen,M",
+        "date": "2015.10.12",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/8/5k2/5q2/6R1/6K1 b - - 1 74",
+        "eval": 488,
+        "difficulty": 6,
+        "solution": [
+            "f3d5",
+            "g1h2",
+            "f4f3",
+            "h2h1",
+            "d5e4",
+            "h1h2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Karjakin,Sergey",
+        "date": "2016.12.29",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/3p4/8/4K1Q1/2kr2p1/8 b - - 1 78",
+        "eval": 1158,
+        "difficulty": 6,
+        "solution": [
+            "d2d3",
+            "e3f4",
+            "d3g3",
+            "f4g3",
+            "g2g1q",
+            "g3f4"
+        ],
+        "white": "Ding Liren",
+        "black": "Carlsen,M",
+        "date": "2017.11.14",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "k7/1p6/p7/8/2P3q1/P1K5/1PR5/8 b - - 0 61",
+        "eval": 352,
+        "difficulty": 2,
+        "solution": [
+            "g4h3",
+            "c3d2",
+            "h3h6",
+            "d2c3",
+            "h6e3",
+            "c3b4"
+        ],
+        "white": "Carlsen,M",
+        "black": "Lalith,B",
+        "date": "2018.02.28",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6p1/2Q2r2/5P2/6p1/6K1/8/8 w - - 1 52",
+        "eval": 314,
+        "difficulty": 4,
+        "solution": [
+            "c6a8",
+            "g8h7",
+            "a8d5",
+            "h7h8",
+            "g3g4",
+            "f6g6"
+        ],
+        "white": "Carlsen,M",
+        "black": "Topalov,V",
+        "date": "2018.04.26",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6p1/5p2/5k2/3q1P2/7P/6PK/5R2 b - - 1 55",
+        "eval": 356,
+        "difficulty": 6,
+        "solution": [
+            "d4d2",
+            "f1f3",
+            "g7g6",
+            "f3f1",
+            "f5e4",
+            "h3h4"
+        ],
+        "white": "Wei Yi",
+        "black": "Carlsen,M",
+        "date": "2019.05.10",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/8/8/2p5/3r4/2K3k1/8 w - - 1 62",
+        "eval": 227,
+        "difficulty": 2,
+        "solution": [
+            "e8e4",
+            "g2f2",
+            "e4c4",
+            "d3f3",
+            "c2d1",
+            "f3g3"
+        ],
+        "white": "Carlsen,M",
+        "black": "Vachier Lagrave,M",
+        "date": "2019.08.13",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2k5/2p5/3r4/1Q3K2/8/8/8 w - - 11 59",
+        "eval": 209,
+        "difficulty": 4,
+        "solution": [
+            "f4e4",
+            "d5b5",
+            "b4e7",
+            "c7b6",
+            "e7d6",
+            "b5d5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Matlakov,M",
+        "date": "2019.10.20",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/3p1kp1/4r2p/3Q4/7P/6P1/6K1 w - - 0 40",
+        "eval": 260,
+        "difficulty": 3,
+        "solution": [
+            "d4d6",
+            "e5e6",
+            "d6d4",
+            "f6e7",
+            "g1h2",
+            "e7f8"
+        ],
+        "white": "Carlsen,M",
+        "black": "Aronian,L",
+        "date": "2019.11.25",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6P1/4R3/2p5/5k2/7K/5q2 b - - 0 67",
+        "eval": 9999,
+        "difficulty": 2,
+        "solution": [
+            "f1g2"
+        ],
+        "white": "Firouzja,Alireza",
+        "black": "Carlsen,M",
+        "date": "2020.04.15",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/K5k1/8/P7/8/5Qr1/8 w - - 0 58",
+        "eval": 9987,
+        "difficulty": 5,
+        "solution": [
+            "f2g2",
+            "g6f5",
+            "a6b6",
+            "f5f4",
+            "a4a5",
+            "f4f5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Firouzja,Alireza",
+        "date": "2021.02.27",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6p1/p7/4kRK1/P5P1/7P/8/3q4 b - - 1 53",
+        "eval": 402,
+        "difficulty": 4,
+        "solution": [
+            "e5e6",
+            "g5g6",
+            "d1a4",
+            "g6g7",
+            "a6a5",
+            "f5f6"
+        ],
+        "white": "Nepomniachtchi,I",
+        "black": "Carlsen,M",
+        "date": "2021.03.19",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1P3pk1/4p1p1/3p1q1p/7P/4P1P1/8/5RK1 b - - 0 39",
+        "eval": 456,
+        "difficulty": 8,
+        "solution": [
+            "f5e5",
+            "f1f2",
+            "e5g3",
+            "g1f1",
+            "g3b8",
+            "f2b2"
+        ],
+        "white": "Carlsen,M",
+        "black": "So,W",
+        "date": "2021.05.31",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5r1p/6pk/8/8/5QKP/8/8 b - - 0 71",
+        "eval": 602,
+        "difficulty": 5,
+        "solution": [
+            "f7f3",
+            "g3f3",
+            "h6h5",
+            "f3g2",
+            "h5g5",
+            "g2g3"
+        ],
+        "white": "Carlsen,M",
+        "black": "Bortnyk,Olexandr",
+        "date": "2021.06.23",
+        "result": "1/2-1/2",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/2pK4/2p4p/2k4P/8/3r2P1/8 w - - 1 52",
+        "eval": 521,
+        "difficulty": 3,
+        "solution": [
+            "d6c6",
+            "d2c2",
+            "e8h5",
+            "c4b4",
+            "h5f5",
+            "c2c1"
+        ],
+        "white": "Bortnyk,Olexandr",
+        "black": "Carlsen,M",
+        "date": "2021.06.23",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5pp1/4p2p/Q7/8/7P/p5K1/3r4 b - - 0 41",
+        "eval": 784,
+        "difficulty": 6,
+        "solution": [
+            "a2a1q",
+            "a5a1",
+            "d1a1",
+            "h3h4",
+            "g8h7",
+            "h4h5"
+        ],
+        "white": "Bortnyk,Olexandr",
+        "black": "Carlsen,M",
+        "date": "2021.06.23",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3R4/3P2pk/2p4p/8/8/Pq5P/1P1K2P1/8 b - - 1 47",
+        "eval": 564,
+        "difficulty": 3,
+        "solution": [
+            "b3b2",
+            "d2e1",
+            "b2c3",
+            "e1e2",
+            "c3c4",
+            "e2d2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Tang,Andrew",
+        "date": "2021.06.23",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/5pk1/8/2r4p/5P2/7K/8/8 w - - 1 53",
+        "eval": 443,
+        "difficulty": 4,
+        "solution": [
+            "b8b1",
+            "c5c6",
+            "b1b2",
+            "g7g8",
+            "f4f5",
+            "c6c5"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Carlsen,M",
+        "date": "2021.09.12",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1q6/8/8/8/4kp2/2P4R/6P1/6K1 b - - 0 67",
+        "eval": 314,
+        "difficulty": 6,
+        "solution": [
+            "b8b2",
+            "g1h2",
+            "b2c1",
+            "h3f3",
+            "c1e3",
+            "c3c4"
+        ],
+        "white": "Carlsen,M",
+        "black": "Radjabov,T",
+        "date": "2021.10.02",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/1K4p1/P7/5P2/1R2P3/8/7q b - - 0 46",
+        "eval": 342,
+        "difficulty": 4,
+        "solution": [
+            "h1e4",
+            "b6a7",
+            "e4e7",
+            "b3b7",
+            "e7c5",
+            "a7a6"
+        ],
+        "white": "Nepomniachtchi,I",
+        "black": "Carlsen,M",
+        "date": "2021.12.10",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/8/1K3p2/5pkp/8/2r3P1/3p3P/8 w - - 0 56",
+        "eval": 372,
+        "difficulty": 4,
+        "solution": [
+            "a8g8",
+            "g5h6",
+            "g8d8",
+            "c3b3",
+            "b6c5",
+            "b3b2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Giri,A",
+        "date": "2022.04.24",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "k1r5/p7/Pp4P1/3p3p/2pP1PQ1/2P2K2/8/8 b - - 0 50",
+        "eval": 350,
+        "difficulty": 5,
+        "solution": [
+            "h5g4",
+            "f3g4",
+            "b6b5",
+            "g4f3",
+            "b5b4",
+            "f3e2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Rapport,R",
+        "date": "2022.12.30",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q3k2/5p2/4p3/2K1P3/8/8/8/1r6 b - - 0 61",
+        "eval": 642,
+        "difficulty": 5,
+        "solution": [
+            "b1b8",
+            "c5d4",
+            "b8d8",
+            "d4e4",
+            "f8g7",
+            "e4f4"
+        ],
+        "white": "Badmatsyrenov,O",
+        "black": "Carlsen,M",
+        "date": "2023.05.23",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/2K5/4R3/4P1k1/8/8/7q b - - 0 54",
+        "eval": 227,
+        "difficulty": 4,
+        "solution": [
+            "h1h8",
+            "e5e7",
+            "h8d8",
+            "e7d7",
+            "d8f6",
+            "c6c7"
+        ],
+        "white": "Nepomniachtchi,I",
+        "black": "Carlsen,M",
+        "date": "2023.06.26",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5R1K/5kP1/8/8/8/4q3/8 b - - 21 83",
+        "eval": 249,
+        "difficulty": 6,
+        "solution": [
+            "f6g5",
+            "f7b7",
+            "e2a6",
+            "b7f7",
+            "a6g6",
+            "h7h8"
+        ],
+        "white": "Duda,J",
+        "black": "Carlsen,M",
+        "date": "2023.07.25",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "k7/2p5/p3p3/4q3/8/5R1K/6P1/8 b - - 0 50",
+        "eval": 609,
+        "difficulty": 4,
+        "solution": [
+            "e5h5",
+            "h3g3",
+            "a6a5",
+            "f3e3",
+            "a5a4",
+            "e3e6"
+        ],
+        "white": "Djordjevic,Vu",
+        "black": "Carlsen,M",
+        "date": "2023.08.01",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1K6/4k3/3r4/3Q4/8/8/8/8 w - - 1 80",
+        "eval": 252,
+        "difficulty": 6,
+        "solution": [
+            "d5c5",
+            "e7e6",
+            "b8c8",
+            "d6d5",
+            "c5c4",
+            "e6d6"
+        ],
+        "white": "Nepomniachtchi,I",
+        "black": "Carlsen,M",
+        "date": "2023.09.26",
+        "result": "1/2-1/2",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "q7/3P2pk/6p1/7p/1PK5/3R4/8/8 b - - 0 80",
+        "eval": 360,
+        "difficulty": 6,
+        "solution": [
+            "a8d8",
+            "b4b5",
+            "g6g5",
+            "c4c5",
+            "h5h4",
+            "c5c6"
+        ],
+        "white": "Carlsen,M",
+        "black": "Caruana,F",
+        "date": "2023.12.13",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5kpp/4p3/1pQ1P2r/1K1P4/8/8/8 w - - 0 48",
+        "eval": 559,
+        "difficulty": 2,
+        "solution": [
+            "c5a7",
+            "f7g8",
+            "a7b8",
+            "g8f7",
+            "b8c7",
+            "f7g6"
+        ],
+        "white": "Carlsen,M",
+        "black": "Bilguun,Sumiya",
+        "date": "2024.08.05",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1kp3P1/8/7P/8/p7/K7/2qR4 b - - 0 45",
+        "eval": 9999,
+        "difficulty": 6,
+        "solution": [
+            "c1b2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Niemann,Hans Moke",
+        "date": "2024.09.06",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/3r4/4kp2/8/8/3K4/8/8 w - - 1 74",
+        "eval": 258,
+        "difficulty": 6,
+        "solution": [
+            "d3e4",
+            "e6e7",
+            "c8c4",
+            "d7d6",
+            "e4f5",
+            "e7d7"
+        ],
+        "white": "Carlsen,M",
+        "black": "Le Tuan Minh",
+        "date": "2024.09.26",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2R2pk1/3p2p1/2PPp3/4P2p/7P/5PPK/2q5 b - - 1 30",
+        "eval": 464,
+        "difficulty": 4,
+        "solution": [
+            "c1f4",
+            "h2h1",
+            "f4c1",
+            "h1h2",
+            "d6c5",
+            "f2f3"
+        ],
+        "white": "Paltrinieri,N",
+        "black": "Carlsen,M",
+        "date": "2024.10.22",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/r7/5k2/8/8/5K2/8/8 w - - 0 66",
+        "eval": 259,
+        "difficulty": 2,
+        "solution": [
+            "e8c6",
+            "f6g7",
+            "f3f4",
+            "a7e7",
+            "f4f5",
+            "g7f7"
+        ],
+        "white": "Carlsen,M",
+        "black": "Nepomniachtchi,I",
+        "date": "2024.12.21",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/5r1p/7P/8/1K4p1/2p5/2P2P2/3k4 w - - 1 54",
+        "eval": 533,
+        "difficulty": 1,
+        "solution": [
+            "b4c3",
+            "f7f2",
+            "b8e5",
+            "f2c2",
+            "c3b3",
+            "c2f2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Yoo,Christopher Woojin",
+        "date": "2025.02.25",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6p1/3pk3/4p3/7q/8/5RK1 b - - 1 53",
+        "eval": 1245,
+        "difficulty": 4,
+        "solution": [
+            "h3g3",
+            "g1h1",
+            "g3h3",
+            "h1g1",
+            "h3f1",
+            "g1f1"
+        ],
+        "white": "Bok,B",
+        "black": "Carlsen,M",
+        "date": "2025.03.25",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7K/8/7P/p7/P1k5/6R1/4q3 b - - 0 56",
+        "eval": 442,
+        "difficulty": 2,
+        "solution": [
+            "e1e4",
+            "g2g6",
+            "c3d4",
+            "h7h6",
+            "e4f3",
+            "g6g5"
+        ],
+        "white": "Aloma Vidal,R",
+        "black": "Carlsen,M",
+        "date": "2025.05.13",
+        "result": "1/2-1/2",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p6p/6pk/4P3/5p1P/8/P1P2KPR/3q4 b - - 1 36",
+        "eval": 798,
+        "difficulty": 2,
+        "solution": [
+            "d1d2",
+            "f2f1",
+            "f4f3",
+            "g2f3",
+            "d2h2",
+            "h4h5"
+        ],
+        "white": "Xiong,Jeffery",
+        "black": "Carlsen,M",
+        "date": "2025.06.24",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4R3/pkp5/1p4P1/1P1p4/3P3K/2P2qP1/8/8 b - - 1 36",
+        "eval": 441,
+        "difficulty": 6,
+        "solution": [
+            "f3f5",
+            "e8e5",
+            "f5g6",
+            "g3g4",
+            "g6h6",
+            "e5h5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Nihal,Sarin",
+        "date": "2025.07.08",
+        "result": "0-1",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/8/p1p1k3/3r4/6p1/P3K3/8/8 w - - 1 62",
+        "eval": 325,
+        "difficulty": 2,
+        "solution": [
+            "h8e8",
+            "e6d6",
+            "e8d8",
+            "d6e6",
+            "d8c7",
+            "d5c5"
+        ],
+        "white": "Carlsen,M",
+        "black": "Perez Ponsa,F",
+        "date": "2025.09.02",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/6p1/5p2/3kp2p/3p3P/5P2/1r1K2P1/8 w - - 1 43",
+        "eval": 227,
+        "difficulty": 6,
+        "solution": [
+            "d2e1",
+            "b2b1",
+            "e1d2",
+            "b1b2",
+            "d2d1",
+            "b2g2"
+        ],
+        "white": "Carlsen,M",
+        "black": "Caruana,F",
+        "date": "2025.11.14",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/4Qpp1/8/r2K2Pp/7P/8/8/8 w - - 4 53",
+        "eval": 322,
+        "difficulty": 4,
+        "solution": [
+            "d5c6",
+            "a5a8",
+            "e7e3",
+            "g7g6",
+            "c6d7",
+            "a8a4"
+        ],
+        "white": "Carlsen,M",
+        "black": "Iturrizaga Bonelli,Eduardo",
+        "date": "2025.12.26",
+        "result": "1-0",
+        "database": "Carlsen.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/pkp5/1p4R1/3pP1P1/P2P4/2P3q1/2PK4/8 b - - 1 48",
+        "eval": 435,
+        "difficulty": 2,
+        "solution": [
+            "g3f4",
+            "d2d1",
+            "f4f5",
+            "g6g7",
+            "f5f8",
+            "g7g6"
+        ],
+        "white": "Chiburdanidze, Maia",
+        "black": "Rogers, Ian",
+        "date": "1990.??.??",
+        "result": "0-1",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/8/6R1/8/1P6/2P2K2/7q b - - 0 42",
+        "eval": 282,
+        "difficulty": 2,
+        "solution": [
+            "h1h4",
+            "g5g3",
+            "f7e6",
+            "f2g2",
+            "h4e4",
+            "g3f3"
+        ],
+        "white": "Wang Pin",
+        "black": "Chiburdanidze, Maia",
+        "date": "1992.??.??",
+        "result": "0-1",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/4r2p/6p1/8/2P2p2/2k2K1P/3p1PP1/8 w - - 0 40",
+        "eval": 400,
+        "difficulty": 4,
+        "solution": [
+            "c4c5",
+            "e7e8",
+            "d8e8",
+            "d2d1q",
+            "f3f4",
+            "c3b4"
+        ],
+        "white": "Slobodjan, Roman",
+        "black": "Chiburdanidze, Maia",
+        "date": "1997.??.??",
+        "result": "1-0",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/8/2K5/7p/2P3k1/1P5r/8/8 w - - 1 54",
+        "eval": 707,
+        "difficulty": 2,
+        "solution": [
+            "d8d7",
+            "g4g3",
+            "d7d3",
+            "g3h4",
+            "d3d4",
+            "h4g5"
+        ],
+        "white": "Chiburdanidze,M",
+        "black": "Foisor,C",
+        "date": "2005.08.05",
+        "result": "1-0",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5R2/3k4/p5q1/8/1p4P1/1P4K1/P6P/8 b - - 1 61",
+        "eval": 319,
+        "difficulty": 4,
+        "solution": [
+            "g6b1",
+            "f8f2",
+            "b1g1",
+            "g3f3",
+            "d7e6",
+            "h2h4"
+        ],
+        "white": "Chiburdanidze,M",
+        "black": "Munguntuul,B",
+        "date": "2011.02.22",
+        "result": "0-1",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/6p1/p3Q3/8/8/P3P2P/7P/2r3K1 w - - 1 46",
+        "eval": 590,
+        "difficulty": 6,
+        "solution": [
+            "g1g2",
+            "c1c2",
+            "g2g3",
+            "c2c3",
+            "a3a4",
+            "c3c1"
+        ],
+        "white": "Chiburdanidze,M",
+        "black": "Berend,E",
+        "date": "2019.11.29",
+        "result": "1-0",
+        "database": "Chiburdanidze.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1p5p/4pPk1/p2p4/3P3Q/PP6/2r5/4K3 w - - 0 58",
+        "eval": 695,
+        "difficulty": 6,
+        "solution": [
+            "f6f7",
+            "c2c1",
+            "e1e2",
+            "g6f7",
+            "h4f4",
+            "f7e8"
+        ],
+        "white": "McDonnell, Alexander",
+        "black": "De Labourdonnais, Louis",
+        "date": "1834.??.??",
+        "result": "1-0",
+        "database": "DeLaBourdonnais.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/2P5/5kp1/2KR4/8/1P3q2/8 b - - 0 50",
+        "eval": 426,
+        "difficulty": 4,
+        "solution": [
+            "g5g4",
+            "d4g4",
+            "f5g4",
+            "c4d5",
+            "f2f4",
+            "b2b4"
+        ],
+        "white": "Keres, Paul",
+        "black": "Fischer, Robert James",
+        "date": "1959.??.??",
+        "result": "0-1",
+        "database": "Fischer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/1pk5/3p4/p2pr3/5K2/8/PP6/8 w - - 1 41",
+        "eval": 310,
+        "difficulty": 2,
+        "solution": [
+            "g8h7",
+            "c7c8",
+            "h7h3",
+            "c8c7",
+            "h3c3",
+            "c7b6"
+        ],
+        "white": "Sanguineti, Raul",
+        "black": "Fischer, Robert James",
+        "date": "1959.??.??",
+        "result": "1-0",
+        "database": "Fischer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2q3R1/1p1kpp1p/pP6/2P2P2/1P5P/6P1/6K1 w - - 1 40",
+        "eval": 491,
+        "difficulty": 5,
+        "solution": [
+            "g7c7",
+            "d6c7",
+            "g2g4",
+            "c7d6",
+            "h3h4",
+            "d6c5"
+        ],
+        "white": "Fischer, Robert James",
+        "black": "Pachman, Ludek",
+        "date": "1960.??.??",
+        "result": "1-0",
+        "database": "Fischer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3r2k1/6p1/7p/7P/pp6/1P6/PKQ2PP1/8 w - - 0 37",
+        "eval": 698,
+        "difficulty": 1,
+        "solution": [
+            "b3a4",
+            "d8e8",
+            "c2c4",
+            "g8h8",
+            "a4a5",
+            "b4b3"
+        ],
+        "white": "Fischer, Robert James",
+        "black": "Mobley, H.",
+        "date": "1964.??.??",
+        "result": "1-0",
+        "database": "Fischer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p3Q1pk/6p1/1p4p1/3r4/6KP/P7/8 w - - 0 48",
+        "eval": 201,
+        "difficulty": 3,
+        "solution": [
+            "e7a7",
+            "d4a4",
+            "a7f7",
+            "a4a3",
+            "g3g4",
+            "a3c3"
+        ],
+        "white": "Reshevsky, Samuel Herman",
+        "black": "Fischer, Robert James",
+        "date": "1965.??.??",
+        "result": "1-0",
+        "database": "Fischer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/pp5p/2p5/4q3/3PpR2/6PK/7P/8 w - - 0 36",
+        "eval": 9985,
+        "difficulty": 5,
+        "solution": [
+            "d4e5",
+            "e4e3",
+            "h3g2",
+            "e3e2",
+            "g2f2",
+            "h7h5"
+        ],
+        "white": "Flohr, Salo",
+        "black": "Kottnauer, Cenek",
+        "date": "1931.??.??",
+        "result": "1-0",
+        "database": "Flohr.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/8/8/5K1p/5p2/2Q2r1k w - - 0 69",
+        "eval": 9996,
+        "difficulty": 1,
+        "solution": [
+            "c1f1",
+            "h1h2",
+            "f1f2",
+            "h2h1",
+            "f2g3",
+            "h3h2"
+        ],
+        "white": "Flohr, Salo",
+        "black": "Ozols, Karlis",
+        "date": "1937.??.??",
+        "result": "1-0",
+        "database": "Flohr.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6k1/6p1/4R3/4KP2/6P1/8/q7 b - - 0 48",
+        "eval": 359,
+        "difficulty": 6,
+        "solution": [
+            "a1c3",
+            "g3g4",
+            "c3g3",
+            "g4g5",
+            "g7f8",
+            "e5d5"
+        ],
+        "white": "Flohr, Salo",
+        "black": "Geller, Efim P",
+        "date": "1949.??.??",
+        "result": "0-1",
+        "database": "Flohr.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6k1/1p2p3/8/2q2PP1/6KP/P4R2/8 b - - 1 60",
+        "eval": 327,
+        "difficulty": 4,
+        "solution": [
+            "b6b5",
+            "h3h4",
+            "c4c3",
+            "g3g2",
+            "g7g8",
+            "h4h5"
+        ],
+        "white": "Titorenko, Natalia I",
+        "black": "Gaprindashvili, Nona",
+        "date": "1981.??.??",
+        "result": "0-1",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p7/1p3pP1/2p5/2P5/P5P1/P2r3Q/7K b - - 0 35",
+        "eval": 586,
+        "difficulty": 5,
+        "solution": [
+            "d2h2",
+            "h1h2",
+            "b6b5",
+            "c4b5",
+            "c5c4",
+            "a3a4"
+        ],
+        "white": "Gaprindashvili, Nona",
+        "black": "Matveeva, Svetlana",
+        "date": "1992.??.??",
+        "result": "0-1",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/ppp2k2/8/3P4/2P1qPK1/1P6/P4R2/8 b - - 1 46",
+        "eval": 448,
+        "difficulty": 4,
+        "solution": [
+            "f7f6",
+            "d5d6",
+            "c7d6",
+            "f2d2",
+            "d6d5",
+            "d2d5"
+        ],
+        "white": "Flear,C",
+        "black": "Gaprindashvili,N",
+        "date": "2003.06.13",
+        "result": "0-1",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/3R4/3P2k1/3K4/8/8/7q b - - 1 63",
+        "eval": 224,
+        "difficulty": 2,
+        "solution": [
+            "h1g1",
+            "d4c4",
+            "g5f5",
+            "d6e6",
+            "g1d1",
+            "e6c6"
+        ],
+        "white": "Zaitseva,T",
+        "black": "Gaprindashvili,N1",
+        "date": "2009.10.29",
+        "result": "0-1",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/PR3p2/2qp2pk/7p/4P3/5PP1/6KP/8 w - - 0 45",
+        "eval": 719,
+        "difficulty": 8,
+        "solution": [
+            "a7a8q",
+            "c6c3",
+            "a8f8",
+            "c3g7",
+            "f8f7",
+            "g7f7"
+        ],
+        "white": "Gaprindashvili,N1",
+        "black": "Khropova,L",
+        "date": "2010.11.04",
+        "result": "1-0",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/4r3/8/8/4k3/8/6K1/8 w - - 1 73",
+        "eval": 238,
+        "difficulty": 4,
+        "solution": [
+            "g2g3",
+            "e4e5",
+            "g3g4",
+            "e5f6",
+            "g8f8",
+            "f6e6"
+        ],
+        "white": "Cramling,P",
+        "black": "Gaprindashvili,N1",
+        "date": "2018.03.30",
+        "result": "1-0",
+        "database": "Gaprindashvili.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5r1k/8/5Q1p/8/6P1/P7/KP6/8 b - - 0 45",
+        "eval": 474,
+        "difficulty": 5,
+        "solution": [
+            "f8f6",
+            "b2b4",
+            "h8g8",
+            "a3a4",
+            "g8f7",
+            "a2b3"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Gligoric, Svetozar",
+        "date": "1957.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p3Q2p/6k1/2p5/1pP2r2/8/P6P/2K5 w - - 1 37",
+        "eval": 556,
+        "difficulty": 2,
+        "solution": [
+            "e7d6",
+            "g6g5",
+            "d6c5",
+            "g5h4",
+            "c1d2",
+            "f4g4"
+        ],
+        "white": "Gligoric, Svetozar",
+        "black": "Matanovic, Aleksandar",
+        "date": "1961.??.??",
+        "result": "1-0",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6pk/4P2p/7P/4R1P1/6K1/8/q7 b - - 1 67",
+        "eval": 392,
+        "difficulty": 2,
+        "solution": [
+            "a1c3",
+            "g3f4",
+            "c3f6",
+            "f4e3",
+            "f6e7",
+            "e4e5"
+        ],
+        "white": "Polugaevsky, Lev",
+        "black": "Gligoric, Svetozar",
+        "date": "1962.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5R2/2P4k/1p1P3P/8/8/4p3/P5KP/3q4 b - - 1 51",
+        "eval": 335,
+        "difficulty": 2,
+        "solution": [
+            "d1d5",
+            "g2f1",
+            "d5c4",
+            "f1g2",
+            "e3e2",
+            "c7c8q"
+        ],
+        "white": "Gligoric, Svetozar",
+        "black": "Stein, Leonid",
+        "date": "1962.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5R2/5qkp/2p5/p3p3/2P5/1P6/P5PP/7K w - - 0 31",
+        "eval": 493,
+        "difficulty": 5,
+        "solution": [
+            "f8f7",
+            "g7f7",
+            "g2g4",
+            "f7e6",
+            "h1g2",
+            "e6d6"
+        ],
+        "white": "Benko, Pal C",
+        "black": "Gligoric, Svetozar",
+        "date": "1963.??.??",
+        "result": "1-0",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1pkrQ3/2p4P/p3p3/6P1/P2p4/1P6/7K w - - 1 53",
+        "eval": 457,
+        "difficulty": 5,
+        "solution": [
+            "e7e5",
+            "c7b6",
+            "e5e3",
+            "c6c5",
+            "e3d2",
+            "c5c4"
+        ],
+        "white": "Szabo, Laszlo",
+        "black": "Gligoric, Svetozar",
+        "date": "1965.??.??",
+        "result": "1-0",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/8/8/3KR3/P7/8/5q2 b - - 0 60",
+        "eval": 257,
+        "difficulty": 4,
+        "solution": [
+            "f1d1",
+            "d4c3",
+            "d1c1",
+            "c3d3",
+            "c1a3",
+            "d3d2"
+        ],
+        "white": "Gligoric, Svetozar",
+        "black": "Darga, Klaus",
+        "date": "1967.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/3r1pp1/4P2p/8/2Q2P2/1P6/P1p3PP/6K1 b - - 0 44",
+        "eval": 469,
+        "difficulty": 6,
+        "solution": [
+            "d7d1",
+            "g1f2",
+            "c2c1q",
+            "c4c1",
+            "d1c1",
+            "e6e7"
+        ],
+        "white": "Gligoric, Svetozar",
+        "black": "Unzicker, Wolfgang",
+        "date": "1969.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pkp/6p1/8/R3P3/6P1/5PKP/4q3 b - - 0 42",
+        "eval": 342,
+        "difficulty": 6,
+        "solution": [
+            "g7h6",
+            "a4c4",
+            "e1d2",
+            "c4a4",
+            "d2c3",
+            "g2g1"
+        ],
+        "white": "Gligoric, Svetozar",
+        "black": "Kuzmin, Alexey",
+        "date": "1989.??.??",
+        "result": "0-1",
+        "database": "Gligoric.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/5K2/8/p7/8/8/8/1k4r1 b - - 0 63",
+        "eval": 682,
+        "difficulty": 5,
+        "solution": [
+            "g1g8",
+            "f7g8",
+            "b1c2",
+            "g8g7",
+            "a5a4",
+            "g7f7"
+        ],
+        "white": "Polugaevsky, Lev",
+        "black": "Ivanchuk, Vassily",
+        "date": "1992.??.??",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6pk/4p2p/pR2q3/2p4P/P1P2K2/6P1/8 b - - 0 42",
+        "eval": 851,
+        "difficulty": 3,
+        "solution": [
+            "e5b5",
+            "f3g4",
+            "b5b2",
+            "h4h5",
+            "b2c3",
+            "g4h4"
+        ],
+        "white": "Azmaiparashvili, Zurab",
+        "black": "Ivanchuk, Vassily",
+        "date": "1994.??.??",
+        "result": "1/2-1/2",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/kp6/p7/8/P2P4/3K4/5PPR/2q5 b - - 0 51",
+        "eval": 457,
+        "difficulty": 6,
+        "solution": [
+            "c1g1",
+            "h2h4",
+            "g1f2",
+            "h4e4",
+            "f2f1",
+            "d3c3"
+        ],
+        "white": "Hertneck, Gerald",
+        "black": "Ivanchuk, Vassily",
+        "date": "1994.??.??",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/7Q/1Kp2rp1/8/8/8/8 w - - 26 83",
+        "eval": 256,
+        "difficulty": 6,
+        "solution": [
+            "b5c4",
+            "f5e5",
+            "c4d3",
+            "f7e7",
+            "h6g6",
+            "e5e1"
+        ],
+        "white": "Gelfand, Boris",
+        "black": "Ivanchuk, Vassily",
+        "date": "1995.??.??",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/2k5/8/K7/8/8/8/1r6 w - - 1 97",
+        "eval": 272,
+        "difficulty": 4,
+        "solution": [
+            "a8f3",
+            "b1b7",
+            "f3d5",
+            "c7c8",
+            "d5c6",
+            "b7c7"
+        ],
+        "white": "Ivanchuk, Vassily",
+        "black": "Lautier, Joel",
+        "date": "1995.??.??",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "R7/8/8/3q4/7p/p6k/8/2K5 b - - 0 69",
+        "eval": 9991,
+        "difficulty": 1,
+        "solution": [
+            "d5a8",
+            "c1c2",
+            "a8d5",
+            "c2c3",
+            "h3g3",
+            "c3c2"
+        ],
+        "white": "Bologan, Viktor",
+        "black": "Ivanchuk, Vassily",
+        "date": "1996.??.??",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/2P2pp1/7p/p7/3P4/6PP/4q3/2R3K1 b - - 0 38",
+        "eval": 747,
+        "difficulty": 6,
+        "solution": [
+            "e2e3",
+            "g1g2",
+            "e3c1",
+            "g3g4",
+            "c1c7",
+            "g4g5"
+        ],
+        "white": "Piket, Jeroen",
+        "black": "Ivanchuk, Vassily",
+        "date": "1999.03.19",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/3Q1Pkp/8/r2K4/8/8 w - - 0 50",
+        "eval": 569,
+        "difficulty": 4,
+        "solution": [
+            "d3e4",
+            "a3a4",
+            "e4e5",
+            "g5h4",
+            "f5f6",
+            "a4g4"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Adams,Mi",
+        "date": "2002.03.02",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1r6/8/2P3Q1/1P1Pp2p/3k4/4p1pP/6P1/7K w - - 0 60",
+        "eval": 634,
+        "difficulty": 4,
+        "solution": [
+            "c6c7",
+            "b8f8",
+            "g6g3",
+            "e3e2",
+            "h1h2",
+            "d4d5"
+        ],
+        "white": "Lautier,J",
+        "black": "Ivanchuk,V",
+        "date": "2002.04.08",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1KQ5/1P6/8/4kp2/8/1r6/8 w - - 1 56",
+        "eval": 497,
+        "difficulty": 4,
+        "solution": [
+            "c7c4",
+            "e4f5",
+            "c4c8",
+            "f5e4",
+            "c8c6",
+            "e4f5"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Gelfand,B",
+        "date": "2003.03.17",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/6r1/5k2/p4p2/3P1P2/1p2P3/5PK1/8 w - - 1 39",
+        "eval": 591,
+        "difficulty": 4,
+        "solution": [
+            "g2f3",
+            "a5a4",
+            "h8d8",
+            "g7e7",
+            "d4d5",
+            "f6f7"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Brynell,S",
+        "date": "2004.03.14",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6R1/7P/2k3P1/p7/8/6K1/1q6 b - - 1 49",
+        "eval": 492,
+        "difficulty": 4,
+        "solution": [
+            "c5d6",
+            "g7f7",
+            "b1a2",
+            "f7f2",
+            "a2d5",
+            "f2f3"
+        ],
+        "white": "Narciso Dublan,M",
+        "black": "Ivanchuk,V",
+        "date": "2005.10.26",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/8/8/6P1/8/8/p1k4K/5r2 w - - 1 56",
+        "eval": 533,
+        "difficulty": 4,
+        "solution": [
+            "h8h7",
+            "c2b2",
+            "h7h8",
+            "b2c2",
+            "h8c8",
+            "c2d2"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Gelfand,B",
+        "date": "2009.11.16",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/6K1/2k5/prp5/8/8/8/8 w - - 0 65",
+        "eval": 232,
+        "difficulty": 2,
+        "solution": [
+            "h8e8",
+            "c6b6",
+            "e8e6",
+            "b6c7",
+            "e6a6",
+            "b5b6"
+        ],
+        "white": "Ponomariov,R",
+        "black": "Ivanchuk,V",
+        "date": "2010.04.04",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3k4/8/7P/5q2/5P2/4R1K1/8 b - - 0 53",
+        "eval": 235,
+        "difficulty": 4,
+        "solution": [
+            "f4h6",
+            "e2e4",
+            "h6h5",
+            "e4c4",
+            "d7d6",
+            "c4a4"
+        ],
+        "white": "Aronian,L",
+        "black": "Ivanchuk,V",
+        "date": "2011.03.15",
+        "result": "1/2-1/2",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/pp3p2/4p1p1/3pP1Q1/6P1/P6r/1P6/1K6 w - - 0 37",
+        "eval": 378,
+        "difficulty": 6,
+        "solution": [
+            "g5c1",
+            "e8f8",
+            "c1c5",
+            "f8g7",
+            "c5a7",
+            "h3h1"
+        ],
+        "white": "Grischuk,A",
+        "black": "Ivanchuk,V",
+        "date": "2011.12.10",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/6k1/5p2/8/6r1/4K3/6P1/8 w - - 1 51",
+        "eval": 310,
+        "difficulty": 4,
+        "solution": [
+            "b8b5",
+            "g4g5",
+            "b5d7",
+            "g7g6",
+            "g2g4",
+            "g5e5"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Sutovsky,E",
+        "date": "2015.04.22",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/6p1/1p3r1p/3Q3P/4P1K1/8/8 w - - 0 41",
+        "eval": 236,
+        "difficulty": 4,
+        "solution": [
+            "e3e4",
+            "f5f1",
+            "d4d3",
+            "f1c1",
+            "d3b5",
+            "c1d1"
+        ],
+        "white": "Dreev,A",
+        "black": "Ivanchuk,V",
+        "date": "2017.12.30",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1q3pk1/1Pp3p1/P2p3p/4p3/7P/5PP1/4R1K1 w - - 1 47",
+        "eval": 311,
+        "difficulty": 8,
+        "solution": [
+            "e1b1",
+            "b7b8",
+            "a5a6",
+            "d5d4",
+            "a6a7",
+            "b8b7"
+        ],
+        "white": "Firouzja,Alireza",
+        "black": "Ivanchuk,V",
+        "date": "2020.06.13",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p1r/1k3K2/8/2P5/8/7p/7Q w - - 24 65",
+        "eval": 513,
+        "difficulty": 6,
+        "solution": [
+            "h1b1",
+            "b6c5",
+            "b1h7",
+            "c5c4",
+            "h7h2",
+            "c4d3"
+        ],
+        "white": "Lagarde,Max",
+        "black": "Ivanchuk,V",
+        "date": "2020.06.13",
+        "result": "1-0",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/1r6/5K2/8/8/8/8/k7 w - - 1 76",
+        "eval": 525,
+        "difficulty": 6,
+        "solution": [
+            "e8a8",
+            "a1b2",
+            "a8b7",
+            "b2c3",
+            "f6f5",
+            "c3d4"
+        ],
+        "white": "Paravyan,D",
+        "black": "Ivanchuk,V",
+        "date": "2022.02.19",
+        "result": "1/2-1/2",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/8/2p3pp/2P5/4p2P/8/rk6/3K4 b - - 0 40",
+        "eval": 1056,
+        "difficulty": 5,
+        "solution": [
+            "a2a8",
+            "d1d2",
+            "a8e8",
+            "d2e3",
+            "b2c3",
+            "e3f4"
+        ],
+        "white": "Costachi,M",
+        "black": "Ivanchuk,V",
+        "date": "2023.04.18",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6pk/8/4K1P1/8/8/3R1P2/7q b - - 0 62",
+        "eval": 749,
+        "difficulty": 6,
+        "solution": [
+            "h1e1",
+            "e5f4",
+            "e1d2",
+            "f4g3",
+            "h7g6",
+            "f2f4"
+        ],
+        "white": "Martirosyan,Haik M.",
+        "black": "Ivanchuk,V",
+        "date": "2023.12.16",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/3q2p1/7p/1p6/1P4P1/P4R1P/6K1 b - - 0 38",
+        "eval": 544,
+        "difficulty": 2,
+        "solution": [
+            "d6d1",
+            "g1g2",
+            "g6g5",
+            "h2h3",
+            "d1d4",
+            "g2g1"
+        ],
+        "white": "Tokhirjonova,Gulrukhbegim",
+        "black": "Ivanchuk,V",
+        "date": "2025.06.21",
+        "result": "0-1",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1kQ5/4P3/K4P2/1P2r3/P7/8/8 b - - 0 78",
+        "eval": 473,
+        "difficulty": 5,
+        "solution": [
+            "b7c7",
+            "a5b5",
+            "e4e5",
+            "b5c4",
+            "e5f5",
+            "a3a4"
+        ],
+        "white": "Ivanchuk,V",
+        "black": "Ma Qun",
+        "date": "2025.06.25",
+        "result": "1/2-1/2",
+        "database": "Ivanchuk.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1k5q/8/1P6/8/8/8/K2R4 b - - 0 77",
+        "eval": 258,
+        "difficulty": 4,
+        "solution": [
+            "h7g7",
+            "a1a2",
+            "b7b6",
+            "d1b1",
+            "g7a7",
+            "a2b2"
+        ],
+        "white": "Ivkov, Borislav",
+        "black": "Kortschnoj, Viktor",
+        "date": "1957.??.??",
+        "result": "0-1",
+        "database": "Ivkov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/6p1/4q2p/8/6P1/P4P2/3R1K1P/8 b - - 1 42",
+        "eval": 266,
+        "difficulty": 4,
+        "solution": [
+            "h6h5",
+            "g4h5",
+            "e6e5",
+            "f2f1",
+            "e5c3",
+            "d2f2"
+        ],
+        "white": "Ivkov, Borislav",
+        "black": "Tatai, Stefano",
+        "date": "1973.??.??",
+        "result": "0-1",
+        "database": "Ivkov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/r5p1/p7/4Q2p/8/5PPK/8 w - - 0 46",
+        "eval": 267,
+        "difficulty": 4,
+        "solution": [
+            "e4a4",
+            "a6f6",
+            "a4h4",
+            "f6f5",
+            "h4d8",
+            "g8h7"
+        ],
+        "white": "Ivkov, Borislav",
+        "black": "Montecatine, Ricardo",
+        "date": "1989.??.??",
+        "result": "1-0",
+        "database": "Ivkov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/pR6/8/P2Pq3/2P1p1p1/4K3/6PP/8 b - - 1 50",
+        "eval": 367,
+        "difficulty": 2,
+        "solution": [
+            "e5c3",
+            "e3e4",
+            "c3c4",
+            "e4e5",
+            "c4e2",
+            "e5d6"
+        ],
+        "white": "Ivkov,B",
+        "black": "Mikhalevski,V",
+        "date": "2004.07.06",
+        "result": "0-1",
+        "database": "Ivkov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "r7/1p3p2/7k/3p1Q2/8/p1P4P/5PP1/6K1 w - - 0 38",
+        "eval": 693,
+        "difficulty": 6,
+        "solution": [
+            "f5f6",
+            "h6h7",
+            "f6f7",
+            "h7h8",
+            "f7b7",
+            "a8d8"
+        ],
+        "white": "Karpov, Anatoly",
+        "black": "Vaganian, Rafael A",
+        "date": "1976.??.??",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/6pk/5p1p/p1p5/1r4P1/4P2K/5P1P/8 w - - 1 49",
+        "eval": 478,
+        "difficulty": 4,
+        "solution": [
+            "e8h5",
+            "b4b8",
+            "h5f5",
+            "h7g8",
+            "f5d5",
+            "g8h8"
+        ],
+        "white": "Karpov, Anatoly",
+        "black": "Comp Leonardo Maestro",
+        "date": "1988.??.??",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/PR3pp1/4p3/2p5/1p5p/1P1P3P/2P3PK/q7 b - - 0 32",
+        "eval": 298,
+        "difficulty": 6,
+        "solution": [
+            "g8h7",
+            "b7f7",
+            "h7g6",
+            "f7c7",
+            "g6f6",
+            "c7d7"
+        ],
+        "white": "Larsen, Bent",
+        "black": "Karpov, Anatoly",
+        "date": "1992.??.??",
+        "result": "0-1",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/5K2/6r1/8/8/5Q1p/7k w - - 0 76",
+        "eval": 9996,
+        "difficulty": 6,
+        "solution": [
+            "f2f1",
+            "g5g1",
+            "f1f3",
+            "g1g2",
+            "f3e4",
+            "h1g1"
+        ],
+        "white": "Karpov, Anatoly",
+        "black": "Trammell, George",
+        "date": "1992.??.??",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/R1K5/3P4/1k6/8/8/1q6 b - - 1 65",
+        "eval": 240,
+        "difficulty": 4,
+        "solution": [
+            "b1f5",
+            "c6c7",
+            "f5d5",
+            "a6d6",
+            "d5f3",
+            "d6d7"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Anand,V",
+        "date": "2003.10.26",
+        "result": "0-1",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/6k1/K7/5r2/8/8/8/8 w - - 1 65",
+        "eval": 211,
+        "difficulty": 6,
+        "solution": [
+            "a6b6",
+            "g7h6",
+            "b8g3",
+            "f5g5",
+            "g3h2",
+            "g5h5"
+        ],
+        "white": "Istratescu,A",
+        "black": "Karpov,Ana",
+        "date": "2005.03.22",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4p1kp/5rp1/8/1Q2K3/7P/8 w - - 0 48",
+        "eval": 281,
+        "difficulty": 3,
+        "solution": [
+            "b3e6",
+            "f5f6",
+            "e6g8",
+            "g6h5",
+            "g8e8",
+            "h5g4"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Istratescu,A",
+        "date": "2005.03.24",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/8/7P/1pp1p2K/4k3/2P5/8/7r w - - 1 53",
+        "eval": 263,
+        "difficulty": 8,
+        "solution": [
+            "h5g6",
+            "h1g1",
+            "g6f7",
+            "g1g8",
+            "f7g8",
+            "e4d3"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Karpov,Ana",
+        "date": "2008.08.29",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/5pkp/4p3/8/8/1pr1PPK1/6PP/8 w - - 0 37",
+        "eval": 550,
+        "difficulty": 6,
+        "solution": [
+            "e8b5",
+            "c3c1",
+            "b5b3",
+            "c1h1",
+            "g3h3",
+            "h1g1"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Grischuk,A",
+        "date": "2008.08.30",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/8/p1r1k1p1/P7/5PK1/6P1/8/8 w - - 1 67",
+        "eval": 720,
+        "difficulty": 4,
+        "solution": [
+            "g4g5",
+            "e6d5",
+            "b8b7",
+            "d5c5",
+            "b7d7",
+            "c5b5"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Hou Yifan",
+        "date": "2008.10.28",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p5p1/8/8/1P5P/8/6RK/5q2 b - - 0 47",
+        "eval": 567,
+        "difficulty": 2,
+        "solution": [
+            "f1f4",
+            "h2h3",
+            "f4b4",
+            "h4h5",
+            "b4b5",
+            "g2f2"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Ghaem Maghami,E",
+        "date": "2009.02.01",
+        "result": "0-1",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/1p3p2/p7/8/k3KP2/1q2R3/8 b - - 0 66",
+        "eval": 771,
+        "difficulty": 1,
+        "solution": [
+            "b2e2",
+            "e3e2",
+            "a5a4",
+            "e2d3",
+            "a3b3",
+            "d3e4"
+        ],
+        "white": "Ghaem Maghami,E",
+        "black": "Karpov,Ana",
+        "date": "2009.02.02",
+        "result": "0-1",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4q1k1/5p1p/1p4p1/p7/8/6P1/P4P1P/4R1K1 w - - 0 36",
+        "eval": 694,
+        "difficulty": 5,
+        "solution": [
+            "e1e8",
+            "g8g7",
+            "e8b8",
+            "h7h5",
+            "b8b6",
+            "g6g5"
+        ],
+        "white": "Karpov,Ana",
+        "black": "Rauk,T",
+        "date": "2013.11.30",
+        "result": "1-0",
+        "database": "Karpov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3K4/4R3/4k3/8/8/8/6q1 b - - 1 69",
+        "eval": 225,
+        "difficulty": 4,
+        "solution": [
+            "e5f5",
+            "e6c6",
+            "g1g7",
+            "d7d6",
+            "f5f6",
+            "c6c7"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Kasparov, Gary",
+        "date": "1983.??.??",
+        "result": "0-1",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r5/5ppk/3Qp2p/P2p4/8/8/P3KP2/8 w - - 1 36",
+        "eval": 490,
+        "difficulty": 4,
+        "solution": [
+            "d6a3",
+            "f7f5",
+            "a5a6",
+            "c8c2",
+            "e2e1",
+            "e6e5"
+        ],
+        "white": "Kasparov, Gary",
+        "black": "Comp Deep Thought",
+        "date": "1989.??.??",
+        "result": "1-0",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5kp1/7p/3q4/pP6/P7/5PPP/5RK1 b - - 0 43",
+        "eval": 531,
+        "difficulty": 4,
+        "solution": [
+            "d5a2",
+            "h2h3",
+            "a2a3",
+            "f1b1",
+            "a3c3",
+            "b1d1"
+        ],
+        "white": "Comp Fritz 3",
+        "black": "Kasparov, Gary",
+        "date": "1994.??.??",
+        "result": "1/2-1/2",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/1p3r1p/p1p1Q3/5P1p/8/8/5PK1/8 w - - 0 39",
+        "eval": 593,
+        "difficulty": 6,
+        "solution": [
+            "f5f6",
+            "f8g8",
+            "e6e5",
+            "f7f6",
+            "e5f6",
+            "a6a5"
+        ],
+        "white": "Kasparov, Gary",
+        "black": "Comp Genius/Pentium",
+        "date": "1995.??.??",
+        "result": "1-0",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2R2k2/8/8/8/7p/3q1P1P/6K1/8 b - - 1 60",
+        "eval": 488,
+        "difficulty": 4,
+        "solution": [
+            "f8f7",
+            "g2f2",
+            "d3d2",
+            "f2f1",
+            "d2h2",
+            "c8a8"
+        ],
+        "white": "Kramnik, Vladimir",
+        "black": "Kasparov, Gary",
+        "date": "1995.??.??",
+        "result": "0-1",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/5p1p/6p1/8/2p5/3r1PP1/7P/1K1k4 w - - 1 40",
+        "eval": 238,
+        "difficulty": 6,
+        "solution": [
+            "h8c8",
+            "d3b3",
+            "b1a2",
+            "b3f3",
+            "c8c4",
+            "f3f2"
+        ],
+        "white": "Kasparov, Gary",
+        "black": "Topalov, Veselin",
+        "date": "1999.01.20",
+        "result": "1-0",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "r7/1k6/8/4Q3/3p3P/p1P5/2P3P1/7K w - - 0 38",
+        "eval": 552,
+        "difficulty": 2,
+        "solution": [
+            "e5d5",
+            "b7b8",
+            "d5a2",
+            "d4c3",
+            "g2g4",
+            "b8c7"
+        ],
+        "white": "Kasparov,G",
+        "black": "Movsesian,S",
+        "date": "2001.10.18",
+        "result": "1-0",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4kpp1/1KQ1P3/6P1/5p2/8/P2r4/8 b - - 0 50",
+        "eval": 607,
+        "difficulty": 8,
+        "solution": [
+            "d2d6",
+            "c6d6",
+            "e7d6",
+            "e6f7",
+            "d6e7",
+            "a2a4"
+        ],
+        "white": "Kasparov,G",
+        "black": "Navara,D",
+        "date": "2017.08.16",
+        "result": "0-1",
+        "database": "Kasparov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3R4/1P2k3/2P3p1/5p2/5P2/2K5/5P2/7q w - - 0 45",
+        "eval": 541,
+        "difficulty": 6,
+        "solution": [
+            "b7b8q",
+            "h1c6",
+            "c3b2",
+            "c6f6",
+            "b2b1",
+            "f6c6"
+        ],
+        "white": "Keres, Paul",
+        "black": "Euwe, Max",
+        "date": "1940.??.??",
+        "result": "1-0",
+        "database": "Keres.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/8/5P2/1p3Q2/8/5K2/P7/5r2 w - - 1 70",
+        "eval": 530,
+        "difficulty": 6,
+        "solution": [
+            "f3e4",
+            "f1f5",
+            "e4f5",
+            "g8f7",
+            "a2a3",
+            "f7f8"
+        ],
+        "white": "Smyslov, Vassily",
+        "black": "Keres, Paul",
+        "date": "1941.??.??",
+        "result": "1-0",
+        "database": "Keres.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/2P5/1q6/4p2p/P7/3p1p2/8/2RK4 b - - 0 49",
+        "eval": 571,
+        "difficulty": 2,
+        "solution": [
+            "b6b3",
+            "d1e1",
+            "d3d2",
+            "e1d2",
+            "b3d5",
+            "d2c3"
+        ],
+        "white": "Keres, Paul",
+        "black": "Konstantinopolsky, Alexander",
+        "date": "1948.??.??",
+        "result": "0-1",
+        "database": "Keres.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6kp/5p2/4p1p1/7P/1r3QP1/5PK1/8 b - - 0 57",
+        "eval": 604,
+        "difficulty": 5,
+        "solution": [
+            "b3f3",
+            "g2f3",
+            "g5h4",
+            "f3g4",
+            "h4g3",
+            "f2g3"
+        ],
+        "white": "Blau, Max",
+        "black": "Keres, Paul",
+        "date": "1959.??.??",
+        "result": "0-1",
+        "database": "Keres.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/8/3k4/6p1/8/8/2K3r1/8 w - - 1 62",
+        "eval": 251,
+        "difficulty": 4,
+        "solution": [
+            "c2d3",
+            "d6e5",
+            "d3e3",
+            "g2g3",
+            "e3f2",
+            "g3d3"
+        ],
+        "white": "Christiansen, Larry Mark",
+        "black": "Khalifman, Alexander",
+        "date": "1992.??.??",
+        "result": "1-0",
+        "database": "Khalifman.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/3P1p1p/p5p1/1p6/2pq4/P7/1P3PPP/4R1K1 w - - 0 32",
+        "eval": 598,
+        "difficulty": 6,
+        "solution": [
+            "e1e8",
+            "f8g7",
+            "d7d8q",
+            "d4g4",
+            "e8g8",
+            "g7h6"
+        ],
+        "white": "Khalifman, Alexander",
+        "black": "Tiviakov, Sergei",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Khalifman.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/4qp2/5p1p/8/1p2R3/1P4P1/5PKP/8 w - - 0 37",
+        "eval": 461,
+        "difficulty": 5,
+        "solution": [
+            "e4e7",
+            "f8e7",
+            "g2f3",
+            "e7e6",
+            "f3e4",
+            "h6h5"
+        ],
+        "white": "Khalifman, Alexander",
+        "black": "Van der Wiel, John TH",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Khalifman.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/1q3k1p/2P3p1/8/5P2/P1R3PP/2K5 b - - 0 38",
+        "eval": 383,
+        "difficulty": 4,
+        "solution": [
+            "b6c7",
+            "c1d1",
+            "f6e7",
+            "c2e2",
+            "e7d8",
+            "d1e1"
+        ],
+        "white": "Kotanjian,T",
+        "black": "Khalifman,A",
+        "date": "2009.03.16",
+        "result": "0-1",
+        "database": "Khalifman.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/5pk1/4p1p1/p4r1p/P7/6PP/5P1K/8 w - - 1 48",
+        "eval": 330,
+        "difficulty": 4,
+        "solution": [
+            "h2g2",
+            "f5d5",
+            "b8b2",
+            "g7h7",
+            "b2b7",
+            "h7g7"
+        ],
+        "white": "Grachev,B",
+        "black": "Khalifman,A",
+        "date": "2015.06.28",
+        "result": "1-0",
+        "database": "Khalifman.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6P1/4pp1k/p3q3/3p4/P1p3R1/2P2P2/6K1 b - - 0 35",
+        "eval": 865,
+        "difficulty": 5,
+        "solution": [
+            "e5g3",
+            "f2g3",
+            "h6g7",
+            "g1f1",
+            "d4d3",
+            "c2d3"
+        ],
+        "white": "Tal, Mihail",
+        "black": "Kortschnoj, Viktor",
+        "date": "1958.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/8/2r3pp/k3pp2/4p3/8/5PPK/8 w - - 1 54",
+        "eval": 360,
+        "difficulty": 4,
+        "solution": [
+            "b8b7",
+            "c6b6",
+            "b7h7",
+            "a5b4",
+            "h7h6",
+            "f5f4"
+        ],
+        "white": "Rossetto, Hector",
+        "black": "Kortschnoj, Viktor",
+        "date": "1960.??.??",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6pp/8/p7/P4P2/1P2R2P/6K1/3q4 b - - 0 50",
+        "eval": 526,
+        "difficulty": 4,
+        "solution": [
+            "g8f7",
+            "f4f5",
+            "d1d2",
+            "g2f3",
+            "f7f6",
+            "f3e4"
+        ],
+        "white": "Bazan, Osvaldo",
+        "black": "Kortschnoj, Viktor",
+        "date": "1960.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3Q1pk1/6p1/r7/5KP1/8/8/8 w - - 5 64",
+        "eval": 249,
+        "difficulty": 6,
+        "solution": [
+            "d7d4",
+            "g7h7",
+            "d4f6",
+            "g6g5",
+            "f4e3",
+            "a5a3"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Sakharov, Yury N",
+        "date": "1964.??.??",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r3k1/5pp1/7p/1Q1P4/5P2/6P1/1p5P/5K2 b - - 0 42",
+        "eval": 567,
+        "difficulty": 6,
+        "solution": [
+            "c8c1",
+            "f1g2",
+            "b2b1q",
+            "b5e8",
+            "g8h7",
+            "e8e5"
+        ],
+        "white": "Matulovic, Milan",
+        "black": "Kortschnoj, Viktor",
+        "date": "1966.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/5p2/5p1p/1k6/8/3K2P1/7r/8 w - - 1 52",
+        "eval": 443,
+        "difficulty": 4,
+        "solution": [
+            "g3g4",
+            "h2h3",
+            "d3d4",
+            "b5b6",
+            "a8f8",
+            "h3h4"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Antoshin, Vladimir S",
+        "date": "1966.??.??",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/2pk4/5p2/5K2/8/p4P2/1p4P1/1r6 b - - 0 40",
+        "eval": 564,
+        "difficulty": 4,
+        "solution": [
+            "b1c1",
+            "h8h3",
+            "b2b1q",
+            "f5f6",
+            "d7c6",
+            "h3c8"
+        ],
+        "white": "Hug, Werner",
+        "black": "Kortschnoj, Viktor",
+        "date": "1977.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3k4/R7/8/P3K3/8/8/8/5q2 b - - 1 56",
+        "eval": 542,
+        "difficulty": 4,
+        "solution": [
+            "f1a1",
+            "e5e6",
+            "a1a2",
+            "e6d6",
+            "a2a3",
+            "d6c6"
+        ],
+        "white": "Short, Nigel D",
+        "black": "Kortschnoj, Viktor",
+        "date": "1987.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2R5/8/8/8/P7/1P1k4/6q1/1K6 b - - 12 61",
+        "eval": 461,
+        "difficulty": 8,
+        "solution": [
+            "g2b7",
+            "c8c1",
+            "b7b3",
+            "b1a1",
+            "d3d2",
+            "c1h1"
+        ],
+        "white": "Tal, Mihail",
+        "black": "Kortschnoj, Viktor",
+        "date": "1987.??.??",
+        "result": "1/2-1/2",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/7p/6p1/r5P1/8/7P/1Q2KP2/8 w - - 0 60",
+        "eval": 1294,
+        "difficulty": 4,
+        "solution": [
+            "b2b3",
+            "g8f8",
+            "b3b4",
+            "f8e8",
+            "b4a5",
+            "e8d7"
+        ],
+        "white": "Anand, Viswanathan",
+        "black": "Kortschnoj, Viktor",
+        "date": "1991.??.??",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/4r3/6p1/p5K1/5QP1/4P3/8 w - - 0 42",
+        "eval": 341,
+        "difficulty": 4,
+        "solution": [
+            "f3a8",
+            "g8g7",
+            "e2e4",
+            "a4a3",
+            "g4f5",
+            "e6f6"
+        ],
+        "white": "Adianto, Utut",
+        "black": "Kortschnoj, Viktor",
+        "date": "1992.??.??",
+        "result": "1/2-1/2",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/6k1/8/8/8/3r4/8/4K3 w - - 1 84",
+        "eval": 824,
+        "difficulty": 4,
+        "solution": [
+            "a8g2",
+            "g7f6",
+            "g2f1",
+            "f6e5",
+            "f1d3",
+            "e5e6"
+        ],
+        "white": "Stohl, Igor",
+        "black": "Kortschnoj, Viktor",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/5k2/3p1pp1/8/r7/5K2/p5P1/8 b - - 0 43",
+        "eval": 728,
+        "difficulty": 6,
+        "solution": [
+            "a2a1q",
+            "c8c7",
+            "f7g8",
+            "c7b8",
+            "g8g7",
+            "b8b3"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Anand, Viswanathan",
+        "date": "1994.??.??",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/8/8/8/4p3/8/4krK1/8 w - - 1 79",
+        "eval": 225,
+        "difficulty": 4,
+        "solution": [
+            "g2g3",
+            "f2f3",
+            "g3g4",
+            "e2f2",
+            "g8b8",
+            "f2e3"
+        ],
+        "white": "Beim, Valery",
+        "black": "Kortschnoj, Viktor",
+        "date": "1997.05.25",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3r2k1/5p1p/p5p1/1p6/1P6/8/2Q2PPP/6K1 w - - 0 35",
+        "eval": 444,
+        "difficulty": 4,
+        "solution": [
+            "g2g4",
+            "d8e8",
+            "g1f1",
+            "h7h5",
+            "g4g5",
+            "e8e6"
+        ],
+        "white": "Kortschnoj, Viktor",
+        "black": "Estrada Nieto, Julian",
+        "date": "1998.01.23",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7R/6p1/8/5P1P/2k5/6PK/1q6 b - - 0 51",
+        "eval": 285,
+        "difficulty": 4,
+        "solution": [
+            "b1e4",
+            "h4h5",
+            "e4f4",
+            "g2g3",
+            "f4f2",
+            "h2h3"
+        ],
+        "white": "Korchnoi,V",
+        "black": "Varga,Zo",
+        "date": "2002.01.05",
+        "result": "1/2-1/2",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1k6/p6p/8/P4R2/1q5P/6P1/5P1K/8 b - - 0 47",
+        "eval": 250,
+        "difficulty": 4,
+        "solution": [
+            "b4e4",
+            "f5g5",
+            "h7h6",
+            "g5c5",
+            "b8b7",
+            "h2g1"
+        ],
+        "white": "Mista,A",
+        "black": "Korchnoi,V",
+        "date": "2005.12.17",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/3P1p2/7p/1p2P3/1R2K3/6P1/2p4P/2q5 b - - 0 37",
+        "eval": 731,
+        "difficulty": 4,
+        "solution": [
+            "c1h1",
+            "e4f5",
+            "h1f3",
+            "b4f4",
+            "f3d3",
+            "f5g4"
+        ],
+        "white": "Korchnoi,V",
+        "black": "Gelfand,B",
+        "date": "2008.05.31",
+        "result": "0-1",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p3Q3/p4rk1/4p1p1/8/P7/1P6/K7 w - - 0 49",
+        "eval": 295,
+        "difficulty": 2,
+        "solution": [
+            "e7e8",
+            "g6f5",
+            "e8d7",
+            "f5f4",
+            "d7d2",
+            "f4f5"
+        ],
+        "white": "Golubev,M",
+        "black": "Korchnoi,V",
+        "date": "2008.06.01",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/1p3k2/p7/3P2RP/P3P3/1K6/5q2 w - - 0 44",
+        "eval": 572,
+        "difficulty": 6,
+        "solution": [
+            "g4f4",
+            "f1f4",
+            "e3f4",
+            "b6b5",
+            "d4d5",
+            "b5b4"
+        ],
+        "white": "Korchnoi,V",
+        "black": "Stebbings,A",
+        "date": "2012.03.28",
+        "result": "1-0",
+        "database": "Korchnoi.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6r1/7k/5K1p/8/2Q5/8/8/8 w - - 9 91",
+        "eval": 479,
+        "difficulty": 4,
+        "solution": [
+            "f6e7",
+            "h6h5",
+            "c4e4",
+            "h7h6",
+            "e4f4",
+            "h6h7"
+        ],
+        "white": "Kramnik, Vladimir",
+        "black": "Polgar, Zsuzsa",
+        "date": "1994.??.??",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6k1/1P4pp/2R1Pp2/5P1P/5qPK/8 b - - 0 40",
+        "eval": 672,
+        "difficulty": 6,
+        "solution": [
+            "g5g4",
+            "c4c1",
+            "g4f3",
+            "c1g1",
+            "f2g3",
+            "h2h1"
+        ],
+        "white": "Ponomariov,R",
+        "black": "Kramnik,V",
+        "date": "2003.02.23",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/1P6/5p1p/8/8/3K4/1R6/6q1 b - - 0 70",
+        "eval": 380,
+        "difficulty": 2,
+        "solution": [
+            "g1g3",
+            "d3c4",
+            "g3c7",
+            "c4d3",
+            "c7b8",
+            "b2b5"
+        ],
+        "white": "Kramnik,V",
+        "black": "Bareev,E",
+        "date": "2004.03.30",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/1Q6/p5rk/2P5/3K4/6p1/8 w - - 0 62",
+        "eval": 264,
+        "difficulty": 8,
+        "solution": [
+            "b6g1",
+            "h5h6",
+            "c4c5",
+            "g5g3",
+            "d3e2",
+            "g3g6"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Kramnik,V",
+        "date": "2004.07.25",
+        "result": "1/2-1/2",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pk1/5r1p/6pP/6P1/5QK1/8/8 b - - 0 64",
+        "eval": 777,
+        "difficulty": 5,
+        "solution": [
+            "f6f3",
+            "g3g2",
+            "f3d3",
+            "g2f2",
+            "g7f6",
+            "f2e2"
+        ],
+        "white": "Leko,P",
+        "black": "Kramnik,V",
+        "date": "2004.09.25",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/2r4p/3k4/8/8/3K4/8 w - - 0 75",
+        "eval": 240,
+        "difficulty": 2,
+        "solution": [
+            "e8f7",
+            "d5d6",
+            "d2d3",
+            "c6c7",
+            "f7f8",
+            "d6e6"
+        ],
+        "white": "Kramnik,V",
+        "black": "Tomashevsky,E",
+        "date": "2012.06.14",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/3K4/8/8/6k1/2R4q b - - 1 69",
+        "eval": 512,
+        "difficulty": 3,
+        "solution": [
+            "h1c1",
+            "d5d6",
+            "c1c8",
+            "d6e7",
+            "g2h3",
+            "e7d6"
+        ],
+        "white": "Kramnik,V",
+        "black": "Shirov,A",
+        "date": "2012.08.30",
+        "result": "1/2-1/2",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/6r1/8/7p/8/4K2k/8/8 w - - 1 70",
+        "eval": 255,
+        "difficulty": 4,
+        "solution": [
+            "b8e5",
+            "g7g2",
+            "e3f3",
+            "h5h4",
+            "e5e4",
+            "h3h2"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Kramnik,V",
+        "date": "2014.06.12",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/7k/p7/P1P4p/7P/5rp1/5p2/5K2 w - - 1 60",
+        "eval": 802,
+        "difficulty": 4,
+        "solution": [
+            "d8e7",
+            "h7g8",
+            "e7g5",
+            "g8f8",
+            "c5c6",
+            "g3g2"
+        ],
+        "white": "Kramnik,V",
+        "black": "Huzman,A",
+        "date": "2020.09.19",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2k5/5K1P/8/2R5/2p5/8/1q6 b - - 1 61",
+        "eval": 553,
+        "difficulty": 4,
+        "solution": [
+            "c7d6",
+            "c4d4",
+            "d6c5",
+            "d4f4",
+            "b1h7",
+            "f6g5"
+        ],
+        "white": "Kramnik,V",
+        "black": "Aronian,L",
+        "date": "2021.06.22",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/5R2/8/5k2/7K/8/4q3 b - - 1 102",
+        "eval": 278,
+        "difficulty": 4,
+        "solution": [
+            "f4g5",
+            "f6f2",
+            "e1e6",
+            "h3g2",
+            "g5g4",
+            "g2g1"
+        ],
+        "white": "Yakubboev,Nodirbek",
+        "black": "Kramnik,V",
+        "date": "2023.02.09",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5K2/2k1P1p1/2p2p1p/2P4P/p1P3P1/4R3/1q6 w - - 0 56",
+        "eval": 770,
+        "difficulty": 8,
+        "solution": [
+            "e6e7",
+            "b1b8",
+            "e7e8q",
+            "b8e8",
+            "f7e8",
+            "g6g5"
+        ],
+        "white": "Martinez Ramirez,L",
+        "black": "Kramnik,V",
+        "date": "2023.02.21",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/8/5K2/8/4kP2/8/5r2/8 w - - 1 64",
+        "eval": 523,
+        "difficulty": 4,
+        "solution": [
+            "g8c4",
+            "e4f3",
+            "f4f5",
+            "f3g3",
+            "c4d3",
+            "g3h2"
+        ],
+        "white": "Kramnik,V",
+        "black": "Pap,G",
+        "date": "2023.06.20",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/K5pk/8/RP6/4q3/8/p7/8 b - - 1 92",
+        "eval": 991,
+        "difficulty": 4,
+        "solution": [
+            "e4e7",
+            "a7a6",
+            "e7d8",
+            "a5a3",
+            "d8a8",
+            "a6b6"
+        ],
+        "white": "Kramnik,V",
+        "black": "Puranik,A",
+        "date": "2024.07.17",
+        "result": "0-1",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/p5pk/5r1p/1p1p4/8/1P3PPP/5K2 w - - 1 40",
+        "eval": 550,
+        "difficulty": 2,
+        "solution": [
+            "e8h8",
+            "h6g5",
+            "h8d4",
+            "g5h6",
+            "d4h8",
+            "h6g5"
+        ],
+        "white": "Kramnik,V",
+        "black": "Troff,Kayden",
+        "date": "2024.11.19",
+        "result": "1-0",
+        "database": "Kramnik.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/1p4k1/r7/p3K3/6p1/1P3P2/1P5P/8 w - - 0 39",
+        "eval": 688,
+        "difficulty": 4,
+        "solution": [
+            "d8d7",
+            "g7g6",
+            "d7b7",
+            "a6f6",
+            "b7e4",
+            "g6g7"
+        ],
+        "white": "Bronstein, David I",
+        "black": "Ljubojevic, Ljubomir",
+        "date": "1973.??.??",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "q7/5k1p/8/8/6PP/1P6/2K5/4R3 b - - 0 31",
+        "eval": 409,
+        "difficulty": 2,
+        "solution": [
+            "a8g2",
+            "c2b1",
+            "g2g3",
+            "e1f1",
+            "f7e6",
+            "b1a1"
+        ],
+        "white": "Ljubojevic, Ljubomir",
+        "black": "Gheorghiu, Florin",
+        "date": "1973.??.??",
+        "result": "0-1",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/8/6p1/8/r7/1P2k2P/p5P1/6K1 w - - 0 40",
+        "eval": 647,
+        "difficulty": 2,
+        "solution": [
+            "d8g5",
+            "a4f4",
+            "g5a5",
+            "e3e4",
+            "a5a2",
+            "f4f6"
+        ],
+        "white": "Ljubojevic, Ljubomir",
+        "black": "Kelecevic, Nedeljko",
+        "date": "1982.??.??",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/8/7k/8/2K5/6r1/P7/8 b - - 0 57",
+        "eval": 437,
+        "difficulty": 5,
+        "solution": [
+            "g3g8",
+            "a2a4",
+            "h6g5",
+            "a4a5",
+            "g5f6",
+            "a5a6"
+        ],
+        "white": "Ljubojevic, Ljubomir",
+        "black": "Beliavsky, Alexander G",
+        "date": "1986.??.??",
+        "result": "0-1",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/6k1/3K2p1/7r/8/8/7P/8 w - - 1 75",
+        "eval": 374,
+        "difficulty": 2,
+        "solution": [
+            "e8e7",
+            "g7h6",
+            "e7f8",
+            "h6h7",
+            "d6e6",
+            "h5f5"
+        ],
+        "white": "Kamsky, Gata",
+        "black": "Ljubojevic, Ljubomir",
+        "date": "1991.??.??",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6R1/8/1p4qk/1P6/5P2/6K1 w - - 0 59",
+        "eval": 526,
+        "difficulty": 5,
+        "solution": [
+            "g6g4",
+            "h4g4",
+            "g1f1",
+            "g4f3",
+            "f1e1",
+            "f3e4"
+        ],
+        "white": "Short, Nigel D",
+        "black": "Ljubojevic, Ljubomir",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1r4k1/5p2/6p1/3Q3p/8/6PP/5P1K/8 w - - 1 46",
+        "eval": 350,
+        "difficulty": 4,
+        "solution": [
+            "h2g2",
+            "b8e8",
+            "g2f3",
+            "g8g7",
+            "d5c5",
+            "g7g8"
+        ],
+        "white": "Nikolic, Predrag",
+        "black": "Ljubojevic, Ljubomir",
+        "date": "1998.03.25",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/p7/1p2r1kp/8/8/8/PP4PK/8 w - - 1 65",
+        "eval": 567,
+        "difficulty": 4,
+        "solution": [
+            "d8d7",
+            "e6f6",
+            "d7a7",
+            "f6e6",
+            "a7d7",
+            "g6f6"
+        ],
+        "white": "Ljubojevic,L",
+        "black": "Milov,V",
+        "date": "2001.08.18",
+        "result": "1-0",
+        "database": "Ljubojevic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/r7/5p1p/4PP1P/8/1P6/p4K2/3Q4 b - - 0 55",
+        "eval": 520,
+        "difficulty": 8,
+        "solution": [
+            "a2a1q",
+            "d1a1",
+            "a7a1",
+            "f2e3",
+            "h8g7",
+            "e5f6"
+        ],
+        "white": "Maroczy, Geza",
+        "black": "Charousek, Rudolf Rezso",
+        "date": "1895.11.30",
+        "result": "0-1",
+        "database": "Maroczy.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/2p3r1/3p2Qp/p2Pp3/1p6/1P2K2P/P1P5/8 w - - 0 42",
+        "eval": 568,
+        "difficulty": 1,
+        "solution": [
+            "g6h6",
+            "f8g8",
+            "h6e6",
+            "g8h7",
+            "e3f2",
+            "h7h8"
+        ],
+        "white": "Maroczy, Geza",
+        "black": "Steinitz, William",
+        "date": "1899.??.??",
+        "result": "1-0",
+        "database": "Maroczy.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4q1k1/4P2p/6p1/6P1/8/4R3/3K4/8 b - - 2 100",
+        "eval": 435,
+        "difficulty": 8,
+        "solution": [
+            "g8f7",
+            "e3f3",
+            "f7e6",
+            "f3h3",
+            "e6f5",
+            "h3h7"
+        ],
+        "white": "Burn, Amos",
+        "black": "Maroczy, Geza",
+        "date": "1900.??.??",
+        "result": "0-1",
+        "database": "Maroczy.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5kP1/4p3/p2pP1r1/p1pP4/7Q/P6K/8 w - - 1 49",
+        "eval": 610,
+        "difficulty": 6,
+        "solution": [
+            "h3h6",
+            "g5g7",
+            "h6f6",
+            "f7g8",
+            "f6e6",
+            "g8h8"
+        ],
+        "white": "Maroczy, Geza",
+        "black": "Reggio, Arturo",
+        "date": "1902.??.??",
+        "result": "1-0",
+        "database": "Maroczy.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k1p/8/8/1P6/1R4P1/K6P/3q4 b - - 0 38",
+        "eval": 314,
+        "difficulty": 2,
+        "solution": [
+            "d1c2",
+            "a2a3",
+            "f7e6",
+            "b4b5",
+            "c2c5",
+            "a3b2"
+        ],
+        "white": "Alapin, Simon",
+        "black": "Maroczy, Geza",
+        "date": "1908.??.??",
+        "result": "0-1",
+        "database": "Maroczy.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "r2Q4/4K2p/6p1/6P1/k7/8/p7/8 b - - 0 65",
+        "eval": 880,
+        "difficulty": 5,
+        "solution": [
+            "a8d8",
+            "e7d8",
+            "a2a1q",
+            "d8e7",
+            "a1e5",
+            "e7d8"
+        ],
+        "white": "Marshall, Frank James",
+        "black": "Howell, Clarance Seaman",
+        "date": "1901.??.??",
+        "result": "0-1",
+        "database": "Marshall.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/8/pr6/k7/3P4/8/P5PK/8 w - - 0 54",
+        "eval": 1195,
+        "difficulty": 8,
+        "solution": [
+            "h2g3",
+            "a5b5",
+            "a2a4",
+            "b5a4",
+            "d8b6",
+            "a6a5"
+        ],
+        "white": "Swiderski, Rudolf",
+        "black": "Marshall, Frank James",
+        "date": "1904.??.??",
+        "result": "1-0",
+        "database": "Marshall.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r3Q1/7P/8/8/8/8/P3kpK1/8 w - - 1 56",
+        "eval": 9989,
+        "difficulty": 2,
+        "solution": [
+            "g8e6",
+            "e2d2",
+            "e6c8",
+            "d2e2",
+            "c8e6",
+            "e2d1"
+        ],
+        "white": "Rubinstein, Akiba",
+        "black": "Marshall, Frank James",
+        "date": "1912.??.??",
+        "result": "1-0",
+        "database": "Marshall.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/8/2p1K3/p7/8/1k4r1/p7/8 b - - 0 79",
+        "eval": 615,
+        "difficulty": 4,
+        "solution": [
+            "g3e3",
+            "e6d7",
+            "a2a1q",
+            "f8f7",
+            "b3c2",
+            "f7h7"
+        ],
+        "white": "Morrison, John Stuart",
+        "black": "Marshall, Frank James",
+        "date": "1918.??.??",
+        "result": "0-1",
+        "database": "Marshall.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p7/6kp/8/5q2/8/P5R1/6K1 b - - 1 57",
+        "eval": 567,
+        "difficulty": 6,
+        "solution": [
+            "g6h5",
+            "g2f2",
+            "f4e3",
+            "g1f1",
+            "h5g4",
+            "f2e2"
+        ],
+        "white": "Lasker, Edward",
+        "black": "Marshall, Frank James",
+        "date": "1924.??.??",
+        "result": "0-1",
+        "database": "Marshall.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/5R2/4K3/6k1/8/8/6q1 b - - 1 69",
+        "eval": 518,
+        "difficulty": 6,
+        "solution": [
+            "g1c5",
+            "e5e6",
+            "g4g5",
+            "f6f7",
+            "c5c6",
+            "e6e7"
+        ],
+        "white": "Tartakower, Saviely",
+        "black": "Najdorf, Miguel",
+        "date": "1950.??.??",
+        "result": "0-1",
+        "database": "Najdorf.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3R3p/1q2p1kP/4P1P1/1p3p1K/p3PP2/P7/8 w - - 0 48",
+        "eval": 9997,
+        "difficulty": 8,
+        "solution": [
+            "h4g4",
+            "b6a7",
+            "d7a7",
+            "f4e3",
+            "a7g7"
+        ],
+        "white": "Najdorf, Miguel",
+        "black": "Gondim",
+        "date": "1956.??.??",
+        "result": "1-0",
+        "database": "Najdorf.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/3k4/8/5R2/1P6/7K/4q3 b - - 0 63",
+        "eval": 293,
+        "difficulty": 4,
+        "solution": [
+            "d6e5",
+            "f4g4",
+            "e1f2",
+            "h2h1",
+            "e5f5",
+            "g4g2"
+        ],
+        "white": "Rubinetti, Jorge A",
+        "black": "Najdorf, Miguel",
+        "date": "1964.??.??",
+        "result": "0-1",
+        "database": "Najdorf.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7q/8/7k/8/8/6R1/6PK/8 w - - 0 94",
+        "eval": 543,
+        "difficulty": 6,
+        "solution": [
+            "g3h3",
+            "h6g7",
+            "h3h8",
+            "g7h8",
+            "h2g3",
+            "h8g7"
+        ],
+        "white": "Najdorf, Miguel",
+        "black": "Ribli, Zoltan",
+        "date": "1973.??.??",
+        "result": "1-0",
+        "database": "Najdorf.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4R2p/2k2Pp1/6P1/7P/2K5/5q2 b - - 0 48",
+        "eval": 529,
+        "difficulty": 1,
+        "solution": [
+            "f1h3",
+            "e6e8",
+            "h3g4",
+            "e8f8",
+            "g4e2",
+            "c2b3"
+        ],
+        "white": "Najdorf, Miguel",
+        "black": "Bronstein, Luis",
+        "date": "1975.??.??",
+        "result": "0-1",
+        "database": "Najdorf.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5q1k/p6p/1p2P3/2pP1p2/8/6P1/PP3P2/4R1K1 w - - 0 38",
+        "eval": 675,
+        "difficulty": 6,
+        "solution": [
+            "d5d6",
+            "f8e8",
+            "e6e7",
+            "h8g7",
+            "d6d7",
+            "e8d7"
+        ],
+        "white": "Najer,E",
+        "black": "Mamedyarov,S",
+        "date": "2005.12.02",
+        "result": "1-0",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q1r4/P4k2/8/8/8/8/K5pp/8 b - - 0 51",
+        "eval": 381,
+        "difficulty": 8,
+        "solution": [
+            "g2g1q",
+            "b8b7",
+            "f7f6",
+            "b7a6",
+            "f6g5",
+            "a6b5"
+        ],
+        "white": "Najer,E",
+        "black": "Novikov,St1",
+        "date": "2008.04.03",
+        "result": "0-1",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4R3/2P5/3k4/8/4p3/8/4K3/7q w - - 2 63",
+        "eval": 354,
+        "difficulty": 8,
+        "solution": [
+            "c7c8q",
+            "h1f3",
+            "e2e1",
+            "f3g3",
+            "e1f1",
+            "g3f3"
+        ],
+        "white": "Najer,E",
+        "black": "Lysyj,I",
+        "date": "2008.09.12",
+        "result": "1-0",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/6k1/r3K3/8/5P2/8/8/8 w - - 1 65",
+        "eval": 1006,
+        "difficulty": 8,
+        "solution": [
+            "e6f5",
+            "a6h6",
+            "d8e7",
+            "g7g8",
+            "f5g5",
+            "h6a6"
+        ],
+        "white": "Najer,E",
+        "black": "Andreikin,D",
+        "date": "2013.06.10",
+        "result": "1-0",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6P1/8/4pP1k/8/1qp4K/8/6R1 b - - 1 53",
+        "eval": 470,
+        "difficulty": 4,
+        "solution": [
+            "b3g8",
+            "h3h2",
+            "h5h6",
+            "f5f6",
+            "c3c2",
+            "h2g3"
+        ],
+        "white": "Eliseev,U",
+        "black": "Najer,E",
+        "date": "2016.03.02",
+        "result": "0-1",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/6r1/K7/1P6/7p/6pk/8/8 w - - 0 48",
+        "eval": 320,
+        "difficulty": 4,
+        "solution": [
+            "a8h1",
+            "h3g4",
+            "b5b6",
+            "g7g8",
+            "h1d5",
+            "g8f8"
+        ],
+        "white": "Najer,E",
+        "black": "Vastrukhin,O",
+        "date": "2019.12.26",
+        "result": "1-0",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/R3qk1p/1p3p2/8/8/1P2PP2/5P1P/5K2 w - - 0 28",
+        "eval": 511,
+        "difficulty": 5,
+        "solution": [
+            "a7e7",
+            "f7e7",
+            "f3f4",
+            "e7d6",
+            "f1e2",
+            "d6c5"
+        ],
+        "white": "Najer,E",
+        "black": "Grieve,Harry",
+        "date": "2020.12.15",
+        "result": "1-0",
+        "database": "Najer.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/6k1/8/7K/7p/6rP/8/8 w - - 1 72",
+        "eval": 549,
+        "difficulty": 4,
+        "solution": [
+            "a8e4",
+            "g7f7",
+            "e4c4",
+            "f7f8",
+            "c4h4",
+            "g3g7"
+        ],
+        "white": "Vajda,L",
+        "black": "Nakamura,H",
+        "date": "2002.04.02",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/5kp1/5p2/8/2K4P/6r1/2Q5 w - - 0 57",
+        "eval": 245,
+        "difficulty": 4,
+        "solution": [
+            "c1e3",
+            "g2a2",
+            "c3b3",
+            "a2a6",
+            "e3d4",
+            "f6f7"
+        ],
+        "white": "Nakamura,H",
+        "black": "Vovsha,E",
+        "date": "2007.10.17",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/6kp/5p2/5pp1/8/Pp5P/6PK/1r6 w - - 0 44",
+        "eval": 440,
+        "difficulty": 2,
+        "solution": [
+            "b8b7",
+            "g7g6",
+            "b7d5",
+            "g6g7",
+            "d5d7",
+            "g7g6"
+        ],
+        "white": "Friedel,J",
+        "black": "Nakamura,H",
+        "date": "2008.05.24",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6p1/8/8/4QK2/7p/8/6r1 w - - 2 63",
+        "eval": 203,
+        "difficulty": 4,
+        "solution": [
+            "e4e6",
+            "g8h7",
+            "e6h3",
+            "h7g6",
+            "h3d3",
+            "g6h6"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "David,Alb",
+        "date": "2009.04.30",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/7p/8/5P2/5R2/6K1/4q3 b - - 1 60",
+        "eval": 402,
+        "difficulty": 6,
+        "solution": [
+            "f7f6",
+            "f3f1",
+            "e1e3",
+            "f1f2",
+            "h6h5",
+            "f2f3"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Gelfand,B",
+        "date": "2010.08.16",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4r3/p4k1p/2p5/5P2/P2Q3P/3p4/8/6K1 w - - 1 50",
+        "eval": 544,
+        "difficulty": 2,
+        "solution": [
+            "d4d7",
+            "e8e7",
+            "d7d3",
+            "e7e5",
+            "d3d7",
+            "f7f6"
+        ],
+        "white": "Caruana,F",
+        "black": "Nakamura,Hi",
+        "date": "2010.11.17",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/2R2q2/p6p/8/4p3/4P3/P4PP1/6K1 w - - 0 54",
+        "eval": 526,
+        "difficulty": 5,
+        "solution": [
+            "c7f7",
+            "g8f7",
+            "g1h2",
+            "a6a5",
+            "a2a4",
+            "f7e6"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Morozevich,A",
+        "date": "2012.07.22",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1R6/4k3/6P1/7P/8/5K2/6P1/4q3 b - - 2 58",
+        "eval": 219,
+        "difficulty": 4,
+        "solution": [
+            "e1d1",
+            "f3e3",
+            "d1d5",
+            "b8b4",
+            "d5c5",
+            "b4d4"
+        ],
+        "white": "Anand,V",
+        "black": "Nakamura,Hi",
+        "date": "2012.12.09",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/8/6r1/8/2p5/3p4/3kPK2/8 w - - 1 77",
+        "eval": 497,
+        "difficulty": 4,
+        "solution": [
+            "f8b4",
+            "c4c3",
+            "b4d4",
+            "g6c6",
+            "d4f4",
+            "d2d1"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Aronian,L",
+        "date": "2015.06.15",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5qk1/p2P2p1/1p5p/8/2P5/4P1P1/P4p1K/3R4 b - - 1 46",
+        "eval": 597,
+        "difficulty": 6,
+        "solution": [
+            "f2f1q",
+            "d1f1",
+            "f8d6",
+            "f1f4",
+            "d6d2",
+            "h2h3"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Caruana,F",
+        "date": "2016.04.28",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/8/4p2p/4Pk2/8/7r/2K5/8 w - - 0 56",
+        "eval": 265,
+        "difficulty": 4,
+        "solution": [
+            "b8h8",
+            "f5e4",
+            "h8g7",
+            "h3f3",
+            "g7b7",
+            "e4f4"
+        ],
+        "white": "Anand,V",
+        "black": "Nakamura,Hi",
+        "date": "2016.11.13",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3r4/5Q2/3P2pk/7p/7P/6P1/1p5K/8 w - - 1 85",
+        "eval": 313,
+        "difficulty": 2,
+        "solution": [
+            "f7f4",
+            "h6h7",
+            "f4f7",
+            "h7h6",
+            "f7b3",
+            "d8d6"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Barbosa,O PHI",
+        "date": "2017.01.18",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4Rpkp/4P1p1/8/6K1/1P2qP2/6PP/8 b - - 0 33",
+        "eval": 558,
+        "difficulty": 4,
+        "solution": [
+            "h7h5",
+            "g4h3",
+            "g6g5",
+            "e7f7",
+            "g7g6",
+            "g2g4"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Caruana,F",
+        "date": "2017.11.02",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k1P/8/8/4p2R/4PqP1/5PK1/8 w - - 3 50",
+        "eval": 657,
+        "difficulty": 6,
+        "solution": [
+            "g2g1",
+            "f3d1",
+            "g1h2",
+            "d1e2",
+            "h4h6",
+            "e2f2"
+        ],
+        "white": "Aronian,L",
+        "black": "Nakamura,Hi",
+        "date": "2018.06.12",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3RP3/1pp5/8/Pk4P1/2qp3P/5K2/8 b - - 0 52",
+        "eval": 469,
+        "difficulty": 2,
+        "solution": [
+            "c3f6",
+            "f2g2",
+            "f6e6",
+            "d7d3",
+            "e6e2",
+            "g2g1"
+        ],
+        "white": "Aronian,L",
+        "black": "Nakamura,Hi",
+        "date": "2018.12.01",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/3k1p2/8/8/r5PK/5P2/p7/8 w - - 1 49",
+        "eval": 280,
+        "difficulty": 8,
+        "solution": [
+            "h8a1",
+            "d7e7",
+            "h4h5",
+            "a4a6",
+            "f3f4",
+            "e7f8"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Duda,J",
+        "date": "2019.02.20",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/5p1Q/3r4/1Pp5/2k3PP/2p2P2/6K1 b - - 0 40",
+        "eval": 681,
+        "difficulty": 4,
+        "solution": [
+            "d5d1",
+            "g1g2",
+            "c2c1q",
+            "h6f6",
+            "c3b3",
+            "b4b5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Nepomniachtchi,I",
+        "date": "2020.01.05",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/8/P6k/8/7p/6p1/2r3K1/8 w - - 1 51",
+        "eval": 550,
+        "difficulty": 4,
+        "solution": [
+            "g2h3",
+            "g3g2",
+            "b8h8",
+            "h6g6",
+            "h8g8",
+            "g6f5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Kobo,Ori",
+        "date": "2020.07.21",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/kp6/8/p1p2p2/P5p1/8/1P1r2PP/6QK w - - 0 44",
+        "eval": 562,
+        "difficulty": 3,
+        "solution": [
+            "g1c5",
+            "b7b6",
+            "c5c7",
+            "a7a8",
+            "c7c8",
+            "a8a7"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Vidit,S",
+        "date": "2020.10.13",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2q5/6k1/5pP1/8/5R1P/6P1/7K b - - 21 56",
+        "eval": 258,
+        "difficulty": 6,
+        "solution": [
+            "f5f4",
+            "g2g3",
+            "f4g3",
+            "h1g2",
+            "c7c2",
+            "g2g3"
+        ],
+        "white": "Svidler,P",
+        "black": "Nakamura,Hi",
+        "date": "2020.11.23",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/6p1/6P1/4kP2/3R3K/8/4q3 b - - 0 53",
+        "eval": 9992,
+        "difficulty": 1,
+        "solution": [
+            "e4d3",
+            "f4f5",
+            "g6f5",
+            "h3h2",
+            "d3e3",
+            "g5g6"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "So,W",
+        "date": "2020.12.12",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p7/1p3Qp1/2p4p/2P5/1P5K/4r3/8 w - - 0 49",
+        "eval": 394,
+        "difficulty": 3,
+        "solution": [
+            "f6g6",
+            "g8f8",
+            "h3h4",
+            "e2e1",
+            "g6h7",
+            "e1e7"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Terry,R",
+        "date": "2021.01.26",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4KQ2/8/8/3k4/8/8/8/4r3 w - - 1 77",
+        "eval": 211,
+        "difficulty": 4,
+        "solution": [
+            "e8d7",
+            "d5c4",
+            "f8f3",
+            "c4d4",
+            "d7d6",
+            "e1e3"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Firouzja,Alireza",
+        "date": "2021.04.07",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1Q1r2kp/5pp1/p1p5/8/2P3P1/5PK1/8 b - - 0 42",
+        "eval": 807,
+        "difficulty": 5,
+        "solution": [
+            "d7b7",
+            "g2h3",
+            "f6f5",
+            "c3c4",
+            "a5a4",
+            "h3g2"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "So,W",
+        "date": "2021.12.19",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4R1KP/8/8/8/1P6/6k1/5q2 w - - 0 76",
+        "eval": 634,
+        "difficulty": 8,
+        "solution": [
+            "h7h8q",
+            "f1f4",
+            "h8h6",
+            "f4b4",
+            "h6g6",
+            "g2f2"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Bortnyk,Olexandr",
+        "date": "2022.01.25",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/2k5/2Pr1p1p/4p2P/1P6/6P1/3p1PK1/8 w - - 1 50",
+        "eval": 393,
+        "difficulty": 8,
+        "solution": [
+            "b4b5",
+            "d2d1q",
+            "f8e7",
+            "c7b6",
+            "e7b7",
+            "b6a5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Sarana,A",
+        "date": "2022.03.15",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p1p3k1/8/4p3/4P2p/2P4P/2Pr1QP1/6K1 b - - 0 39",
+        "eval": 633,
+        "difficulty": 5,
+        "solution": [
+            "d2f2",
+            "g1f2",
+            "a7a5",
+            "f2e3",
+            "g7f6",
+            "e3d2"
+        ],
+        "white": "Aronian,L",
+        "black": "Nakamura,Hi",
+        "date": "2022.04.10",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/1p6/8/8/P2p4/5krK/8/8 w - - 1 59",
+        "eval": 357,
+        "difficulty": 6,
+        "solution": [
+            "h3h2",
+            "g3g2",
+            "h2h1",
+            "g2d2",
+            "h8f6",
+            "f3e2"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Andreikin,D",
+        "date": "2022.05.22",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5K2/4R3/4k3/8/8/8/1q6 b - - 1 84",
+        "eval": 223,
+        "difficulty": 4,
+        "solution": [
+            "e5d5",
+            "e6h6",
+            "b1f5",
+            "f7e8",
+            "f5c8",
+            "e8e7"
+        ],
+        "white": "Bluebaum,M",
+        "black": "Nakamura,Hi",
+        "date": "2022.06.04",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2R1k3/6p1/6K1/5P2/8/8/1q6 b - - 1 58",
+        "eval": 507,
+        "difficulty": 4,
+        "solution": [
+            "e7e8",
+            "c7c8",
+            "e8d7",
+            "c8a8",
+            "b1f5",
+            "g5h6"
+        ],
+        "white": "Hansen,Eric",
+        "black": "Nakamura,Hi",
+        "date": "2022.07.12",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4k1R1/8/4K3/8/8/3q4 b - - 0 56",
+        "eval": 250,
+        "difficulty": 4,
+        "solution": [
+            "e6f7",
+            "g6g2",
+            "d1h1",
+            "e4f3",
+            "f7e6",
+            "f3g3"
+        ],
+        "white": "Aronian,L",
+        "black": "Nakamura,Hi",
+        "date": "2022.12.12",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/8/5kPp/2q5/5PP1/5RK1 b - - 0 54",
+        "eval": 257,
+        "difficulty": 3,
+        "solution": [
+            "f4g4",
+            "g1h1",
+            "h4h3",
+            "h1h2",
+            "h3g2",
+            "f2f3"
+        ],
+        "white": "Maghsoodloo,Parham",
+        "black": "Nakamura,Hi",
+        "date": "2022.12.13",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/2p5/4r2p/3k4/5K1P/8/8/8 w - - 1 76",
+        "eval": 398,
+        "difficulty": 4,
+        "solution": [
+            "f8f7",
+            "d5d6",
+            "h4h5",
+            "e6e1",
+            "f7f8",
+            "d6d7"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Duda,J",
+        "date": "2023.01.17",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6p1/5r1k/4Q3/6p1/8/KP6/8 w - - 1 51",
+        "eval": 387,
+        "difficulty": 6,
+        "solution": [
+            "b2b4",
+            "f6f2",
+            "a2b3",
+            "f2f3",
+            "b3c4",
+            "g4g3"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Grigoriants,S RUS",
+        "date": "2023.02.28",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1k2r3/1p4p1/7p/6P1/8/P3p1P1/2Q4K b - - 0 37",
+        "eval": 713,
+        "difficulty": 2,
+        "solution": [
+            "e2e1q",
+            "c1e1",
+            "e7e1",
+            "h1h2",
+            "h5g4",
+            "h2g3"
+        ],
+        "white": "Nepomniachtchi,I",
+        "black": "Nakamura,Hi",
+        "date": "2023.06.06",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3k2pp/2r5/6Q1/K7/8/8/8 w - - 2 69",
+        "eval": 249,
+        "difficulty": 1,
+        "solution": [
+            "g5g7",
+            "d7e8",
+            "a4b5",
+            "c6e6",
+            "g7g8",
+            "e8e7"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Naroditsky,D",
+        "date": "2023.07.19",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1k6/p7/1p1q4/2p2P1p/1P5P/PK1R2P1/8 w - - 0 34",
+        "eval": 790,
+        "difficulty": 5,
+        "solution": [
+            "d2d5",
+            "c4b3",
+            "b2b3",
+            "b7c6",
+            "d5d1",
+            "c6c5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Papayan,O",
+        "date": "2023.08.15",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/6pp/8/5P1P/5kP1/6r1/6K1/8 w - - 1 51",
+        "eval": 552,
+        "difficulty": 4,
+        "solution": [
+            "g2f2",
+            "g3f3",
+            "f2e2",
+            "f3h3",
+            "e8d7",
+            "f4e4"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Badmatsyrenov,O",
+        "date": "2023.08.15",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7k/6p1/2pr4/6pP/2Q3P1/8/6K1 w - - 0 72",
+        "eval": 468,
+        "difficulty": 6,
+        "solution": [
+            "c3c2",
+            "h7h6",
+            "c2c3",
+            "d5d4",
+            "g1g2",
+            "h6h7"
+        ],
+        "white": "Andreikin,D",
+        "black": "Nakamura,Hi",
+        "date": "2023.08.23",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/5Pp1/1P3kPp/5P1P/8/3K4/q1R5 b - - 0 59",
+        "eval": 621,
+        "difficulty": 4,
+        "solution": [
+            "a1b2",
+            "c1c2",
+            "b2b5",
+            "d2e1",
+            "b5b4",
+            "e1f2"
+        ],
+        "white": "Khismatullin,D",
+        "black": "Nakamura,Hi",
+        "date": "2023.11.21",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2kq4/R4P2/1p4p1/5pP1/8/P7/1P6/K7 b - - 0 47",
+        "eval": 431,
+        "difficulty": 8,
+        "solution": [
+            "c8b8",
+            "a7d7",
+            "d8f8",
+            "d7d4",
+            "f8f7",
+            "d4d6"
+        ],
+        "white": "Grischuk,A",
+        "black": "Nakamura,Hi",
+        "date": "2023.11.28",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/6rk/8/4P2P/4K3/8/8/8 w - - 1 65",
+        "eval": 716,
+        "difficulty": 6,
+        "solution": [
+            "e5e6",
+            "g7g2",
+            "a8a7",
+            "h7h6",
+            "a7e3",
+            "h6g7"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Hong,Andrew",
+        "date": "2024.01.23",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pk1/3r2p1/Qp5p/4P3/1P1p2PP/5PK1/8 w - - 1 38",
+        "eval": 613,
+        "difficulty": 4,
+        "solution": [
+            "a5c7",
+            "d6f6",
+            "c7c3",
+            "g6g5",
+            "c3d3",
+            "h5h4"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Gabuzyan,H",
+        "date": "2024.01.31",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "k7/pR3p2/P3p3/4P3/6p1/4KPPp/2q5/8 b - - 1 41",
+        "eval": 793,
+        "difficulty": 4,
+        "solution": [
+            "c2c3",
+            "e3e2",
+            "g4f3",
+            "e2f2",
+            "h3h2",
+            "g3g4"
+        ],
+        "white": "Bykov,Egor",
+        "black": "Nakamura,Hi",
+        "date": "2024.03.26",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6p1/5p2/8/8/6K1/R7/6kq w - - 0 66",
+        "eval": 9999,
+        "difficulty": 6,
+        "solution": [
+            "a2a1"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Szpar,Milosz",
+        "date": "2024.04.16",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/8/4pP2/5kP1/1r6/3K4/8/8 w - - 1 64",
+        "eval": 1343,
+        "difficulty": 10,
+        "solution": [
+            "f6f7",
+            "b4b3",
+            "d3c4",
+            "b3b1",
+            "f7f8q",
+            "f5g4"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Nihal,Sarin",
+        "date": "2024.06.11",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r5/K7/2k4p/p1p4P/5P2/8/1Q6/8 w - - 1 47",
+        "eval": 723,
+        "difficulty": 4,
+        "solution": [
+            "b2b7",
+            "c6d6",
+            "b7c8",
+            "a5a4",
+            "a7b7",
+            "a4a3"
+        ],
+        "white": "Nihal,Sarin",
+        "black": "Nakamura,Hi",
+        "date": "2024.06.11",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6K1/1Pk5/7P/6R1/P7/5q2 b - - 0 51",
+        "eval": 257,
+        "difficulty": 6,
+        "solution": [
+            "c5d6",
+            "a2a4",
+            "f1f4",
+            "g3g5",
+            "d6e6",
+            "a4a5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Nihal,Sarin",
+        "date": "2024.06.11",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p4Rk1/1p2P1p1/1P5p/P4P1P/6P1/6K1/3q4 b - - 0 43",
+        "eval": 407,
+        "difficulty": 6,
+        "solution": [
+            "g7h6",
+            "f4f5",
+            "d1e2",
+            "g2g1",
+            "e2e1",
+            "g1g2"
+        ],
+        "white": "Sanal,V",
+        "black": "Nakamura,Hi",
+        "date": "2024.06.11",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/7P/4p3/1p6/1k4R1/4K3/q7 b - - 1 62",
+        "eval": 646,
+        "difficulty": 6,
+        "solution": [
+            "b3c2",
+            "g3g2",
+            "a1h1",
+            "g2g7",
+            "h1d1",
+            "e2f2"
+        ],
+        "white": "Praggnanandhaa,R",
+        "black": "Nakamura,Hi",
+        "date": "2024.06.11",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/6k1/r7/6K1/8/8/8/8 b - - 0 80",
+        "eval": 437,
+        "difficulty": 5,
+        "solution": [
+            "g7h8",
+            "g5f5",
+            "a6d6",
+            "f5e5",
+            "d6d8",
+            "e5e6"
+        ],
+        "white": "Naroditsky,D",
+        "black": "Nakamura,Hi",
+        "date": "2024.06.12",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/8/8/6Kp/3k3P/4p3/5r2/8 b - - 0 68",
+        "eval": 9987,
+        "difficulty": 5,
+        "solution": [
+            "f2f8",
+            "g5g6",
+            "e3e2",
+            "g6g7",
+            "f8d8",
+            "g7h6"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Firouzja,Alireza",
+        "date": "2024.06.13",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/1r6/8/4K3/8/8/1k6/8 w - - 1 86",
+        "eval": 511,
+        "difficulty": 4,
+        "solution": [
+            "e5d6",
+            "b2b3",
+            "h8g8",
+            "b3c3",
+            "g8c8",
+            "c3d4"
+        ],
+        "white": "Martinez Alcantara,Jose Eduardo",
+        "black": "Nakamura,Hi",
+        "date": "2024.07.25",
+        "result": "1-0",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pkp/3R2p1/1q6/8/7P/5PP1/7K b - - 0 58",
+        "eval": 681,
+        "difficulty": 4,
+        "solution": [
+            "b5b1",
+            "h1h2",
+            "b1b8",
+            "h2g1",
+            "b8d6",
+            "h3h4"
+        ],
+        "white": "Zakhartsov,Vl",
+        "black": "Nakamura,Hi",
+        "date": "2024.09.10",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4q1k1/p4p2/1p3Pp1/4R3/3P4/8/PP3K1P/8 b - - 0 34",
+        "eval": 587,
+        "difficulty": 4,
+        "solution": [
+            "e8c6",
+            "f2e3",
+            "c6f6",
+            "b2b4",
+            "g8g7",
+            "a2a4"
+        ],
+        "white": "Rosenthal,Nicholas",
+        "black": "Nakamura,Hi",
+        "date": "2024.10.22",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4p2p/3pP1p1/p4rP1/P1P2Q1P/kP4K1/8 b - - 0 53",
+        "eval": 804,
+        "difficulty": 5,
+        "solution": [
+            "f4f3",
+            "b2b4",
+            "a4b3",
+            "g2f3",
+            "b3b2",
+            "f3e3"
+        ],
+        "white": "Talibov,Shiroghlan",
+        "black": "Nakamura,Hi",
+        "date": "2024.12.10",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p4p2/3p2p1/2p4p/2P5/3q2PP/P4RK1/8 b - - 1 39",
+        "eval": 744,
+        "difficulty": 1,
+        "solution": [
+            "d3c4",
+            "g3g4",
+            "h5g4",
+            "g2g3",
+            "c4d3",
+            "g3g4"
+        ],
+        "white": "Dudzinski,Pa",
+        "black": "Nakamura,Hi",
+        "date": "2025.08.26",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/5R2/1p2p2P/2p1PPK1/2P1q3/1P6/8/8 b - - 0 49",
+        "eval": 403,
+        "difficulty": 3,
+        "solution": [
+            "e4e5",
+            "g5g4",
+            "e6f5",
+            "f7f5",
+            "e5e3",
+            "g4h5"
+        ],
+        "white": "Gukesh,D",
+        "black": "Nakamura,Hi",
+        "date": "2025.10.29",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4q3/4P1k1/1p1p3p/p7/1p3p2/1P6/P4R2/5K2 b - - 1 67",
+        "eval": 716,
+        "difficulty": 4,
+        "solution": [
+            "g7f7",
+            "f2f4",
+            "f7e7",
+            "f4g4",
+            "e8h5",
+            "g4g7"
+        ],
+        "white": "Martirosyan,Haik M.",
+        "black": "Nakamura,Hi",
+        "date": "2025.12.09",
+        "result": "0-1",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6q1/3K4/1R6/4k1P1/4p3/8/5P2/8 b - - 1 69",
+        "eval": 517,
+        "difficulty": 2,
+        "solution": [
+            "g8f7",
+            "d7c6",
+            "f7f2",
+            "g5g6",
+            "f2f6",
+            "c6b5"
+        ],
+        "white": "Nakamura,Hi",
+        "black": "Sarana,A",
+        "date": "2025.12.09",
+        "result": "1/2-1/2",
+        "database": "Nakamura.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/kp6/5p2/2P2P2/8/1r1p3Q/3K4 b - - 0 43",
+        "eval": 738,
+        "difficulty": 6,
+        "solution": [
+            "b2b1",
+            "d1d2",
+            "b1b2",
+            "d2e3",
+            "b2h2",
+            "e3f3"
+        ],
+        "white": "Bazant,P",
+        "black": "Navara,D",
+        "date": "2000.02.06",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/8/8/8/8/8/1q4RK b - - 1 76",
+        "eval": 267,
+        "difficulty": 2,
+        "solution": [
+            "b1e4",
+            "h1h2",
+            "f7f6",
+            "h2h3",
+            "f6f5",
+            "g1f1"
+        ],
+        "white": "Minasian,Art",
+        "black": "Navara,D",
+        "date": "2002.11.02",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/1p6/2p3p1/3k4/1P6/r7/5QK1 w - - 1 56",
+        "eval": 249,
+        "difficulty": 2,
+        "solution": [
+            "f1c4",
+            "d4e5",
+            "b3b4",
+            "a2d2",
+            "c4g4",
+            "d2d4"
+        ],
+        "white": "?",
+        "black": "?",
+        "date": "????.??.??",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5K2/8/4Q3/6r1/7k/8/8 w - - 1 74",
+        "eval": 232,
+        "difficulty": 6,
+        "solution": [
+            "f7e6",
+            "g4g1",
+            "e6f5",
+            "g1f1",
+            "f5g5",
+            "f1f3"
+        ],
+        "white": "Navara,D",
+        "black": "Cheparinov,I",
+        "date": "2009.03.17",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/6k1/8/5R2/6KP/q7/8 b - - 1 71",
+        "eval": 254,
+        "difficulty": 4,
+        "solution": [
+            "a2b3",
+            "g3g2",
+            "b3b2",
+            "g2f3",
+            "b2c3",
+            "f3g2"
+        ],
+        "white": "Navara,D",
+        "black": "Colin,V",
+        "date": "2011.03.22",
+        "result": "1/2-1/2",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1r4p1/4pp1p/p1Q4P/P7/3p2P1/3k1P2/6K1 w - - 0 64",
+        "eval": 359,
+        "difficulty": 1,
+        "solution": [
+            "c5a5",
+            "d2e2",
+            "a5c3",
+            "e6e5",
+            "a4a5",
+            "e5e4"
+        ],
+        "white": "Jones,G",
+        "black": "Navara,D",
+        "date": "2011.04.02",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r4k/5Q2/6p1/6P1/8/2p5/P4P2/6K1 w - - 1 71",
+        "eval": 687,
+        "difficulty": 1,
+        "solution": [
+            "f7g6",
+            "c8a8",
+            "g6f6",
+            "h8g8",
+            "f6c3",
+            "a8a7"
+        ],
+        "white": "Navara,D",
+        "black": "Laznicka,V",
+        "date": "2011.07.21",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/8/8/8/3RK3/4P3/8/2q5 b - - 1 56",
+        "eval": 245,
+        "difficulty": 4,
+        "solution": [
+            "c1f1",
+            "e4d5",
+            "f1b5",
+            "d5e4",
+            "b5e2",
+            "d4d5"
+        ],
+        "white": "Moiseenko,A1",
+        "black": "Navara,D",
+        "date": "2011.09.04",
+        "result": "1/2-1/2",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/pp2Pk1p/6p1/8/q7/K1P5/3R4/8 w - - 0 39",
+        "eval": 401,
+        "difficulty": 5,
+        "solution": [
+            "a3a4",
+            "f7e7",
+            "a4b4",
+            "h7h5",
+            "b4c4",
+            "e7e6"
+        ],
+        "white": "Rodshtein,M",
+        "black": "Navara,D",
+        "date": "2012.10.14",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2k5/8/p7/8/p1P5/4K3/1P2RP2/7q b - - 1 41",
+        "eval": 409,
+        "difficulty": 4,
+        "solution": [
+            "h1d1",
+            "e2d2",
+            "d1f1",
+            "d2e2",
+            "f1c1",
+            "e3d3"
+        ],
+        "white": "Haast,A",
+        "black": "Navara,D",
+        "date": "2015.01.11",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/2r2kp1/Q6p/8/8/5PPK/8 w - - 1 48",
+        "eval": 543,
+        "difficulty": 4,
+        "solution": [
+            "a5d8",
+            "f6e6",
+            "d8e8",
+            "e6d5",
+            "f2f4",
+            "c6d6"
+        ],
+        "white": "Navara,D",
+        "black": "Luch,M",
+        "date": "2015.03.29",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1P3R2/1q3p1k/7P/8/7P/5PK1/8 w - - 0 69",
+        "eval": 276,
+        "difficulty": 3,
+        "solution": [
+            "f7f6",
+            "b6f6",
+            "b7b8q",
+            "h6h5",
+            "b8e8",
+            "h5h6"
+        ],
+        "white": "Navara,D",
+        "black": "Pogosian,M",
+        "date": "2015.12.18",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/1P1R4/8/8/2PK2k1/8/7q b - - 1 66",
+        "eval": 506,
+        "difficulty": 6,
+        "solution": [
+            "h1d1",
+            "d3c4",
+            "d1d6",
+            "b6b7",
+            "d6c6",
+            "c4b4"
+        ],
+        "white": "Grigoriants,S RUS",
+        "black": "Navara,D",
+        "date": "2016.12.18",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2R5/1k5P/8/6P1/5pK1/8/p7/1q6 b - - 0 68",
+        "eval": 1138,
+        "difficulty": 6,
+        "solution": [
+            "b1d1",
+            "g4f5",
+            "d1d7",
+            "f5f4",
+            "d7c8",
+            "h7h8q"
+        ],
+        "white": "Le Quang Liem",
+        "black": "Navara,D",
+        "date": "2017.08.16",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p1k/8/4Qp2/r6P/8/K6P/8 w - - 1 53",
+        "eval": 359,
+        "difficulty": 6,
+        "solution": [
+            "a2b3",
+            "a4a6",
+            "e5f5",
+            "h7g7",
+            "f5e5",
+            "g7h7"
+        ],
+        "white": "Lupulescu,C",
+        "black": "Navara,D",
+        "date": "2017.10.13",
+        "result": "1/2-1/2",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p1p/p2p2p1/3P4/2p1r3/6P1/5P1P/Q4K2 w - - 0 31",
+        "eval": 522,
+        "difficulty": 4,
+        "solution": [
+            "a1a3",
+            "h7h5",
+            "a3d6",
+            "h5h4",
+            "d6b8",
+            "g8h7"
+        ],
+        "white": "Navara,D",
+        "black": "Wieczorek,O",
+        "date": "2017.12.15",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2k3R1/p7/1p6/8/PP1P3P/3K4/5q2 b - - 1 45",
+        "eval": 382,
+        "difficulty": 4,
+        "solution": [
+            "c7d8",
+            "g7g8",
+            "d8e7",
+            "g8g7",
+            "e7f6",
+            "g7g4"
+        ],
+        "white": "Czarnecka,Lidia",
+        "black": "Navara,D",
+        "date": "2017.12.16",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5r2/p7/P3Q3/6p1/1P2p3/4Pk2/7K/8 w - - 1 45",
+        "eval": 513,
+        "difficulty": 4,
+        "solution": [
+            "e6h6",
+            "f8g8",
+            "h2g1",
+            "f3e3",
+            "b4b5",
+            "e3f4"
+        ],
+        "white": "Navara,D",
+        "black": "Plichta,K",
+        "date": "2018.09.15",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/kp6/p1p2p2/2P5/7p/5r1P/PP6/2K5 w - - 0 45",
+        "eval": 213,
+        "difficulty": 4,
+        "solution": [
+            "e8e6",
+            "f6f5",
+            "a2a3",
+            "f3h3",
+            "e6f5",
+            "h3g3"
+        ],
+        "white": "So,W",
+        "black": "Navara,D",
+        "date": "2019.02.21",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7P/2kp4/7P/3R1P2/8/7K/1q6 b - - 0 57",
+        "eval": 717,
+        "difficulty": 4,
+        "solution": [
+            "b1b2",
+            "h2h3",
+            "b2d4",
+            "h3g4",
+            "d4g7",
+            "g4f5"
+        ],
+        "white": "Navara,D",
+        "black": "Lenic,L",
+        "date": "2019.10.11",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "q7/3P1ppk/p6p/3R4/7P/1p4P1/5PK1/8 w - - 0 48",
+        "eval": 424,
+        "difficulty": 8,
+        "solution": [
+            "d7d8q",
+            "a8a7",
+            "d8d7",
+            "a7b8",
+            "d5d1",
+            "b3b2"
+        ],
+        "white": "Vidit,S",
+        "black": "Navara,D",
+        "date": "2020.11.17",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p1k/6p1/7p/7P/6P1/r4QK1/8 b - - 0 46",
+        "eval": 581,
+        "difficulty": 5,
+        "solution": [
+            "a2f2",
+            "g2f2",
+            "h7g7",
+            "f2e3",
+            "g7f6",
+            "e3f4"
+        ],
+        "white": "Gumularz,Szymon",
+        "black": "Navara,D",
+        "date": "2020.12.18",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/6pp/8/8/7P/6P1/p2r1P2/Q5K1 w - - 0 43",
+        "eval": 298,
+        "difficulty": 4,
+        "solution": [
+            "h4h5",
+            "h7h6",
+            "g1g2",
+            "h8h7",
+            "a1c3",
+            "h7g8"
+        ],
+        "white": "Adhiban,Baskaran",
+        "black": "Navara,D",
+        "date": "2021.05.12",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3r4/p7/2kp4/5Q2/2p5/8/PPp5/2K5 w - - 1 42",
+        "eval": 458,
+        "difficulty": 4,
+        "solution": [
+            "f5a5",
+            "d8h8",
+            "a5a6",
+            "c6d5",
+            "a6b7",
+            "d5c5"
+        ],
+        "white": "Van Foreest,Jorden",
+        "black": "Navara,D",
+        "date": "2022.03.21",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/5p1k/2p2Pp1/3p2r1/8/1P5P/6K1/8 w - - 0 43",
+        "eval": 9997,
+        "difficulty": 4,
+        "solution": [
+            "g2h1",
+            "g5g1",
+            "h1g1",
+            "d5d4",
+            "f8g7"
+        ],
+        "white": "Shimanov,A",
+        "black": "Navara,D",
+        "date": "2022.05.28",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1r4k1/7p/6p1/p2p4/3Pp3/1PP5/p6P/6QK b - - 0 37",
+        "eval": 736,
+        "difficulty": 5,
+        "solution": [
+            "b8b3",
+            "h1g2",
+            "b3b1",
+            "g1e3",
+            "a2a1q",
+            "h2h3"
+        ],
+        "white": "Paluska,Karol",
+        "black": "Navara,D",
+        "date": "2022.12.16",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p5kp/4p1p1/8/5PP1/6P1/P3R2K/2q5 b - - 0 33",
+        "eval": 500,
+        "difficulty": 4,
+        "solution": [
+            "g7f6",
+            "h2g2",
+            "c1d1",
+            "g2f2",
+            "h7h6",
+            "f2e3"
+        ],
+        "white": "Navara,D",
+        "black": "Bok,B",
+        "date": "2023.05.22",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/pk6/1p3Qp1/3p4/1P5P/P3r1K1/8 w - - 0 46",
+        "eval": 435,
+        "difficulty": 4,
+        "solution": [
+            "g2g3",
+            "e2a2",
+            "f5g5",
+            "a2b2",
+            "h3h4",
+            "b6a5"
+        ],
+        "white": "Navara,D",
+        "black": "Bacrot,E",
+        "date": "2023.12.16",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/3P4/1P4Pk/5q2/7p/3RK3/8 b - - 1 58",
+        "eval": 558,
+        "difficulty": 4,
+        "solution": [
+            "h3h2",
+            "d2d1",
+            "f4e5",
+            "e2f3",
+            "e5b5",
+            "d6d7"
+        ],
+        "white": "Navara,D",
+        "black": "Rakhmatullaev,Almas",
+        "date": "2024.03.12",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/1p1p1Rk1/6P1/7K/8/q7 b - - 1 61",
+        "eval": 612,
+        "difficulty": 6,
+        "solution": [
+            "g5g6",
+            "h3g3",
+            "a1e1",
+            "g3h3",
+            "e1e3",
+            "h3g2"
+        ],
+        "white": "Navara,D",
+        "black": "Kozlov,Ge",
+        "date": "2024.03.19",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/2p2p2/p3p1p1/4P2p/3P2PP/5P1K/1r4Q1/8 b - - 0 44",
+        "eval": 646,
+        "difficulty": 5,
+        "solution": [
+            "b2g2",
+            "h3g2",
+            "a6a5",
+            "d4d5",
+            "e6d5",
+            "g2g3"
+        ],
+        "white": "Romanov,E",
+        "black": "Navara,D",
+        "date": "2024.11.19",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/2k5/R6p/4KP2/8/q7 b - - 0 64",
+        "eval": 9988,
+        "difficulty": 7,
+        "solution": [
+            "a1a4",
+            "f3f4",
+            "h4h3",
+            "e3f3",
+            "a4c2",
+            "f4f5"
+        ],
+        "white": "Mesa Cruz,Juan Carlos",
+        "black": "Navara,D",
+        "date": "2024.12.31",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5pp1/1p5p/p2PP3/P7/6P1/2R2PKP/3q4 b - - 1 42",
+        "eval": 735,
+        "difficulty": 3,
+        "solution": [
+            "d1c2",
+            "d5d6",
+            "g8f8",
+            "g2g1",
+            "c2a4",
+            "f2f4"
+        ],
+        "white": "Aaditya,Dhingra",
+        "black": "Navara,D",
+        "date": "2025.01.21",
+        "result": "0-1",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p2/6p1/8/2q4p/8/PP6/K1R5 w - - 0 41",
+        "eval": 567,
+        "difficulty": 5,
+        "solution": [
+            "c1c4",
+            "h4h3",
+            "b2b4",
+            "h3h2",
+            "c4c1",
+            "g8f8"
+        ],
+        "white": "Kalinin,Nikita An.",
+        "black": "Navara,D",
+        "date": "2025.01.28",
+        "result": "1-0",
+        "database": "Navara.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/P1K1pp2/5k2/8/1R6/8/4q3 b - - 1 52",
+        "eval": 601,
+        "difficulty": 4,
+        "solution": [
+            "e1e4",
+            "c6b6",
+            "e4d4",
+            "b6b5",
+            "d4d5",
+            "b5b4"
+        ],
+        "white": "Fedder, Steen",
+        "black": "Nikolic, Predrag",
+        "date": "1983.??.??",
+        "result": "0-1",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/5kr1/8/7K/8/8/8/8 w - - 1 86",
+        "eval": 250,
+        "difficulty": 4,
+        "solution": [
+            "h8h6",
+            "f7f8",
+            "h6f6",
+            "f8g8",
+            "f6d6",
+            "g7h7"
+        ],
+        "white": "Tarjan, James Edward",
+        "black": "Nikolic, Predrag",
+        "date": "1983.??.??",
+        "result": "1-0",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7q/8/2k5/5K2/8/6R1/8/8 b - - 0 66",
+        "eval": 238,
+        "difficulty": 4,
+        "solution": [
+            "h8f8",
+            "f5e4",
+            "c6d6",
+            "g3g6",
+            "d6e7",
+            "e4e5"
+        ],
+        "white": "Rogers, Ian",
+        "black": "Nikolic, Predrag",
+        "date": "1986.??.??",
+        "result": "0-1",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/6p1/5r1k/P4p2/7p/1Q2KP2/8 w - - 0 55",
+        "eval": 409,
+        "difficulty": 4,
+        "solution": [
+            "e2f1",
+            "f7f6",
+            "b2b7",
+            "h5h6",
+            "f1g1",
+            "h3h2"
+        ],
+        "white": "Nikolic, Predrag",
+        "black": "Ruban, Vadim",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pk1/4p1p1/7p/Q7/4P1P1/3r1K1P/8 w - - 1 42",
+        "eval": 267,
+        "difficulty": 4,
+        "solution": [
+            "f2g1",
+            "g7g8",
+            "e3e4",
+            "d2d8",
+            "g1g2",
+            "g8g7"
+        ],
+        "white": "Nikolic, Predrag",
+        "black": "Piket, Jeroen",
+        "date": "1994.??.??",
+        "result": "1-0",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4Qpk1/4p2p/4P2p/8/6P1/3r1K2/8 w - - 6 55",
+        "eval": 275,
+        "difficulty": 4,
+        "solution": [
+            "f2e3",
+            "d2d1",
+            "e7f6",
+            "g7g8",
+            "f6h6",
+            "d1e1"
+        ],
+        "white": "Nikolic, Predrag",
+        "black": "Piket, Jeroen",
+        "date": "1997.??.??",
+        "result": "1-0",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/3k4/5P2/1r6/6K1/8/1p6/8 w - - 1 52",
+        "eval": 489,
+        "difficulty": 4,
+        "solution": [
+            "g8h7",
+            "d7c6",
+            "h7b1",
+            "b5b7",
+            "g4g5",
+            "c6c5"
+        ],
+        "white": "Nikolic,Pr",
+        "black": "Korpa,B",
+        "date": "2015.02.01",
+        "result": "1-0",
+        "database": "Nikolic.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/8/pk2q3/3R4/K1P5/8 b - - 13 69",
+        "eval": 232,
+        "difficulty": 6,
+        "solution": [
+            "a4a3",
+            "d3b3",
+            "b4c4",
+            "a2a3",
+            "e4c2",
+            "b3b4"
+        ],
+        "white": "Timman, Jan H",
+        "black": "Nunn, John DM",
+        "date": "1982.??.??",
+        "result": "0-1",
+        "database": "Nunn.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5ppp/p7/3P4/P3R2P/3P2P1/5K2/q7 b - - 0 31",
+        "eval": 545,
+        "difficulty": 4,
+        "solution": [
+            "h7h5",
+            "f2e3",
+            "a1g1",
+            "e3d2",
+            "g1g3",
+            "d2c3"
+        ],
+        "white": "Comp Isichess",
+        "black": "Nunn, John DM",
+        "date": "1994.??.??",
+        "result": "0-1",
+        "database": "Nunn.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/5kp1/5p1p/8/8/1p3P1P/1P6/2r4K w - - 1 46",
+        "eval": 338,
+        "difficulty": 6,
+        "solution": [
+            "h1h2",
+            "c1c2",
+            "h2g3",
+            "c2b2",
+            "d8d5",
+            "f7g6"
+        ],
+        "white": "Nunn, John DM",
+        "black": "Xie Jun",
+        "date": "1996.??.??",
+        "result": "1-0",
+        "database": "Nunn.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6P1/8/2p2k1P/6R1/8/4K3/q7 w - - 0 68",
+        "eval": 566,
+        "difficulty": 8,
+        "solution": [
+            "g7g8q",
+            "a1b2",
+            "e2f3",
+            "b2b7",
+            "f3e3",
+            "b7e7"
+        ],
+        "white": "Nunn,J",
+        "black": "Soloviov,S",
+        "date": "2003.11.09",
+        "result": "1-0",
+        "database": "Nunn.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/1k4p1/3K4/4P2p/7P/8/1pr3P1/8 b - - 0 55",
+        "eval": 452,
+        "difficulty": 6,
+        "solution": [
+            "b2b1q",
+            "e8d7",
+            "b7a6",
+            "d7a4",
+            "a6b6",
+            "a4d4"
+        ],
+        "white": "Shamkovich, Leonid",
+        "black": "Petrosian, Tigran V",
+        "date": "1960.??.??",
+        "result": "0-1",
+        "database": "Petrosian.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p4pkp/5qp1/2R5/5P2/1P2p1P1/P3P1KP/8 b - - 0 36",
+        "eval": 607,
+        "difficulty": 6,
+        "solution": [
+            "f6d4",
+            "c5e5",
+            "f7f6",
+            "e5b5",
+            "d4e4",
+            "g2h3"
+        ],
+        "white": "Borisova, Borislava",
+        "black": "Polgar, Judit",
+        "date": "1988.??.??",
+        "result": "0-1",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6p1/5p1p/5R1P/1P4P1/5PK1/8/1q6 b - - 1 38",
+        "eval": 384,
+        "difficulty": 1,
+        "solution": [
+            "b1b4",
+            "f5d5",
+            "b4c4",
+            "d5f5",
+            "g8f7",
+            "g3g2"
+        ],
+        "white": "Bertholee, Rob",
+        "black": "Polgar, Judit",
+        "date": "1990.??.??",
+        "result": "0-1",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p7/2QP4/5p2/4r1k1/8/PPK4p/8 w - - 0 55",
+        "eval": 328,
+        "difficulty": 8,
+        "solution": [
+            "d6d7",
+            "h2h1q",
+            "c6g6",
+            "g4f4",
+            "g6d6",
+            "f4g4"
+        ],
+        "white": "Polgar, Judit",
+        "black": "Drazic, Sinisa",
+        "date": "1990.??.??",
+        "result": "1-0",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/8/3K4/6p1/8/7P/2k3P1/3r4 w - - 1 59",
+        "eval": 650,
+        "difficulty": 4,
+        "solution": [
+            "d6e7",
+            "d1e1",
+            "e7f6",
+            "g5g4",
+            "h3g4",
+            "e1f1"
+        ],
+        "white": "Shirov, Alexei",
+        "black": "Polgar, Judit",
+        "date": "1995.??.??",
+        "result": "1-0",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1Rp4k/2P2pp1/8/P4q2/5P1P/5PK1/8 b - - 0 48",
+        "eval": 365,
+        "difficulty": 4,
+        "solution": [
+            "h7h6",
+            "b7a7",
+            "f4g5",
+            "g2f1",
+            "g5c1",
+            "f1g2"
+        ],
+        "white": "Morozevich, Alexander",
+        "black": "Polgar, Judit",
+        "date": "1999.06.29",
+        "result": "0-1",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/5qp1/7p/P7/R7/2K5/6P1/8 b - - 1 59",
+        "eval": 445,
+        "difficulty": 2,
+        "solution": [
+            "f7f6",
+            "c3b4",
+            "f6d6",
+            "b4b5",
+            "d6d5",
+            "b5b4"
+        ],
+        "white": "Polgar, Judit",
+        "black": "Lutz, Christopher",
+        "date": "1999.06.30",
+        "result": "0-1",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4r1k1/1Q3p2/1P4p1/6P1/1P3p2/8/5K1P/8 w - - 1 47",
+        "eval": 756,
+        "difficulty": 4,
+        "solution": [
+            "b7d5",
+            "g8f8",
+            "b6b7",
+            "f8e7",
+            "d5c6",
+            "e8d8"
+        ],
+        "white": "Grischuk,A",
+        "black": "Polgar,Ju",
+        "date": "2001.03.22",
+        "result": "1-0",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6k1/1P2p3/6p1/1R6/8/4K3/7q b - - 1 66",
+        "eval": 518,
+        "difficulty": 4,
+        "solution": [
+            "h1b7",
+            "e2d3",
+            "g7g6",
+            "d3c4",
+            "e6e5",
+            "c4b5"
+        ],
+        "white": "Jones,G",
+        "black": "Polgar,Ju",
+        "date": "2013.12.12",
+        "result": "0-1",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/4P3/7R/6pK/8/4P3/6P1/1q6 b - - 0 59",
+        "eval": 254,
+        "difficulty": 4,
+        "solution": [
+            "b1e1",
+            "h5g5",
+            "e1g3",
+            "g5f5",
+            "g3f2",
+            "f5e4"
+        ],
+        "white": "Polgar,Ju",
+        "black": "Kovalev,Vl",
+        "date": "2014.06.18",
+        "result": "1/2-1/2",
+        "database": "PolgarJ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6k1/P7/5p2/1P2p2p/7P/4qPP1/R5K1 b - - 1 39",
+        "eval": 230,
+        "difficulty": 4,
+        "solution": [
+            "e2b2",
+            "a1a4",
+            "b2b1",
+            "g1h2",
+            "b1b3",
+            "a4a1"
+        ],
+        "white": "Polgar, Sofia",
+        "black": "Misanovic, Vesna",
+        "date": "1988.??.??",
+        "result": "1/2-1/2",
+        "database": "PolgarS.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q4rk/7p/5p2/3p4/6P1/4p2P/P5P1/7K w - - 1 50",
+        "eval": 610,
+        "difficulty": 6,
+        "solution": [
+            "b8f4",
+            "g8e8",
+            "f4f6",
+            "h8g8",
+            "f6g5",
+            "g8f8"
+        ],
+        "white": "Anand, Viswanathan",
+        "black": "Polgar, Sofia",
+        "date": "1990.??.??",
+        "result": "1-0",
+        "database": "PolgarS.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/2k3p1/Pp2P1P1/4P2P/4K3/3R4/2q5 b - - 1 44",
+        "eval": 521,
+        "difficulty": 4,
+        "solution": [
+            "c1c5",
+            "e3d3",
+            "c5c4",
+            "d3e3",
+            "c4c3",
+            "d2d3"
+        ],
+        "white": "Hodgson, Julian M",
+        "black": "Polgar, Zsuzsa",
+        "date": "1985.??.??",
+        "result": "0-1",
+        "database": "PolgarZ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/8/8/6K1/r6p/7P/3k2P1/8 b - - 0 52",
+        "eval": 500,
+        "difficulty": 5,
+        "solution": [
+            "a4a8",
+            "g5h4",
+            "a8g8",
+            "g2g4",
+            "d2e3",
+            "h4g3"
+        ],
+        "white": "Rivas Pastor, Manuel",
+        "black": "Polgar, Zsuzsa",
+        "date": "1989.??.??",
+        "result": "0-1",
+        "database": "PolgarZ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/p3k3/1p4r1/8/8/8/P6K/8 w - - 0 45",
+        "eval": 353,
+        "difficulty": 2,
+        "solution": [
+            "b8c7",
+            "e7e8",
+            "c7a7",
+            "g6h6",
+            "h2g3",
+            "e8d8"
+        ],
+        "white": "Polgar, Zsuzsa",
+        "black": "Christiansen, Larry Mark",
+        "date": "1991.??.??",
+        "result": "1-0",
+        "database": "PolgarZ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/4k3/4P3/3K4/6p1/2P5/5r1p/8 w - - 0 58",
+        "eval": 9990,
+        "difficulty": 6,
+        "solution": [
+            "b8a7",
+            "e7f6",
+            "a7f2",
+            "f6g6",
+            "f2h2",
+            "g6g5"
+        ],
+        "white": "Rozentalis, Eduardas",
+        "black": "Polgar, Zsuzsa",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "PolgarZ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/7p/5r1k/6p1/6P1/5Q2/6K1/8 b - - 0 68",
+        "eval": 540,
+        "difficulty": 5,
+        "solution": [
+            "f6f3",
+            "g2f3",
+            "h6g6",
+            "f3e3",
+            "h7h5",
+            "g4h5"
+        ],
+        "white": "Polgar, Zsuzsa",
+        "black": "Ioseliani, Nana",
+        "date": "1993.??.??",
+        "result": "0-1",
+        "database": "PolgarZ.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/3P4/1p2pPP1/p1p1P3/2P5/5K2/3q4/7R b - - 2 57",
+        "eval": 444,
+        "difficulty": 4,
+        "solution": [
+            "d2c3",
+            "f3f2",
+            "c3d2",
+            "f2g3",
+            "d2g5",
+            "g3f2"
+        ],
+        "white": "Janowsky, Dawid Markelowicz",
+        "black": "Reshevsky, Samuel Herman",
+        "date": "1922.??.??",
+        "result": "0-1",
+        "database": "Reshevsky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/1R4p1/p1p1pq1p/P7/1P6/4P2P/5PP1/6K1 b - - 0 32",
+        "eval": 443,
+        "difficulty": 4,
+        "solution": [
+            "c6c5",
+            "b4c5",
+            "f6a1",
+            "g1h2",
+            "a1e5",
+            "h2g1"
+        ],
+        "white": "Reshevsky, Samuel Herman",
+        "black": "Euwe, Max",
+        "date": "1951.??.??",
+        "result": "0-1",
+        "database": "Reshevsky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5Q2/3P4/2P1k3/8/1r6/p3K3/8 w - - 0 70",
+        "eval": 822,
+        "difficulty": 3,
+        "solution": [
+            "f7b3",
+            "a2a1q",
+            "d6d7",
+            "a1a8",
+            "b3e3",
+            "e5f6"
+        ],
+        "white": "Reshevsky, Samuel Herman",
+        "black": "Mecking, Henrique",
+        "date": "1967.??.??",
+        "result": "1-0",
+        "database": "Reshevsky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/6p1/4k1P1/5RKP/6P1/2q5/8 b - - 6 67",
+        "eval": 207,
+        "difficulty": 2,
+        "solution": [
+            "c2d1",
+            "g4h3",
+            "d1h1",
+            "h3g4",
+            "e5e6",
+            "f4f2"
+        ],
+        "white": "Reshevsky, Samuel Herman",
+        "black": "Hickl, Joerg",
+        "date": "1986.??.??",
+        "result": "1/2-1/2",
+        "database": "Reshevsky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/8/1K6/3p4/3P4/4k3/1r6/8 w - - 1 62",
+        "eval": 236,
+        "difficulty": 4,
+        "solution": [
+            "b6a5",
+            "b2a2",
+            "a5b5",
+            "e3d4",
+            "c8c5",
+            "d4e4"
+        ],
+        "white": "Seirawan, Yasser",
+        "black": "Frey, Kenneth",
+        "date": "1977.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2r2k2/p4p1p/6p1/3Q4/8/6P1/5P1P/6K1 w - - 0 34",
+        "eval": 313,
+        "difficulty": 6,
+        "solution": [
+            "d5e5",
+            "f8g8",
+            "g1g2",
+            "a7a5",
+            "e5a5",
+            "c8b8"
+        ],
+        "white": "Torre, Eugenio",
+        "black": "Seirawan, Yasser",
+        "date": "1982.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5k2/5p2/8/5P2/1R5K/P3q2P/8 b - - 0 56",
+        "eval": 395,
+        "difficulty": 2,
+        "solution": [
+            "e2f1",
+            "h3g3",
+            "f1g1",
+            "g3f3",
+            "g1h2",
+            "b3e3"
+        ],
+        "white": "Seirawan, Yasser",
+        "black": "Jussupow, Artur",
+        "date": "1983.??.??",
+        "result": "0-1",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/5pk1/6pp/6r1/3p4/3P4/5P1P/6K1 w - - 1 41",
+        "eval": 404,
+        "difficulty": 4,
+        "solution": [
+            "g1f1",
+            "g5g4",
+            "b8e5",
+            "g7h7",
+            "e5f6",
+            "h7g8"
+        ],
+        "white": "Damljanovic, Branko",
+        "black": "Seirawan, Yasser",
+        "date": "1991.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2kr4/1p2Q3/p4pp1/8/8/8/5PPP/6K1 w - - 1 33",
+        "eval": 573,
+        "difficulty": 4,
+        "solution": [
+            "h2h4",
+            "f6f5",
+            "g1h2",
+            "b7b5",
+            "e7e6",
+            "c8b7"
+        ],
+        "white": "Seirawan, Yasser",
+        "black": "Mecking, Henrique",
+        "date": "1992.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4r1k1/5p1p/6p1/1p1Qp3/1P6/8/5KPP/8 w - - 1 37",
+        "eval": 473,
+        "difficulty": 1,
+        "solution": [
+            "d5b5",
+            "e8a8",
+            "b5a5",
+            "a8f8",
+            "f2e3",
+            "f7f5"
+        ],
+        "white": "Dorfman, Josif D",
+        "black": "Seirawan, Yasser",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4r1p1/4k3/1P6/8/2Q2K2/8 w - - 1 42",
+        "eval": 509,
+        "difficulty": 4,
+        "solution": [
+            "b4b5",
+            "e5d5",
+            "c2c7",
+            "e6f6",
+            "f2e2",
+            "f6e6"
+        ],
+        "white": "Seirawan, Yvette",
+        "black": "Do, Nhon",
+        "date": "1994.??.??",
+        "result": "1-0",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/8/8/q7/4P3/1R2KP2/8/8 b - - 1 104",
+        "eval": 244,
+        "difficulty": 4,
+        "solution": [
+            "a5c5",
+            "e3d3",
+            "e8f7",
+            "b3c3",
+            "c5f2",
+            "d3c4"
+        ],
+        "white": "Seirawan, Yasser",
+        "black": "Schwartzman, Gabriel",
+        "date": "1997.08.27",
+        "result": "0-1",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5qpk/1p1R3p/3P4/1P6/6P1/5P1P/6K1 b - - 0 40",
+        "eval": 407,
+        "difficulty": 6,
+        "solution": [
+            "b6b5",
+            "h2h4",
+            "f7a7",
+            "d6d8",
+            "a7e7",
+            "d8b8"
+        ],
+        "white": "Adams, Michael",
+        "black": "Seirawan, Yasser",
+        "date": "1999.01.24",
+        "result": "0-1",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/4pp2/8/P1qP2Rp/8/4P3/6PK/8 b - - 1 48",
+        "eval": 377,
+        "difficulty": 4,
+        "solution": [
+            "g8f8",
+            "a5a6",
+            "c5e3",
+            "g5g3",
+            "e3d4",
+            "g3a3"
+        ],
+        "white": "Seirawan,Y",
+        "black": "Abel,D",
+        "date": "2015.10.14",
+        "result": "0-1",
+        "database": "Seirawan.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/8/4r3/5p2/2K1p2p/7P/5kP1/8 w - - 1 68",
+        "eval": 343,
+        "difficulty": 2,
+        "solution": [
+            "b8f4",
+            "f2g2",
+            "f4f5",
+            "e6a6",
+            "c4b3",
+            "a6a1"
+        ],
+        "white": "Smyslov, Vassily",
+        "black": "Goglidze, Victor Arsentievich",
+        "date": "1939.??.??",
+        "result": "1-0",
+        "database": "Smyslov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/5pkp/5r2/p7/8/7P/8/6K1 w - - 1 53",
+        "eval": 223,
+        "difficulty": 6,
+        "solution": [
+            "e8e5",
+            "g7g6",
+            "e5g3",
+            "g6f5",
+            "g3g4",
+            "f5e5"
+        ],
+        "white": "Smyslov, Vassily",
+        "black": "Averbakh, Yuri L",
+        "date": "1946.??.??",
+        "result": "1-0",
+        "database": "Smyslov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p7/1p3kp1/2pQrp1p/2P5/2P5/6PP/5K2 w - - 0 36",
+        "eval": 441,
+        "difficulty": 2,
+        "solution": [
+            "d5d6",
+            "e5e6",
+            "d6f8",
+            "f6g5",
+            "f8d8",
+            "g5f4"
+        ],
+        "white": "Lilienthal, Andor",
+        "black": "Smyslov, Vassily",
+        "date": "1947.??.??",
+        "result": "1-0",
+        "database": "Smyslov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5Q2/8/7r/6k1/8/6K1/8 w - - 1 68",
+        "eval": 262,
+        "difficulty": 4,
+        "solution": [
+            "f7f3",
+            "g4g5",
+            "g2g3",
+            "h5h7",
+            "f3f4",
+            "g5g6"
+        ],
+        "white": "Smyslov, Vassily",
+        "black": "Prins, Lodewijk",
+        "date": "1960.??.??",
+        "result": "1-0",
+        "database": "Smyslov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p4pp1/PP6/1q5p/8/6P1/2P2P1P/4R1K1 w - - 0 30",
+        "eval": 638,
+        "difficulty": 5,
+        "solution": [
+            "b6a7",
+            "b5c6",
+            "e1b1",
+            "g7g6",
+            "b1b8",
+            "g8g7"
+        ],
+        "white": "Smyslov, Vassily",
+        "black": "Guimard, Carlos E",
+        "date": "1962.??.??",
+        "result": "1-0",
+        "database": "Smyslov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p4ppp/1p6/8/1PPR4/4K1P1/P5qP/8 b - - 1 33",
+        "eval": 618,
+        "difficulty": 4,
+        "solution": [
+            "h7h5",
+            "c4c5",
+            "g2h2",
+            "e3d3",
+            "h2g3",
+            "d3c4"
+        ],
+        "white": "Miles, Anthony J",
+        "black": "Sokolov, Ivan",
+        "date": "1989.??.??",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3q4/3P4/3KR3/4p3/4Pk2/8/8 b - - 11 81",
+        "eval": 232,
+        "difficulty": 6,
+        "solution": [
+            "d7a4",
+            "d5e6",
+            "a4e8",
+            "e6d5",
+            "e8d7",
+            "e5e7"
+        ],
+        "white": "Sokolov, Ivan",
+        "black": "Salov, Valery",
+        "date": "1991.??.??",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3Q4/4K3/7k/7p/3P4/7p/1r6/8 w - - 0 46",
+        "eval": 499,
+        "difficulty": 4,
+        "solution": [
+            "d8d6",
+            "h6g5",
+            "d6g3",
+            "g5f5",
+            "g3h3",
+            "f5e4"
+        ],
+        "white": "Kosten, Anthony C",
+        "black": "Sokolov, Ivan",
+        "date": "1993.??.??",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/6p1/1pQ2p2/p4Pp1/Pr6/5KP1/8/8 w - - 5 64",
+        "eval": 276,
+        "difficulty": 2,
+        "solution": [
+            "c6e6",
+            "g8h7",
+            "e6f7",
+            "h7h8",
+            "f3e3",
+            "h8h7"
+        ],
+        "white": "Sokolov,I",
+        "black": "Olafsson,H",
+        "date": "2001.10.24",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/4P1p1/p2P4/1pp3pP/8/2P5/P3q3/R5K1 b - - 2 39",
+        "eval": 381,
+        "difficulty": 8,
+        "solution": [
+            "g5g4",
+            "d6d7",
+            "e2e3",
+            "g1f1",
+            "e3e7",
+            "a1d1"
+        ],
+        "white": "Polzin,R",
+        "black": "Sokolov,I",
+        "date": "2005.02.13",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6Q1/3k4/6K1/4r3/8/8/8/8 w - - 0 88",
+        "eval": 244,
+        "difficulty": 4,
+        "solution": [
+            "g6f6",
+            "e5c5",
+            "g8e6",
+            "d7c7",
+            "f6f7",
+            "c5c6"
+        ],
+        "white": "Stellwagen,D",
+        "black": "Sokolov,I",
+        "date": "2005.07.18",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "3R2k1/7p/8/5p1p/5P1K/8/6P1/2q5 b - - 1 56",
+        "eval": 458,
+        "difficulty": 4,
+        "solution": [
+            "g8g7",
+            "d8d7",
+            "g7f6",
+            "h4g3",
+            "c1e3",
+            "g3h2"
+        ],
+        "white": "Sutovsky,E",
+        "black": "Sokolov,Iv",
+        "date": "2005.10.29",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2k5/6p1/5p1p/2q2P2/PR4P1/K7/1P4P1/8 b - - 0 58",
+        "eval": 368,
+        "difficulty": 4,
+        "solution": [
+            "c8d7",
+            "g2g3",
+            "d7c7",
+            "a3b3",
+            "c5e3",
+            "b3a2"
+        ],
+        "white": "Sokolov,Iv",
+        "black": "Baramidze,D",
+        "date": "2005.11.13",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/kp6/2p1p3/8/p2q3P/6P1/2P4K/3R4 w - - 0 45",
+        "eval": 662,
+        "difficulty": 5,
+        "solution": [
+            "d1d4",
+            "a7b6",
+            "d4a4",
+            "b6b5",
+            "a4f4",
+            "b5a5"
+        ],
+        "white": "Guseinov,G",
+        "black": "Sokolov,Ivan",
+        "date": "2011.04.28",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/pr3k1p/5p2/2Q5/8/7P/PP4P1/7K w - - 0 30",
+        "eval": 801,
+        "difficulty": 4,
+        "solution": [
+            "c5d5",
+            "f7g6",
+            "d5b7",
+            "f6f5",
+            "b7c6",
+            "g6g7"
+        ],
+        "white": "Tokabayev,A",
+        "black": "Sokolov,Ilya",
+        "date": "2011.10.19",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "QK6/4rp2/6pp/1k6/5P2/6P1/7P/8 w - - 0 56",
+        "eval": 842,
+        "difficulty": 6,
+        "solution": [
+            "a8d5",
+            "b5b4",
+            "d5d6",
+            "b4b5",
+            "d6e7",
+            "b5c6"
+        ],
+        "white": "Sokolov,Ilia",
+        "black": "Moskaleva,Arina",
+        "date": "2017.10.24",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/p5p1/3P4/8/8/qPKR4/P7/8 b - - 0 53",
+        "eval": 361,
+        "difficulty": 2,
+        "solution": [
+            "a3c1",
+            "c3d4",
+            "c1c6",
+            "d4e3",
+            "c6e8",
+            "e3f2"
+        ],
+        "white": "Sokolov,Ilia",
+        "black": "Timofeev,Lev",
+        "date": "2019.08.20",
+        "result": "0-1",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5r1p/p5k1/8/P1pQ3P/6P1/6K1/8 w - - 0 49",
+        "eval": 648,
+        "difficulty": 4,
+        "solution": [
+            "d4g4",
+            "g6f6",
+            "g4c4",
+            "f6g7",
+            "c4a6",
+            "f7f8"
+        ],
+        "white": "Sokolov,Ilia",
+        "black": "Vershinina,Anastasiia",
+        "date": "2021.10.31",
+        "result": "1-0",
+        "database": "Sokolov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/5p1p/4p1p1/Q7/8/1P4P1/p2rPP1P/6K1 w - - 0 38",
+        "eval": 297,
+        "difficulty": 4,
+        "solution": [
+            "a5a8",
+            "g8g7",
+            "g1g2",
+            "d2e2",
+            "a8a3",
+            "e2c2"
+        ],
+        "white": "Szabo, Laszlo",
+        "black": "Spassky, Boris V",
+        "date": "1956.??.??",
+        "result": "1-0",
+        "database": "Spassky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1Q6/7p/2k1p3/3r4/8/6P1/1p4KP/8 w - - 0 45",
+        "eval": 466,
+        "difficulty": 1,
+        "solution": [
+            "b8b2",
+            "h7h5",
+            "b2g7",
+            "c6d6",
+            "g2h3",
+            "d5f5"
+        ],
+        "white": "Spassky, Boris V",
+        "black": "Mikenas, Vladas",
+        "date": "1962.??.??",
+        "result": "1-0",
+        "database": "Spassky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1R3P2/6K1/8/6k1/8/8/7q w - - 0 63",
+        "eval": 461,
+        "difficulty": 6,
+        "solution": [
+            "b7b4",
+            "g4h3",
+            "f7f8q",
+            "h1g2",
+            "g6h7",
+            "g2d5"
+        ],
+        "white": "Spassky, Boris V",
+        "black": "Antoshin, Vladimir S",
+        "date": "1965.??.??",
+        "result": "1-0",
+        "database": "Spassky.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/p5k1/1p6/4pr1p/1P5P/6P1/5PK1/8 w - - 0 46",
+        "eval": 701,
+        "difficulty": 4,
+        "solution": [
+            "e8e6",
+            "f5f6",
+            "e6e7",
+            "g7g6",
+            "b4b5",
+            "g6f5"
+        ],
+        "white": "Steinitz, William",
+        "black": "Chigorin, Mikhail",
+        "date": "1892.??.??",
+        "result": "1-0",
+        "database": "Steinitz.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/4kR2/3p2PP/8/5K2/q7 b - - 0 58",
+        "eval": 550,
+        "difficulty": 6,
+        "solution": [
+            "e5e4",
+            "f2g2",
+            "a1d1",
+            "f5f8",
+            "d1g4",
+            "g2f1"
+        ],
+        "white": "Delmar, Eugene",
+        "black": "Steinitz, William",
+        "date": "1894.??.??",
+        "result": "0-1",
+        "database": "Steinitz.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2K5/1P5R/3k4/4p3/8/8/7p/5q2 w - - 0 56",
+        "eval": 800,
+        "difficulty": 6,
+        "solution": [
+            "b7b8q",
+            "d6d5",
+            "h7d7",
+            "d5e4",
+            "b8b4",
+            "e4f3"
+        ],
+        "white": "Svidler, Peter",
+        "black": "Mokriak, Andrey",
+        "date": "1991.??.??",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p7/3R4/2PP4/8/3k4/7K/4q3 b - - 0 58",
+        "eval": 511,
+        "difficulty": 4,
+        "solution": [
+            "e1f2",
+            "h2h3",
+            "a7a5",
+            "d6g6",
+            "f2f5",
+            "g6g4"
+        ],
+        "white": "Svidler, Peter",
+        "black": "Orlov, Vassily",
+        "date": "1991.??.??",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/8/8/5pK1/8/3R4/1k5q b - - 1 75",
+        "eval": 485,
+        "difficulty": 6,
+        "solution": [
+            "h1f1",
+            "d2h2",
+            "f1g1",
+            "g4f4",
+            "g1h2",
+            "f4g5"
+        ],
+        "white": "Gelfand,B",
+        "black": "Svidler,P",
+        "date": "2001.12.07",
+        "result": "1/2-1/2",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5p2/1P2p1k1/6p1/6P1/1R3P2/3K4/6q1 b - - 1 47",
+        "eval": 449,
+        "difficulty": 4,
+        "solution": [
+            "g1g2",
+            "d2c1",
+            "g2a2",
+            "b3b2",
+            "a2a1",
+            "c1c2"
+        ],
+        "white": "Svidler,P",
+        "black": "Topalov,V",
+        "date": "2002.04.30",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/8/5kp1/6r1/8/5P2/5K2 w - - 1 60",
+        "eval": 903,
+        "difficulty": 4,
+        "solution": [
+            "e8c8",
+            "f5f4",
+            "c8e6",
+            "g4g1",
+            "f1g1",
+            "g5g4"
+        ],
+        "white": "Svidler,P",
+        "black": "Macieja,B",
+        "date": "2004.11.13",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5Q2/8/2k5/p1p5/2p5/2P1r3/1p3K2/8 w - - 0 58",
+        "eval": 691,
+        "difficulty": 6,
+        "solution": [
+            "f8c8",
+            "c6b5",
+            "c8b8",
+            "b5a4",
+            "f2e3",
+            "a4a3"
+        ],
+        "white": "Svidler,P",
+        "black": "Topalov,V",
+        "date": "2006.02.18",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7Q/5k2/4p3/p2r4/8/1K6/8/8 w - - 0 62",
+        "eval": 235,
+        "difficulty": 2,
+        "solution": [
+            "h8h7",
+            "f7f6",
+            "h7g8",
+            "d5f5",
+            "g8f8",
+            "f6g6"
+        ],
+        "white": "Svidler,P",
+        "black": "Howell,D",
+        "date": "2010.08.22",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/6p1/7q/4kp2/7P/5RP1/5PK1/8 b - - 0 52",
+        "eval": 9984,
+        "difficulty": 8,
+        "solution": [
+            "h6c6",
+            "g2h2",
+            "c6f3",
+            "h2g1",
+            "e5e4",
+            "g1f1"
+        ],
+        "white": "Karjakin,Sergey",
+        "black": "Svidler,P",
+        "date": "2013.05.07",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/r5k1/7p/8/8/1Q6/6PK/8 w - - 0 49",
+        "eval": 459,
+        "difficulty": 4,
+        "solution": [
+            "b3c3",
+            "g7g8",
+            "c3f6",
+            "h6h5",
+            "f6g6",
+            "g8h8"
+        ],
+        "white": "Svidler,P",
+        "black": "Potapov,P",
+        "date": "2015.05.08",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "q7/1p4P1/1P6/4p3/6R1/8/1k5K/8 b - - 2 60",
+        "eval": 400,
+        "difficulty": 8,
+        "solution": [
+            "a8g8",
+            "h2g3",
+            "b2c3",
+            "g4g5",
+            "c3d4",
+            "g3g4"
+        ],
+        "white": "Svidler,P",
+        "black": "Khismatullin,D",
+        "date": "2015.08.30",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q5/8/1P1p4/6kp/5p2/2Pr4/7K/8 w - - 1 55",
+        "eval": 582,
+        "difficulty": 4,
+        "solution": [
+            "c8g8",
+            "g5h4",
+            "g8g2",
+            "d3d1",
+            "g2e2",
+            "d1b1"
+        ],
+        "white": "Svidler,P",
+        "black": "Gozzoli,Y",
+        "date": "2019.12.17",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/4k3/4qp2/8/5R1P/6P1/7K b - - 5 60",
+        "eval": 256,
+        "difficulty": 2,
+        "solution": [
+            "e5e1",
+            "h1h2",
+            "e6e5",
+            "f3d3",
+            "f5f4",
+            "d3a3"
+        ],
+        "white": "Svidler,P",
+        "black": "Nakamura,Hi",
+        "date": "2020.11.23",
+        "result": "1/2-1/2",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p4k2/4Q1p1/7p/7P/3P2PK/P2r4/8 b - - 0 45",
+        "eval": 683,
+        "difficulty": 5,
+        "solution": [
+            "f7e6",
+            "d3d4",
+            "d2d4",
+            "h3g2",
+            "e6e5",
+            "g2f2"
+        ],
+        "white": "Moussard,J",
+        "black": "Svidler,P",
+        "date": "2021.01.12",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4KR2/2q5/4P1pk/8/5PPp/7P/8/8 w - - 5 54",
+        "eval": 9991,
+        "difficulty": 6,
+        "solution": [
+            "g4g5",
+            "h6g7",
+            "f8f7",
+            "g7h8",
+            "f7c7",
+            "h8g8"
+        ],
+        "white": "Svidler,P",
+        "black": "Sanal,V",
+        "date": "2021.06.08",
+        "result": "1-0",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/8/p6r/3K4/P2P4/8/6kp/8 b - - 0 51",
+        "eval": 423,
+        "difficulty": 8,
+        "solution": [
+            "h2h1q",
+            "d5c5",
+            "h1c1",
+            "c5d5",
+            "c1d1",
+            "d5c4"
+        ],
+        "white": "Svidler,P",
+        "black": "Hakobyan,Aram",
+        "date": "2023.06.12",
+        "result": "0-1",
+        "database": "Svidler.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/3Q3p/8/6pk/1p1Pp3/1r2P2P/2p5/7K w - - 0 52",
+        "eval": 9999,
+        "difficulty": 5,
+        "solution": [
+            "d7h7"
+        ],
+        "white": "Pillsbury, Harry Nelson",
+        "black": "Tarrasch, Siegbert",
+        "date": "1895.??.??",
+        "result": "1-0",
+        "database": "Tarrasch.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1R6/8/8/8/8/8/2K5/kq6 w - - 0 89",
+        "eval": 9996,
+        "difficulty": 5,
+        "solution": [
+            "b8b1",
+            "a1a2",
+            "b1f1",
+            "a2a3",
+            "f1f4",
+            "a3a2"
+        ],
+        "white": "Winawer, Szymon",
+        "black": "Tarrasch, Siegbert",
+        "date": "1896.??.??",
+        "result": "1-0",
+        "database": "Tarrasch.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5q2/pp4k1/2p3P1/3pp1pP/8/2PP4/P1P2R2/6K1 w - - 0 30",
+        "eval": 574,
+        "difficulty": 6,
+        "solution": [
+            "h5h6",
+            "g7h6",
+            "f2f8",
+            "h6g6",
+            "a2a4",
+            "g6g7"
+        ],
+        "white": "Tarrasch, Siegbert",
+        "black": "Janowsky, Dawid Markelowicz",
+        "date": "1907.??.??",
+        "result": "1-0",
+        "database": "Tarrasch.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4k3/1R1q4/p5p1/7p/7P/1P6/P5PK/8 w - - 0 56",
+        "eval": 643,
+        "difficulty": 5,
+        "solution": [
+            "b7d7",
+            "e8d7",
+            "h2g3",
+            "d7d6",
+            "g3f4",
+            "d6c5"
+        ],
+        "white": "Tarrasch, Siegbert",
+        "black": "Vidmar, Milan Sr",
+        "date": "1926.??.??",
+        "result": "1-0",
+        "database": "Tarrasch.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4Q3/1k6/6p1/2p5/8/2r5/pP1K4/8 w - - 0 58",
+        "eval": 683,
+        "difficulty": 4,
+        "solution": [
+            "e8b5",
+            "b7c7",
+            "b5a5",
+            "c7d6",
+            "d2c3",
+            "g6g5"
+        ],
+        "white": "Tartakower, Saviely",
+        "black": "Marchand, Max",
+        "date": "1920.05.30",
+        "result": "1-0",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/4k3/8/1p6/p7/P7/1PKR4/5q2 b - - 1 50",
+        "eval": 401,
+        "difficulty": 6,
+        "solution": [
+            "f1f4",
+            "d2d3",
+            "f4e4",
+            "c2d2",
+            "e4f5",
+            "d3e3"
+        ],
+        "white": "Yates, Frederick",
+        "black": "Tartakower, Saviely",
+        "date": "1927.??.??",
+        "result": "1/2-1/2",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/5pk1/Pq4p1/8/3P3p/4P2P/5PP1/R5K1 w - - 0 32",
+        "eval": 659,
+        "difficulty": 8,
+        "solution": [
+            "a6a7",
+            "g6g5",
+            "a7a8q",
+            "g5g4",
+            "a8e4",
+            "g4g3"
+        ],
+        "white": "Rubinstein, Akiba",
+        "black": "Tartakower, Saviely",
+        "date": "1930.??.??",
+        "result": "1-0",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "1K6/5k2/2q5/p2R4/1pP5/1P6/P7/8 b - - 1 68",
+        "eval": 327,
+        "difficulty": 4,
+        "solution": [
+            "a5a4",
+            "d5b5",
+            "a4a3",
+            "b8a7",
+            "c6g2",
+            "c4c5"
+        ],
+        "white": "Steiner, Herman",
+        "black": "Tartakower, Saviely",
+        "date": "1938.??.??",
+        "result": "0-1",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/p2r3p/1pk5/2pp4/8/6PQ/PP3K1P/8 w - - 0 43",
+        "eval": 501,
+        "difficulty": 2,
+        "solution": [
+            "h3e6",
+            "d7d6",
+            "e6e8",
+            "c6c7",
+            "f2e2",
+            "d5d4"
+        ],
+        "white": "Petrovs, Vladimirs",
+        "black": "Tartakower, Saviely",
+        "date": "1939.??.??",
+        "result": "1-0",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/8/2K5/6R1/8/2k5/6P1/3q4 b - - 1 55",
+        "eval": 445,
+        "difficulty": 4,
+        "solution": [
+            "d1a4",
+            "c6d5",
+            "a4a5",
+            "d5e4",
+            "a5g5",
+            "e4f3"
+        ],
+        "white": "Tartakower, Saviely",
+        "black": "Grob, Henry",
+        "date": "1948.??.??",
+        "result": "0-1",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "Q7/5r1p/7k/8/K7/8/8/8 w - - 1 58",
+        "eval": 253,
+        "difficulty": 4,
+        "solution": [
+            "a8g2",
+            "f7g7",
+            "g2h3",
+            "h6g5",
+            "h3e6",
+            "g7g6"
+        ],
+        "white": "Rossolimo, Nicolas",
+        "black": "Tartakower, Saviely",
+        "date": "1949.??.??",
+        "result": "1-0",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/2p3pk/q1p1P2p/8/2P5/6P1/2P4P/1K2R3 b - - 0 33",
+        "eval": 476,
+        "difficulty": 3,
+        "solution": [
+            "a6c4",
+            "b1c1",
+            "c4b4",
+            "e1e2",
+            "b4e7",
+            "c2c3"
+        ],
+        "white": "Tartakower, Saviely",
+        "black": "Prins, Lodewijk",
+        "date": "1949.??.??",
+        "result": "0-1",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/5p2/2Q5/1p6/4P3/P7/3K4/1r6 w - - 1 51",
+        "eval": 542,
+        "difficulty": 4,
+        "solution": [
+            "e4e5",
+            "b1b2",
+            "d2c3",
+            "b2e2",
+            "c6c8",
+            "f8e7"
+        ],
+        "white": "Golombek, Harry",
+        "black": "Tartakower, Saviely",
+        "date": "1951.??.??",
+        "result": "1-0",
+        "database": "Tartakower.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "4R1k1/2q4p/6p1/2pp1P2/6P1/Pp1P3P/1P6/6K1 b - - 0 42",
+        "eval": 551,
+        "difficulty": 4,
+        "solution": [
+            "g8f7",
+            "e8e3",
+            "c7f4",
+            "f5g6",
+            "h7g6",
+            "e3e2"
+        ],
+        "white": "Lyubimtsev,A",
+        "black": "Vitiugov,N",
+        "date": "2003.10.18",
+        "result": "0-1",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "R7/6k1/5p2/3p2p1/1q1P2Pp/4P2P/5P2/6K1 b - - 1 46",
+        "eval": 364,
+        "difficulty": 2,
+        "solution": [
+            "b4b1",
+            "g1g2",
+            "b1e4",
+            "g2h2",
+            "e4f3",
+            "a8a7"
+        ],
+        "white": "Meshkov,Y",
+        "black": "Vitiugov,N",
+        "date": "2005.02.03",
+        "result": "0-1",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1k6/p1r2P2/6P1/P7/3Q4/2p3P1/6K1 w - - 0 48",
+        "eval": 555,
+        "difficulty": 1,
+        "solution": [
+            "d3c2",
+            "c6c2",
+            "g5g6",
+            "c2c1",
+            "g1h2",
+            "c1f1"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Kiriakov,P",
+        "date": "2006.04.24",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/1r3p2/4p1pk/7p/5P2/3Q3K/6P1/8 w - - 10 43",
+        "eval": 264,
+        "difficulty": 4,
+        "solution": [
+            "d3c3",
+            "h6h7",
+            "c3c5",
+            "h7g7",
+            "h3h4",
+            "b7d7"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Roiz,M",
+        "date": "2008.04.12",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/p5p1/2P2p1p/8/3q4/P5PP/6PK/4R3 w - - 0 40",
+        "eval": 665,
+        "difficulty": 6,
+        "solution": [
+            "e1e8",
+            "h8h7",
+            "c6c7",
+            "a7a5",
+            "c7c8q",
+            "d4d3"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Ragger,M",
+        "date": "2012.02.04",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/7p/8/6p1/3p4/3K4/1P2R1PP/2q5 b - - 1 40",
+        "eval": 541,
+        "difficulty": 4,
+        "solution": [
+            "c1f1",
+            "g2g3",
+            "f1f3",
+            "d3d2",
+            "f3b3",
+            "d2c1"
+        ],
+        "white": "Yandemirov,V",
+        "black": "Vitiugov,N",
+        "date": "2012.04.09",
+        "result": "0-1",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "6k1/p2P2p1/6R1/1p6/5K2/1P6/P7/7q b - - 0 44",
+        "eval": 553,
+        "difficulty": 4,
+        "solution": [
+            "h1d5",
+            "g6g5",
+            "d5d7",
+            "a2a4",
+            "b5a4",
+            "b3a4"
+        ],
+        "white": "Rakhmanov,Ale",
+        "black": "Vitiugov,N",
+        "date": "2013.06.10",
+        "result": "0-1",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "7k/p5qp/2p5/3pPPR1/6P1/4P3/1P2K3/8 w - - 0 49",
+        "eval": 624,
+        "difficulty": 5,
+        "solution": [
+            "g5g7",
+            "h8g7",
+            "b2b4",
+            "c6c5",
+            "b4c5",
+            "h7h5"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Halkias,S",
+        "date": "2013.10.22",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "2Q1K3/8/5rp1/4k3/8/8/8/8 w - - 1 55",
+        "eval": 224,
+        "difficulty": 2,
+        "solution": [
+            "c8c3",
+            "e5e6",
+            "c3g3",
+            "f6f5",
+            "g3g6",
+            "e6e5"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Valsecchi,A",
+        "date": "2018.10.03",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "8/pp3Qpk/r6p/4p3/2Pp4/3P4/7P/7K w - - 1 43",
+        "eval": 445,
+        "difficulty": 1,
+        "solution": [
+            "f7b7",
+            "a6a1",
+            "h1g2",
+            "a7a5",
+            "c4c5",
+            "a5a4"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Tregubov,P",
+        "date": "2023.07.18",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5k2/6p1/4r1K1/3QP3/8/8/8/8 w - - 1 70",
+        "eval": 1252,
+        "difficulty": 6,
+        "solution": [
+            "g6f5",
+            "e6a6",
+            "d5d8",
+            "f8f7",
+            "d8d7",
+            "f7f8"
+        ],
+        "white": "Vitiugov,N",
+        "black": "Kanyamarala,Tarun",
+        "date": "2025.03.01",
+        "result": "1-0",
+        "database": "Vitiugov.pgn",
+        "type": "QueenVsRook"
+    },
+    {
+        "fen": "5K2/R5P1/8/8/8/3k4/8/2q5 w - - 0 63",
+        "eval": 385,
+        "difficulty": 6,
+        "solution": [
+            "g7g8q",
+            "c1h6",
+            "f8e8",
+            "h6c6",
+            "a7d7",
+            "d3c2"
+        ],
+        "white": "Waitzkin, Joshua",
+        "black": "Piper, Matthew",
+        "date": "1992.??.??",
+        "result": "1-0",
+        "database": "Waitzkin.pgn",
+        "type": "QueenVsRook"
+    }
+]

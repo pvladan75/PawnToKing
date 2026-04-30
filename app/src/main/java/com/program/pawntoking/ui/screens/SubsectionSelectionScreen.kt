@@ -26,7 +26,8 @@ fun SubsectionSelectionScreen(
     moduleId: String,
     onBackClick: () -> Unit,
     onLessonTheoryClick: (String) -> Unit,
-    onLessonExerciseClick: (String) -> Unit
+    onLessonExerciseClick: (String) -> Unit,
+    onEndgameClick: (String) -> Unit
 ) {
     val subsections by viewModel.subsections.collectAsState()
     val lessonsBySubsection by viewModel.lessonsBySubsection.collectAsState()
@@ -38,7 +39,7 @@ fun SubsectionSelectionScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Podsekcije") },
+                title = { Text(if (moduleId == "m2_endgames") "Završnice" else "Podsekcije") },
                 navigationIcon = {
                     IconButton(onClick = onBackClick) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Nazad")
@@ -58,8 +59,10 @@ fun SubsectionSelectionScreen(
                 SubsectionCard(
                     subsection = subsection,
                     lessons = lessonsBySubsection[subsection.id] ?: emptyList(),
+                    isEndgameModule = moduleId == "m2_endgames",
                     onLessonTheoryClick = onLessonTheoryClick,
-                    onLessonExerciseClick = onLessonExerciseClick
+                    onLessonExerciseClick = onLessonExerciseClick,
+                    onEndgameClick = onEndgameClick
                 )
             }
         }
@@ -70,11 +73,17 @@ fun SubsectionSelectionScreen(
 fun SubsectionCard(
     subsection: SubsectionEntity,
     lessons: List<LessonEntity>,
+    isEndgameModule: Boolean,
     onLessonTheoryClick: (String) -> Unit,
-    onLessonExerciseClick: (String) -> Unit
+    onLessonExerciseClick: (String) -> Unit,
+    onEndgameClick: (String) -> Unit
 ) {
     Card(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = isEndgameModule) { 
+                if (isEndgameModule) onEndgameClick(subsection.id) 
+            },
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
         Column(
@@ -89,20 +98,29 @@ fun SubsectionCard(
                 color = MaterialTheme.colorScheme.primary
             )
             
-            Spacer(modifier = Modifier.height(8.dp))
-            HorizontalDivider()
-            Spacer(modifier = Modifier.height(8.dp))
+            if (!isEndgameModule) {
+                Spacer(modifier = Modifier.height(8.dp))
+                HorizontalDivider()
+                Spacer(modifier = Modifier.height(8.dp))
 
-            lessons.forEach { lesson ->
-                LessonRow(
-                    lesson = lesson,
-                    onClick = {
-                        if (lesson.type == "THEORY") {
-                            onLessonTheoryClick(lesson.id)
-                        } else {
-                            onLessonExerciseClick(lesson.id)
+                lessons.forEach { lesson ->
+                    LessonRow(
+                        lesson = lesson,
+                        onClick = {
+                            if (lesson.type == "THEORY") {
+                                onLessonTheoryClick(lesson.id)
+                            } else {
+                                onLessonExerciseClick(lesson.id)
+                            }
                         }
-                    }
+                    )
+                }
+            } else {
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = "Klikni za vežbu protiv Stockfish-a",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
         }

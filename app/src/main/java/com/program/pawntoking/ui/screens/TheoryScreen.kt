@@ -17,7 +17,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.program.pawntoking.R
-import com.program.pawntoking.domain.parser.FenParser
 import com.program.pawntoking.ui.components.ChessBoard
 import com.program.pawntoking.ui.viewmodel.TheoryViewModel
 
@@ -81,7 +80,7 @@ fun TheoryScreen(
                 modifier = Modifier.fillMaxWidth()
             )
 
-            lesson?.initialFen?.let { fen ->
+            lesson?.initialFen?.let { _ ->
                 Spacer(modifier = Modifier.height(24.dp))
                 Text(
                     text = "Interaktivni primer:",
