@@ -1,34 +1,34 @@
-# PawnToKing ♟️
+# PawnToKing - Šahovski Trener
 
-PawnToKing je Android aplikacija za učenje šaha, fokusirana na interaktivno savladavanje osnovnih matiranja i šahovske teorije.
+PawnToKing je Android aplikacija namenjena učenju i usavršavanju šaha, sa posebnim fokusom na interaktivno rešavanje pozicija i učenje teorije uz pomoć Stockfish engine-a.
 
-## Trenutne Funkcionalnosti
+## Trenutni Status Projekta
 
-- **Modul: Osnovna Matiranja**
-  - **Mat sa dva topa (Lestvica)**: Teorija i praktična vežba.
-  - **Mat Damom i Kraljem**: Detaljna interaktivna lekcija sa vizuelnim objašnjenjima (strelice i polja) i korak-po-korak navođenjem.
-- **Practice Mode (Vežba protiv Stockfish-a)**
-  - Integrisan **Stockfish 16.1** engine koji radi lokalno na uređaju.
-  - Generisane pozicije za vežbu mata damom (20+ pozicija sa matom u 4-12 poteza).
-  - Korisnik igra belim figurama, dok Stockfish brani crnog kralja najbolje što može.
-- **Interaktivna Tabla**
-  - Podrška za legalne poteze, promociju pešaka, rokadu i en passant.
-  - Vizuelni feedback za mat i pat stanja.
+### Implementirani Moduli:
+1.  **Osnovna Matiranja:** Interaktivne lekcije i vežbe za matiranje kraljem i damom, topovima (lestvica) itd.
+2.  **Završnice (Novo!):** Napredni modul za vežbanje teorijskih završnica iz realnih partija protiv Stockfish-a.
+    *   **Pešačke završnice**
+    *   **Topovske završnice**
+    *   **Dama protiv topa**
+    *   **Lovac protiv skakača**
+    *   **Top i lovac protiv topa**
+    *   **Dva lovca protiv lovca i skakača**
+
+### Ključne Funkcionalnosti:
+*   **Stockfish Integracija:** Ugrađen Stockfish engine za analizu poteza i igru protiv korisnika.
+*   **Real-time Evaluacija:** Prikaz trenutne prednosti u centipešacima ili udaljenosti do mata (npr. +2.5, M4).
+*   **Detekcija Grešaka:** Aplikacija prepoznaje grube previde i obaveštava korisnika ako je izgubio prednost.
+*   **Vizuelna Pomoć:** Automatsko iscrtavanje zelenih strelica koje sugerišu bolji potez u slučaju greške.
+*   **Dinamika Table:** Podrška za okretanje table (flip) u zavisnosti od toga koja strana je na potezu u vežbi.
+*   **Metapodaci:** Prikaz informacija o igračima i partijama iz kojih su pozicije preuzete.
 
 ## Tehnologije
-
-- **Jezik**: Kotlin
-- **UI**: Jetpack Compose
-- **Baza podataka**: Room (za praćenje napretka i konfiguraciju lekcija)
-- **Engine**: Stockfish (C++ integrisan preko JNI-a)
-- **Arhitektura**: MVVM (ViewModel, Repository, Domain logic)
+*   **Kotlin & Jetpack Compose:** Moderna Android arhitektura i UI.
+*   **Stockfish Engine:** Lokalno integrisan putem JNI (`libstockfish.so`).
+*   **Room Database:** Perzistencija lekcija i napretka.
+*   **Kotlin Serialization:** Efikasno čitanje JSON podataka o pozicijama.
 
 ## Plan za dalje
-
-- [ ] Welcome Screen i onboarding korisnika.
-- [ ] Gamifikacija: Sistem poena, nivoa i otključavanja novih lekcija.
-- [ ] Dodatne lekcije: Mat topom, mat sa dva lovca, osnovna otvaranja.
-- [ ] Poboljšanje vizuelnog identiteta i animacija.
-
----
-*Projekat je u aktivnom razvoju.*
+*   Implementacija sistema za vraćanje poteza (Undo).
+*   Proširivanje baze lekcija i otvaranja.
+*   Gamifikacija napretka i otključavanje novih nivoa.
