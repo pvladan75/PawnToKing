@@ -24,6 +24,29 @@ class GameRepository(
 
     fun getContext(): Context = context
 
+    // User Management
+    fun getAllUsers() = database.userDao().getAllUsers()
+    fun getActiveUser() = database.userDao().getActiveUser()
+
+    suspend fun createUser(name: String) {
+        withContext(Dispatchers.IO) {
+            database.userDao().deactivateAllUsers()
+            database.userDao().insertUser(com.program.pawntoking.data.local.entities.UserEntity(name = name, isActive = true))
+        }
+    }
+
+    suspend fun switchUser(userId: Int) {
+        withContext(Dispatchers.IO) {
+            database.userDao().setActiveUser(userId)
+        }
+    }
+
+    suspend fun addPoints(points: Int) {
+        withContext(Dispatchers.IO) {
+            database.userDao().addPointsToActiveUser(points)
+        }
+    }
+
     suspend fun prepareStockfish(): Boolean {
         return try {
             stockfishEngine.start()

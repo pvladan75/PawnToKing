@@ -225,6 +225,9 @@ class LessonViewModel(
     private fun checkGameEnd(): Boolean {
         if (gameEngine.isCheckmate()) {
             _feedbackMessage.value = "BRAVO! Mat! Završio si vežbu."
+            viewModelScope.launch {
+                repository.addPoints(10)
+            }
             return true
         } else if (gameEngine.isStalemate()) {
             _feedbackMessage.value = "PAT! Pozicija je nerešena. Pokušaj ponovo."

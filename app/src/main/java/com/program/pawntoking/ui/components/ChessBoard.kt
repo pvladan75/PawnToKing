@@ -74,7 +74,7 @@ fun ChessBoard(
 
         Column {
             Row(verticalAlignment = Alignment.Top) {
-                // Vertikalne oznake redova (8-1 ili 1-8)
+                // Vertikalne oznake redova
                 Column(
                     modifier = Modifier
                         .width(labelWidth)
@@ -89,21 +89,15 @@ fun ChessBoard(
                                 .fillMaxWidth(),
                             contentAlignment = Alignment.Center
                         ) {
-                            Text(
-                                text = rank.toString(),
-                                fontSize = 12.sp,
-                                color = labelsColor,
-                                fontWeight = FontWeight.Bold
-                            )
+                            Text(text = rank.toString(), fontSize = 12.sp, color = labelsColor, fontWeight = FontWeight.Bold)
                         }
                     }
                 }
 
-                // Tabla sa poljima i figurama
-                Box(
-                    modifier = Modifier.size(boardSize)
-                ) {
-                    // Iscrtavanje kvadrata
+                // Glavni kontejner table
+                Box(modifier = Modifier.size(boardSize)) {
+                    
+                    // 1. Pozadina (kvadrati)
                     Column {
                         for (row in 0 until 8) {
                             Row {
@@ -143,19 +137,63 @@ fun ChessBoard(
                                                         }
                                                     }
                                                 } else Modifier
-                                            )
-                                    )
+                                            ),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        // U CLICK modu crtamo figuru UNUTAR kvadrata da ne bi blokirala klikove
+                                        if (moveMethod == MoveMethod.CLICK) {
+                                            boardState[realIndex]?.let { piece ->
+                                                Image(
+                                                    painter = painterResource(id = piece.getDrawableRes()),
+                                                    contentDescription = null,
+                                                    modifier = Modifier.fillMaxSize(0.9f)
+                                                )
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         }
                     }
 
-                    // Iscrtavanje figura
-                    boardState.forEach { (index, piece) ->
-                        if (piece != null) {
-                            val displayIndex = if (isFlipped) 63 - index else index
-                            key(index) {
-                                if (moveMethod == MoveMethod.DRAG) {
+                    // 2. Strelice (iznad kvadrata, ispod figura koje se vuku)
+                    Canvas(modifier = Modifier.fillMaxSize().zIndex(1f)) {
+                        arrows.forEach { arrow ->
+                            val fromIndex = if (isFlipped) 63 - arrow.from else arrow.from
+                            val toIndex = if (isFlipped) 63 - arrow.to else arrow.to
+                            
+                            val startX = (fromIndex % 8 + 0.5f) * squareSizePx
+                            val startY = (fromIndex / 8 + 0.5f) * squareSizePx
+                            val endX = (toIndex % 8 + 0.5f) * squareSizePx
+                            val endY = (toIndex / 8 + 0.5f) * squareSizePx
+
+                            val arrowColor = arrow.color.copy(alpha = 0.6f)
+                            drawLine(
+                                color = arrowColor,
+                                start = Offset(startX, startY),
+                                end = Offset(endX, endY),
+                                strokeWidth = 8.dp.toPx(),
+                                cap = StrokeCap.Round
+                            )
+
+                            val angle = atan2(endY - startY, endX - startX)
+                            val headLen = 24.dp.toPx()
+                            val path = Path().apply {
+                                moveTo(endX, endY)
+                                lineTo(endX - headLen * cos(angle - Math.PI/6).toFloat(), endY - headLen * sin(angle - Math.PI/6).toFloat())
+                                lineTo(endX - headLen * cos(angle + Math.PI/6).toFloat(), endY - headLen * sin(angle + Math.PI/6).toFloat())
+                                close()
+                            }
+                            drawPath(path = path, color = arrowColor)
+                        }
+                    }
+
+                    // 3. Figure (u DRAG modu se crtaju odvojeno zbog slobodnog pomeranja)
+                    if (moveMethod == MoveMethod.DRAG) {
+                        boardState.forEach { (index, piece) ->
+                            if (piece != null) {
+                                val displayIndex = if (isFlipped) 63 - index else index
+                                key(index) {
                                     DraggablePiece(
                                         piece = piece,
                                         index = index,
@@ -164,104 +202,20 @@ fun ChessBoard(
                                         isFlipped = isFlipped,
                                         onMoveMade = onMoveMade
                                     )
-                                } else {
-                                    val row = displayIndex / 8
-                                    val col = displayIndex % 8
-                                    val x = col * squareSize
-                                    val y = row * squareSize
-                                    
-                                    Box(
-                                        modifier = Modifier
-                                            .size(squareSize)
-                                            .offset(x, y),
-                                        contentAlignment = Alignment.Center
-                                    ) {
-                                        Image(
-                                            painter = painterResource(id = piece.getDrawableRes()),
-                                            contentDescription = null,
-                                            modifier = Modifier.fillMaxSize(0.9f)
-                                        )
-                                    }
                                 }
                             }
-                        }
-                    }
-
-                    // Iscrtavanje strelica
-                    Canvas(modifier = Modifier.fillMaxSize()) {
-                        arrows.forEach { arrow ->
-                            val fromIndex = if (isFlipped) 63 - arrow.from else arrow.from
-                            val toIndex = if (isFlipped) 63 - arrow.to else arrow.to
-                            
-                            val fromRow = fromIndex / 8
-                            val fromCol = fromIndex % 8
-                            val toRow = toIndex / 8
-                            val toCol = toIndex % 8
-
-                            val startX = (fromCol + 0.5f) * squareSizePx
-                            val startY = (fromRow + 0.5f) * squareSizePx
-                            val endX = (toCol + 0.5f) * squareSizePx
-                            val endY = (toRow + 0.5f) * squareSizePx
-
-                            val start = Offset(startX, startY)
-                            val end = Offset(endX, endY)
-
-                            val arrowColor = arrow.color.copy(alpha = 0.5f)
-                            val strokeWidth = 8.dp.toPx()
-                            
-                            drawLine(
-                                color = arrowColor,
-                                start = start,
-                                end = end,
-                                strokeWidth = strokeWidth,
-                                cap = StrokeCap.Round
-                            )
-
-                            val angle = atan2(end.y - start.y, end.x - start.x)
-                            val arrowHeadLength = 24.dp.toPx()
-                            val arrowHeadAngle = Math.PI / 6
-
-                            val path = Path().apply {
-                                moveTo(end.x, end.y)
-                                lineTo(
-                                    end.x - arrowHeadLength * cos(angle - arrowHeadAngle).toFloat(),
-                                    end.y - arrowHeadLength * sin(angle - arrowHeadAngle).toFloat()
-                                )
-                                lineTo(
-                                    end.x - arrowHeadLength * cos(angle + arrowHeadAngle).toFloat(),
-                                    end.y - arrowHeadLength * sin(angle + arrowHeadAngle).toFloat()
-                                )
-                                close()
-                            }
-                            drawPath(
-                                path = path,
-                                color = arrowColor
-                            )
                         }
                     }
                 }
             }
 
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(start = labelWidth)
-            ) {
+            // Horizontalne oznake
+            Row(modifier = Modifier.fillMaxWidth().padding(start = labelWidth)) {
                 val files = if (isFlipped) 7 downTo 0 else 0 until 8
                 for (file in files) {
                     val letter = ('a' + file).toString()
-                    Box(
-                        modifier = Modifier
-                            .width(squareSize)
-                            .height(labelWidth),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(
-                            text = letter,
-                            fontSize = 12.sp,
-                            color = labelsColor,
-                            fontWeight = FontWeight.Bold
-                        )
+                    Box(modifier = Modifier.width(squareSize).height(labelWidth), contentAlignment = Alignment.Center) {
+                        Text(text = letter, fontSize = 12.sp, color = labelsColor, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -299,15 +253,15 @@ fun DraggablePiece(
                     (initialY + offset.y).roundToInt()
                 )
             }
-            .zIndex(if (isDragging) 10f else 1f)
+            .zIndex(if (isDragging) 10f else 2f) // Iznad svega dok se vuče
             .pointerInput(index) {
                 detectDragGestures(
                     onDragStart = { isDragging = true },
                     onDragEnd = {
-                        val finalX = initialX + offset.x + squareSizePx / 2
-                        val finalY = initialY + offset.y + squareSizePx / 2
-                        val targetCol = (finalX / squareSizePx).toInt()
-                        val targetRow = (finalY / squareSizePx).toInt()
+                        val centerX = initialX + offset.x + squareSizePx / 2
+                        val centerY = initialY + offset.y + squareSizePx / 2
+                        val targetCol = (centerX / squareSizePx).toInt()
+                        val targetRow = (centerY / squareSizePx).toInt()
 
                         if (targetCol in 0..7 && targetRow in 0..7) {
                             val targetDisplayIndex = targetRow * 8 + targetCol
@@ -331,12 +285,9 @@ fun DraggablePiece(
             },
         contentAlignment = Alignment.Center
     ) {
-        val colorPrefix = if (piece.color == PieceColor.WHITE) "White" else "Black"
-        val typeName = piece.type.name.lowercase().replaceFirstChar { it.uppercase() }
-        
         Image(
             painter = painterResource(id = piece.getDrawableRes()),
-            contentDescription = "$colorPrefix $typeName",
+            contentDescription = null,
             modifier = Modifier.fillMaxSize(0.9f)
         )
     }

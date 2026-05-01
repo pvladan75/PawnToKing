@@ -1,12 +1,17 @@
 package com.program.pawntoking.ui.screens
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -14,19 +19,22 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.program.pawntoking.data.local.entities.ModuleEntity
+import com.program.pawntoking.data.local.entities.UserEntity
 import com.program.pawntoking.ui.viewmodel.ModuleViewModel
-
-import androidx.compose.material.icons.filled.Settings
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ModuleSelectionScreen(
     viewModel: ModuleViewModel,
+    activeUser: UserEntity?,
     onModuleClick: (String) -> Unit,
     onSettingsClick: () -> Unit,
+    onHelpClick: () -> Unit,
+    onProfileClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val modules by viewModel.modules.collectAsState()
@@ -42,6 +50,13 @@ fun ModuleSelectionScreen(
                     ) 
                 },
                 actions = {
+                    IconButton(onClick = onHelpClick) {
+                        Icon(
+                            imageVector = Icons.Default.Info,
+                            contentDescription = "Pomoć",
+                            tint = MaterialTheme.colorScheme.onPrimaryContainer
+                        )
+                    }
                     IconButton(onClick = onSettingsClick) {
                         Icon(
                             imageVector = Icons.Default.Settings,
@@ -65,11 +80,15 @@ fun ModuleSelectionScreen(
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             item {
+                UserProfileCard(user = activeUser, onClick = onProfileClick)
+            }
+            
+            item {
                 Text(
                     text = "Izaberi oblast učenja",
                     style = MaterialTheme.typography.titleLarge,
                     color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.padding(bottom = 8.dp)
+                    modifier = Modifier.padding(top = 8.dp)
                 )
             }
             items(modules) { module ->
@@ -77,6 +96,46 @@ fun ModuleSelectionScreen(
                     module = module,
                     onClick = { if (module.isUnlocked) onModuleClick(module.id) }
                 )
+            }
+        }
+    }
+}
+
+@Composable
+fun UserProfileCard(user: UserEntity?, onClick: () -> Unit) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable { onClick() },
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.secondaryContainer
+        )
+    ) {
+        Row(
+            modifier = Modifier.padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(
+                Icons.Default.Person, 
+                contentDescription = null, 
+                modifier = Modifier.size(48.dp),
+                tint = MaterialTheme.colorScheme.onSecondaryContainer
+            )
+            Spacer(modifier = Modifier.width(16.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                if (user != null) {
+                    Text(user.name, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                    Text(user.getRank(), style = MaterialTheme.typography.bodyMedium)
+                } else {
+                    Text("Klikni da kreiraš profil", style = MaterialTheme.typography.titleMedium)
+                }
+            }
+            if (user != null) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(Icons.Default.Star, contentDescription = null, tint = Color(0xFFFFD700))
+                    Spacer(modifier = Modifier.width(4.dp))
+                    Text("${user.totalPoints}", fontWeight = FontWeight.Bold)
+                }
             }
         }
     }

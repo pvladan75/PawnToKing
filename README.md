@@ -1,55 +1,33 @@
 # PawnToKing - Šahovski Trener
 
-PawnToKing je Android aplikacija namenjena učenju i usavršavanju šaha, sa posebnim fokusom na interaktivno rešavanje pozicija i učenje teorije uz pomoć Stockfish engine-a.
+PawnToKing je moderna Android aplikacija namenjena učenju i usavršavanju šaha, sa posebnim fokusom na interaktivno rešavanje pozicija i učenje teorije uz pomoć Stockfish engine-a.
 
-## Trenutni Status Projekta
-
-### Implementirani Moduli:
-1.  **Osnovna Matiranja:** Interaktivne lekcije i vežbe za matiranje kraljem i damom, topovima (lestvica) itd.
-2.  **Završnice (Novo!):** Napredni modul za vežbanje teorijskih završnica iz realnih partija protiv Stockfish-a.
-    *   **Pešačke završnice**
-    *   **Topovske završnice**
-    *   **Dama protiv topa**
-    *   **Lovac protiv skakača**
-    *   **Top i lovac protiv topa**
-    *   **Dva lovca protiv lovca i skakača**
-
-### Ključne Funkcionalnosti:
-*   **Stockfish Integracija:** Ugrađen Stockfish engine za analizu poteza i igru protiv korisnika.
-*   **Real-time Evaluacija:** Prikaz trenutne prednosti u centipešacima ili udaljenosti do mata (npr. +2.5, M4).
-*   **Detekcija Grešaka:** Aplikacija prepoznaje grube previde i obaveštava korisnika ako je izgubio prednost.
-*   **Vizuelna Pomoć:** Automatsko iscrtavanje zelenih strelica koje sugerišu bolji potez u slučaju greške.
-*   **Dinamika Table:** Podrška za okretanje table (flip) u zavisnosti od toga koja strana je na potezu u vežbi.
-*   **Metapodaci:** Prikaz informacija o igračima i partijama iz kojih su pozicije preuzete.
+## Ključne Karakteristike (Implementirano)
+- **Stockfish 17 Integration:** Najnoviji svetski šahovski engine integrisan preko JNI bridge-a, spreman za Android 15 (16KB page size support).
+- **Gamifikacija:** Sistem lokalnih naloga sa sakupljanjem poena i napredovanjem kroz šahovske rangove (od Početnika do Velemajstora).
+- **Podešavanja (Settings):** Potpuna personalizacija teme (Svetla/Tamna), boja table i načina pomeranja figura.
+- **Dva načina interakcije:** Podrška za 'Drag & Drop' i 'Click to Move' sisteme pomeranja.
+- **Vodič za korišćenje:** Detaljna uputstva unutar aplikacije za nove korisnike.
+- **Splash Screen:** Profesionalni uvodni ekran koji sakriva proces učitavanja engine-a i baze podataka.
 
 ## Tehnologije
-*   **Kotlin & Jetpack Compose:** Moderna Android arhitektura i UI.
-*   **Stockfish Engine:** Lokalno integrisan putem JNI (`libstockfish.so`).
-*   **Room Database:** Perzistencija lekcija i napretka.
-*   **Kotlin Serialization:** Efikasno čitanje JSON podataka o pozicijama.
+- **Jetpack Compose:** Za moderan i responzivan UI.
+- **Stockfish 17 (C++):** Za analizu pozicija u realnom vremenu.
+- **JNI (Java Native Interface):** Za brzu komunikaciju između Kotlin-a i C++ engine-a.
+- **Room Database:** Za čuvanje lekcija, korisnika i napretka.
+- **Jetpack DataStore:** Za trajno čuvanje korisničkih podešavanja.
+- **Kotlin Coroutines & Flow:** Za asinhroni rad i reaktivno osvežavanje UI-ja.
 
 ## Plan za dalje (Roadmap)
-
-### 1. Gamifikacija i Korisnički Sistem
-- [ ] **Sistem naloga:** Podrška za više lokalnih profila na jednom uređaju.
-- [ ] **Rangiranje (Ranks):** Sistem napredovanja kroz nivoe (npr. Početnik -> Majstorski kandidat -> Velemajstor).
-- [ ] **Sistem poena:** Dobijanje poena za tačno rešene lekcije i pobede protiv Stockfish-a.
-
-### 2. Teorija i Edukacija
+### 1. Edukacija i Sadržaj
 - [ ] **Modul Teorija:** Dodavanje tekstualnih i dijagramskih objašnjenja za karakteristične pozicije (npr. Lucena, Philidor, opozicija).
-- [ ] **Vodič za korišćenje:** Kratak tutorijal o tome kako koristiti funkcije aplikacije (evaluacija, strelice, navigacija).
+- [ ] **Napredne lekcije:** Proširivanje baze taktičkih motiva i otvaranja.
 
-### 3. Podešavanja (Settings)
-- [ ] **Metode pomeranja figura:** Izbor između "drag & drop" i "click to move" (izbor početnog pa krajnjeg polja).
-- [ ] **Teme:** Svetla, tamna i sistemska tema.
-- [ ] **Prilagođavanje table:** Izbor boja polja i stila figura.
-
-### 4. UI/UX Poliranje
-- [ ] **Welcome Screen (Splash):** Moderni uvodni ekran dok se aplikacija i engine učitavaju.
-- [ ] **Undo sistem:** Mogućnost vraćanja poteza u slobodnoj vežbi.
-- [ ] **Cross-promotion:** Sekcija za promociju ostalih aplikacija iz portfolija.
-
-### 5. Napredne Funkcije
-- [ ] **Analiza partija:** Mogućnost uvoza/izvoza PGN fajlova.
+### 2. Analiza Partija
+- [ ] **PGN Podrška:** Mogućnost uvoza i izvoza partija u standardnom formatu.
 - [ ] **Mod za analizu:** Slobodno istraživanje pozicije uz live Stockfish evaluaciju.
-- [ ] **Višejezična podrška:** Lokalizacija na engleski i druge jezike.
+
+### 3. UI/UX Poliranje
+- [ ] **Undo sistem:** Mogućnost vraćanja poteza tokom vežbanja.
+- [ ] **Animacije:** Glatkiji prelazi između ekrana i animacije figura.
+- [ ] **Multi-language:** Lokalizacija na engleski jezik.

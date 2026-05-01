@@ -39,6 +39,10 @@ class GameViewModelFactory(
                 @Suppress("UNCHECKED_CAST")
                 SettingsViewModel(settingsManager) as T
             }
+            modelClass.isAssignableFrom(ProfileViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                ProfileViewModel(repository) as T
+            }
             else -> throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }
     }

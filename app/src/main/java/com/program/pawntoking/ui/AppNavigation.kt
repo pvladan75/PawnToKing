@@ -1,6 +1,8 @@
 package com.program.pawntoking.ui
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -17,14 +19,38 @@ fun AppNavigation(factory: GameViewModelFactory) {
     NavHost(navController = navController, startDestination = "module_selection") {
         composable("module_selection") {
             val viewModel: ModuleViewModel = viewModel(factory = factory)
+            val profileViewModel: ProfileViewModel = viewModel(factory = factory)
+            val activeUser by profileViewModel.activeUser.collectAsState()
+
             ModuleSelectionScreen(
                 viewModel = viewModel,
+                activeUser = activeUser,
                 onModuleClick = { moduleId ->
                     navController.navigate("subsection_selection/$moduleId")
                 },
                 onSettingsClick = {
                     navController.navigate("settings")
+                },
+                onHelpClick = {
+                    navController.navigate("help")
+                },
+                onProfileClick = {
+                    navController.navigate("profile")
                 }
+            )
+        }
+
+        composable("profile") {
+            val viewModel: ProfileViewModel = viewModel(factory = factory)
+            ProfileScreen(
+                viewModel = viewModel,
+                onBackClick = { navController.popBackStack() }
+            )
+        }
+
+        composable("help") {
+            HelpScreen(
+                onBackClick = { navController.popBackStack() }
             )
         }
 

@@ -209,6 +209,7 @@ class EndgameViewModel(
         if (gameEngine.isCheckmate()) {
             _feedbackMessage.value = "BRAVO! Matirao si Stockfish-a!"
             viewModelScope.launch {
+                repository.addPoints(50)
                 delay(2000)
                 nextPosition()
             }
