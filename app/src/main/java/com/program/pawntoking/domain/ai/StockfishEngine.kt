@@ -2,9 +2,12 @@ package com.program.pawntoking.domain.ai
 
 import android.content.Context
 import android.util.Log
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
-import java.io.*
+import kotlinx.coroutines.*
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import java.io.File
+import java.io.FileOutputStream
 
 data class Evaluation(
     val type: String, // "cp" for centipawns, "mate" for mate in N
@@ -12,140 +15,167 @@ data class Evaluation(
 )
 
 class StockfishEngine(private val context: Context) {
-    private var process: Process? = null
-    private var reader: BufferedReader? = null
-    private var writer: BufferedWriter? = null
+    private val outputChannel = Channel<String>(Channel.UNLIMITED)
+    private var isStarted = false
+    private var outputJob: Job? = null
+    private val scope = CoroutineScope(Dispatchers.IO + SupervisorJob())
+    private val mutex = Mutex()
 
-    private val enginePath: String by lazy {
-        "${context.applicationInfo.nativeLibraryDir}/libstockfish.so"
-    }
-
-    fun start() {
-        if (isProcessAlive()) return
-        
+    init {
         try {
-            val file = File(enginePath)
-            if (!file.exists()) {
-                Log.e("Stockfish", "Nema fajla na: $enginePath")
-                return
-            }
-
-            val pb = ProcessBuilder(enginePath)
-            pb.redirectErrorStream(true)
-            
-            process = pb.start()
-            reader = BufferedReader(InputStreamReader(process?.inputStream))
-            writer = BufferedWriter(OutputStreamWriter(process?.outputStream))
-            
-            sendCommand("uci")
-            waitForResponse("uciok", 2000)
-            Log.d("Stockfish", "Engine started successfully")
+            System.loadLibrary("stockfishjni")
         } catch (e: Exception) {
-            Log.e("Stockfish", "Start failed: ${e.message}")
+            Log.e("StockfishEngine", "Failed to load stockfishjni", e)
         }
     }
 
-    private fun isProcessAlive(): Boolean {
-        return try {
-            process?.exitValue()
-            false
-        } catch (e: IllegalThreadStateException) {
-            true
+    private external fun startEngine()
+    external fun sendCommand(cmd: String)
+    private external fun readOutput(): String
+
+    fun start() {
+        if (isStarted) return
+        isStarted = true
+        
+        try {
+            startEngine()
+            
+            outputJob = scope.launch {
+                while (isActive) {
+                    val output = readOutput()
+                    if (output.isNotBlank()) {
+                        outputChannel.send(output)
+                    } else {
+                        delay(10)
+                    }
+                }
+            }
+
+            scope.launch {
+                sendCommand("uci")
+                
+                val nnue1 = copyNNUEFile("nn-1c0000000000.nnue")
+                val nnue2 = copyNNUEFile("nn-37f18f62d772.nnue")
+                
+                sendCommand("setoption name EvalFile value $nnue1")
+                sendCommand("setoption name EvalFileSmall value $nnue2")
+                sendCommand("isready")
+                Log.d("StockfishEngine", "Engine start commands sent")
+            }
         } catch (e: Exception) {
-            false
+            Log.e("StockfishEngine", "Error starting engine", e)
+            isStarted = false
         }
     }
 
     fun stop() {
-        sendCommand("quit")
-        process?.destroy()
-        process = null
-        reader = null
-        writer = null
-    }
-
-    fun sendCommand(command: String) {
-        try {
-            Log.d("Stockfish", "Sending command: $command")
-            writer?.write("$command\n")
-            writer?.flush()
-        } catch (e: Exception) {
-            Log.e("Stockfish", "Error sending command: $command", e)
+        if (isStarted) {
+            sendCommand("quit")
+            outputJob?.cancel()
+            isStarted = false
         }
     }
 
-    suspend fun getBestMove(fen: String, depth: Int = 10): String? = withContext(Dispatchers.IO) {
-        start()
-        
-        if (process == null) return@withContext null
+    suspend fun getBestMove(fen: String, depth: Int = 10): String? = mutex.withLock {
+        withContext(Dispatchers.IO) {
+            start()
+            
+            sendCommand("isready")
+            waitForResponse("readyok")
 
-        sendCommand("isready")
-        if (!waitForResponse("readyok", 3000)) return@withContext null
-
-        sendCommand("position fen $fen")
-        sendCommand("go depth $depth")
-
-        var bestMove: String? = null
-        try {
-            val startTime = System.currentTimeMillis()
-            while (System.currentTimeMillis() - startTime < 10000) {
-                val line = reader?.readLine() ?: break
-                if (line.startsWith("bestmove")) {
-                    bestMove = line.split(" ")[1]
-                    break
-                }
+            // Drain channel
+            while (!outputChannel.isEmpty) {
+                outputChannel.tryReceive()
             }
-        } catch (e: Exception) {
-            Log.e("Stockfish", "Error reading bestmove", e)
-        }
-        bestMove
-    }
 
-    suspend fun getEvaluation(fen: String, depth: Int = 12): Evaluation? = withContext(Dispatchers.IO) {
-        start()
-        if (process == null) return@withContext null
+            sendCommand("position fen $fen")
+            sendCommand("go depth $depth")
 
-        sendCommand("isready")
-        if (!waitForResponse("readyok", 3000)) return@withContext null
-
-        sendCommand("position fen $fen")
-        sendCommand("go depth $depth")
-
-        var lastEval: Evaluation? = null
-        try {
-            val startTime = System.currentTimeMillis()
-            while (System.currentTimeMillis() - startTime < 10000) {
-                val line = reader?.readLine() ?: break
-                if (line.contains("info depth") && line.contains("score")) {
-                    val parts = line.split(" ")
-                    val scoreIdx = parts.indexOf("score")
-                    if (scoreIdx != -1) {
-                        val type = parts[scoreIdx + 1] // "cp" or "mate"
-                        val value = parts[scoreIdx + 2].toIntOrNull() ?: 0
-                        lastEval = Evaluation(type, value)
+            var bestMove: String? = null
+            try {
+                withTimeout(15000) {
+                    while (isActive) {
+                        val line = outputChannel.receive()
+                        if (line.startsWith("bestmove")) {
+                            bestMove = line.split(" ").getOrNull(1)
+                            break
+                        }
                     }
                 }
-                if (line.startsWith("bestmove")) break
+            } catch (e: Exception) {
+                Log.e("StockfishEngine", "getBestMove failed", e)
             }
-        } catch (e: Exception) {
-            Log.e("Stockfish", "Error reading evaluation", e)
+            bestMove
         }
-        lastEval
     }
 
-    private fun waitForResponse(expected: String, timeoutMs: Long): Boolean {
-        val startTime = System.currentTimeMillis()
-        while (System.currentTimeMillis() - startTime < timeoutMs) {
+    suspend fun getEvaluation(fen: String, depth: Int = 12): Evaluation? = mutex.withLock {
+        withContext(Dispatchers.IO) {
+            start()
+
+            sendCommand("isready")
+            waitForResponse("readyok")
+
+            // Drain channel
+            while (!outputChannel.isEmpty) {
+                outputChannel.tryReceive()
+            }
+
+            sendCommand("position fen $fen")
+            sendCommand("go depth $depth")
+
+            var lastEval: Evaluation? = null
             try {
-                if (reader?.ready() == true) {
-                    val line = reader?.readLine() ?: break
-                    if (line.contains(expected)) return true
+                withTimeout(15000) {
+                    while (isActive) {
+                        val line = outputChannel.receive()
+                        if (line.contains("info depth") && line.contains("score")) {
+                            val parts = line.split(" ")
+                            val scoreIdx = parts.indexOf("score")
+                            if (scoreIdx != -1) {
+                                val type = parts.getOrNull(scoreIdx + 1) ?: "cp"
+                                val value = parts.getOrNull(scoreIdx + 2)?.toIntOrNull() ?: 0
+                                lastEval = Evaluation(type, value)
+                            }
+                        }
+                        if (line.startsWith("bestmove")) {
+                            break
+                        }
+                    }
                 }
             } catch (e: Exception) {
-                break
+                Log.e("StockfishEngine", "getEvaluation failed", e)
             }
-            Thread.sleep(100)
+            lastEval
         }
-        return false
+    }
+
+    private suspend fun waitForResponse(expected: String, timeout: Long = 5000) {
+        try {
+            withTimeout(timeout) {
+                while (isActive) {
+                    val line = outputChannel.receive()
+                    if (line.contains(expected)) break
+                }
+            }
+        } catch (e: Exception) {
+            Log.w("StockfishEngine", "Timeout waiting for $expected")
+        }
+    }
+
+    private fun copyNNUEFile(fileName: String): String {
+        val outFile = File(context.filesDir, fileName)
+        if (!outFile.exists()) {
+            try {
+                context.assets.open(fileName).use { input ->
+                    FileOutputStream(outFile).use { output ->
+                        input.copyTo(output)
+                    }
+                }
+            } catch (e: Exception) {
+                Log.e("StockfishEngine", "Failed to copy NNUE file: $fileName", e)
+            }
+        }
+        return outFile.absolutePath
     }
 }

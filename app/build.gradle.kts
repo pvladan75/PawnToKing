@@ -17,11 +17,27 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        externalNativeBuild {
+            cmake {
+                abiFilters("arm64-v8a")
+                cppFlags("-std=c++17")
+            }
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path = file("src/main/cpp/CMakeLists.txt")
+            version = "3.22.1"
+        }
     }
 
     packaging {
         jniLibs {
-            useLegacyPackaging = true
+            // Set to false to support 16 KB page size alignment.
+            // This ensures native libraries are stored uncompressed and page-aligned in the APK.
+            useLegacyPackaging = false
         }
     }
 
