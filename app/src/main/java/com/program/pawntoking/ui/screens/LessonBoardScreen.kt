@@ -6,6 +6,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
@@ -29,6 +30,8 @@ fun LessonBoardScreen(
     val boardState by viewModel.boardState
     val lessonTitle by viewModel.lessonTitle
     val feedbackMessage by viewModel.feedbackMessage
+    val moveMethod by viewModel.moveMethod.collectAsState()
+    val boardTheme by viewModel.boardTheme.collectAsState()
 
     var pendingPromotionMove by remember { mutableStateOf<Move?>(null) }
     var promotionColor by remember { mutableStateOf(PieceColor.WHITE) }
@@ -64,6 +67,8 @@ fun LessonBoardScreen(
         ) {
             ChessBoard(
                 boardState = boardState,
+                moveMethod = moveMethod,
+                boardTheme = boardTheme,
                 onMoveMade = { move ->
                     val piece = boardState[move.fromSquare]
                     val isWhitePromotion = piece?.type == PieceType.PAWN && 

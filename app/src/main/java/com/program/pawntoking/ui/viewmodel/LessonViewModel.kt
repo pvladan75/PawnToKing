@@ -21,10 +21,26 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 import java.io.InputStreamReader
 
-class LessonViewModel(private val repository: GameRepository) : ViewModel() {
+import com.program.pawntoking.data.local.datastore.BoardTheme
+import com.program.pawntoking.data.local.datastore.MoveMethod
+import com.program.pawntoking.data.local.datastore.SettingsManager
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+
+class LessonViewModel(
+    private val repository: GameRepository,
+    private val settingsManager: SettingsManager
+) : ViewModel() {
     private val stateManager = LessonStateManager()
     private val gameEngine = ChessGameEngine()
     private val json = Json { ignoreUnknownKeys = true }
+
+    val moveMethod: StateFlow<MoveMethod> = settingsManager.moveMethod
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), MoveMethod.DRAG)
+
+    val boardTheme: StateFlow<BoardTheme> = settingsManager.boardTheme
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), BoardTheme.GREEN)
 
     private val _boardState = mutableStateOf<Map<Int, Piece?>>(emptyMap())
     val boardState: State<Map<Int, Piece?>> = _boardState

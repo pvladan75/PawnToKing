@@ -2,4 +2,10 @@
 <resources>
 
     <style name="Theme.PawnToKing" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/w_king</item>
+        <item name="windowSplashScreenBackground">#EEEED2</item>
+        <item name="postSplashScreenTheme">@style/Theme.PawnToKing</item>
+    </style>
 </resources>

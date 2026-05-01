@@ -3,8 +3,12 @@ package com.program.pawntoking.ui.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import com.program.pawntoking.data.GameRepository
+import com.program.pawntoking.data.local.datastore.SettingsManager
 
-class GameViewModelFactory(private val repository: GameRepository) : ViewModelProvider.Factory {
+class GameViewModelFactory(
+    private val repository: GameRepository,
+    private val settingsManager: SettingsManager
+) : ViewModelProvider.Factory {
     override fun <T : ViewModel> create(modelClass: Class<T>): T {
         return when {
             modelClass.isAssignableFrom(ModuleViewModel::class.java) -> {
@@ -25,11 +29,15 @@ class GameViewModelFactory(private val repository: GameRepository) : ViewModelPr
             }
             modelClass.isAssignableFrom(LessonViewModel::class.java) -> {
                 @Suppress("UNCHECKED_CAST")
-                LessonViewModel(repository) as T
+                LessonViewModel(repository, settingsManager) as T
             }
             modelClass.isAssignableFrom(EndgameViewModel::class.java) -> {
                 @Suppress("UNCHECKED_CAST")
-                EndgameViewModel(repository) as T
+                EndgameViewModel(repository, settingsManager) as T
+            }
+            modelClass.isAssignableFrom(SettingsViewModel::class.java) -> {
+                @Suppress("UNCHECKED_CAST")
+                SettingsViewModel(settingsManager) as T
             }
             else -> throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }

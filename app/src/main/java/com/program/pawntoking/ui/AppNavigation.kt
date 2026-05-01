@@ -7,12 +7,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.program.pawntoking.ui.screens.ChessBoardScreen
-import com.program.pawntoking.ui.screens.EndgameBoardScreen
-import com.program.pawntoking.ui.screens.LessonBoardScreen
-import com.program.pawntoking.ui.screens.ModuleSelectionScreen
-import com.program.pawntoking.ui.screens.SubsectionSelectionScreen
-import com.program.pawntoking.ui.screens.TheoryScreen
+import com.program.pawntoking.ui.screens.*
 import com.program.pawntoking.ui.viewmodel.*
 
 @Composable
@@ -26,7 +21,18 @@ fun AppNavigation(factory: GameViewModelFactory) {
                 viewModel = viewModel,
                 onModuleClick = { moduleId ->
                     navController.navigate("subsection_selection/$moduleId")
+                },
+                onSettingsClick = {
+                    navController.navigate("settings")
                 }
+            )
+        }
+
+        composable("settings") {
+            val viewModel: SettingsViewModel = viewModel(factory = factory)
+            SettingsScreen(
+                viewModel = viewModel,
+                onBackClick = { navController.popBackStack() }
             )
         }
 

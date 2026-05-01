@@ -19,11 +19,14 @@ import androidx.compose.ui.unit.dp
 import com.program.pawntoking.data.local.entities.ModuleEntity
 import com.program.pawntoking.ui.viewmodel.ModuleViewModel
 
+import androidx.compose.material.icons.filled.Settings
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ModuleSelectionScreen(
     viewModel: ModuleViewModel,
     onModuleClick: (String) -> Unit,
+    onSettingsClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val modules by viewModel.modules.collectAsState()
@@ -37,6 +40,15 @@ fun ModuleSelectionScreen(
                         style = MaterialTheme.typography.headlineMedium,
                         fontWeight = FontWeight.Bold
                     ) 
+                },
+                actions = {
+                    IconButton(onClick = onSettingsClick) {
+                        Icon(
+                            imageVector = Icons.Default.Settings,
+                            contentDescription = "Podešavanja",
+                            tint = MaterialTheme.colorScheme.onPrimaryContainer
+                        )
+                    }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.primaryContainer,

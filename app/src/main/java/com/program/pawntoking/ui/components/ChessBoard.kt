@@ -3,6 +3,7 @@ package com.program.pawntoking.ui.components
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Text
@@ -20,8 +21,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.times
 import androidx.compose.ui.zIndex
 import com.program.pawntoking.R
+import com.program.pawntoking.data.local.datastore.BoardTheme
+import com.program.pawntoking.data.local.datastore.MoveMethod
 import com.program.pawntoking.domain.model.Move
 import com.program.pawntoking.domain.model.Piece
 import com.program.pawntoking.domain.model.PieceColor
@@ -49,10 +53,15 @@ fun ChessBoard(
     onMoveMade: (Move) -> Unit,
     modifier: Modifier = Modifier,
     isFlipped: Boolean = false,
-    arrows: List<ChessArrow> = emptyList()
+    arrows: List<ChessArrow> = emptyList(),
+    moveMethod: MoveMethod = MoveMethod.DRAG,
+    boardTheme: BoardTheme = BoardTheme.GREEN
 ) {
     val labelsColor = Color.Gray
     val labelWidth = 24.dp
+    
+    // State za selektovanu figuru (koristi se za CLICK metod)
+    var selectedSquare by remember { mutableStateOf<Int?>(null) }
 
     BoxWithConstraints(
         modifier = modifier
@@ -99,12 +108,42 @@ fun ChessBoard(
                         for (row in 0 until 8) {
                             Row {
                                 for (col in 0 until 8) {
+                                    val displayIndex = row * 8 + col
+                                    val realIndex = if (isFlipped) 63 - displayIndex else displayIndex
+                                    
                                     val isDark = (row + col) % 2 != 0
-                                    val backgroundColor = if (isDark) Color(0xFF769656) else Color(0xFFEEEED2)
+                                    val isSelected = selectedSquare == realIndex
+                                    
+                                    val baseColor = if (isDark) boardTheme.darkColor else boardTheme.lightColor
+                                    val backgroundColor = if (isSelected) Color(0xFFF6F669) else baseColor
+                                    
                                     Box(
                                         modifier = Modifier
                                             .size(squareSize)
                                             .background(backgroundColor)
+                                            .then(
+                                                if (moveMethod == MoveMethod.CLICK) {
+                                                    Modifier.clickable {
+                                                        val currentPiece = boardState[realIndex]
+                                                        val prevSelected = selectedSquare
+                                                        
+                                                        if (prevSelected == null) {
+                                                            if (currentPiece != null) {
+                                                                selectedSquare = realIndex
+                                                            }
+                                                        } else {
+                                                            if (prevSelected == realIndex) {
+                                                                selectedSquare = null
+                                                            } else if (currentPiece?.color == boardState[prevSelected]?.color) {
+                                                                selectedSquare = realIndex
+                                                            } else {
+                                                                onMoveMade(Move(fromSquare = prevSelected, toSquare = realIndex))
+                                                                selectedSquare = null
+                                                            }
+                                                        }
+                                                    }
+                                                } else Modifier
+                                            )
                                     )
                                 }
                             }
@@ -116,14 +155,34 @@ fun ChessBoard(
                         if (piece != null) {
                             val displayIndex = if (isFlipped) 63 - index else index
                             key(index) {
-                                DraggablePiece(
-                                    piece = piece,
-                                    index = index,
-                                    displayIndex = displayIndex,
-                                    squareSizePx = squareSizePx,
-                                    isFlipped = isFlipped,
-                                    onMoveMade = onMoveMade
-                                )
+                                if (moveMethod == MoveMethod.DRAG) {
+                                    DraggablePiece(
+                                        piece = piece,
+                                        index = index,
+                                        displayIndex = displayIndex,
+                                        squareSizePx = squareSizePx,
+                                        isFlipped = isFlipped,
+                                        onMoveMade = onMoveMade
+                                    )
+                                } else {
+                                    val row = displayIndex / 8
+                                    val col = displayIndex % 8
+                                    val x = col * squareSize
+                                    val y = row * squareSize
+                                    
+                                    Box(
+                                        modifier = Modifier
+                                            .size(squareSize)
+                                            .offset(x, y),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        Image(
+                                            painter = painterResource(id = piece.getDrawableRes()),
+                                            contentDescription = null,
+                                            modifier = Modifier.fillMaxSize(0.9f)
+                                        )
+                                    }
+                                }
                             }
                         }
                     }
@@ -158,7 +217,6 @@ fun ChessBoard(
                                 cap = StrokeCap.Round
                             )
 
-                            // Crtanje glave strelice
                             val angle = atan2(end.y - start.y, end.x - start.x)
                             val arrowHeadLength = 24.dp.toPx()
                             val arrowHeadAngle = Math.PI / 6
@@ -184,7 +242,6 @@ fun ChessBoard(
                 }
             }
 
-            // Horizontalne oznake kolona (a-h ili h-a)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -285,9 +342,6 @@ fun DraggablePiece(
     }
 }
 
-/**
- * Mapira figuru na odgovarajući drawable resurs.
- */
 fun Piece.getDrawableRes(): Int {
     return when (color) {
         PieceColor.WHITE -> when (type) {
